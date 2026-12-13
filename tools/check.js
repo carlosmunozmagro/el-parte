@@ -31,6 +31,7 @@ function checkItem(it, where, ids) {
   else it.sources.forEach((s, i) => { if (!s || !isUrl(s.url)) errors.push(`${where} (${it.id}): source ${i} has no valid url`); });
   if (it.summary && it.summary.length > 900) warns.push(`${where} (${it.id}): summary is long (${it.summary.length} chars)`);
   if (it.chart !== undefined) checkChart(it.chart, `${where} (${it.id}) chart`);
+  if (it.lang !== undefined && !["es", "en"].includes(it.lang)) errors.push(`${where} (${it.id}): "lang" must be "es" or "en"`);
 }
 function checkChart(c, where) {
   if (!c || typeof c !== "object") return errors.push(`${where}: must be an object`);

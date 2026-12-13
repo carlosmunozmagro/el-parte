@@ -17,7 +17,7 @@ outside world properly. Reading it in the morning should feel like a smart frien
 telling me what I'd regret not knowing, and noticing things I'd never have found.
 It should keep getting better at this by watching what I actually read and use.
 
-**Language:** Spanish (Spain) for everything I read. (Change to English anytime.)
+**Language:** each story in the language of its main source: Spanish sources in Spanish (Spain), English sources in English. Don't translate everything into Spanish. The edition's own voice (Lo esencial, section names, the editor's note and question) stays in Spanish. Anything that explains how the app or the team works (Redacción, "How it works", setup steps, tips) is in English.
 **Reading time:** about 5–8 minutes on a normal day. Sundays can be longer.
 
 **Visuals:** I love visuals. Charts, diagrams and numbers I can see beat paragraphs

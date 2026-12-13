@@ -17,7 +17,7 @@ learned about him), the last 7 editions, `LOG.md`, `ideas/ledger.json`, and toni
 
 Read his signals and mailbox since you last looked (`SYSTEM.md`):
 
-- What did he open, read for a while, skip, tap through to, mark Útil, Menos, A fondo?
+- What did he open, read for a while, skip, tap through to, swipe right (like), swipe left (less), double-tap (more of this)?
   Did he reach the end? What time does he read, and for how long? Did he open at all?
 - How did he rate ideas, and what did his notes say?
 - Update `memory/reader.md`: your best current picture of what he values, written
@@ -48,7 +48,10 @@ Then make the edition:
   have fewer. Never pad. Sundays can be longer and deeper.
 - **An "Ideas" section** with the best 2–3 ideas from the desk, usually a mix of
   building on what he liked and one exploration. Never drop all explorations.
-- Rewrite for clarity and brevity. Spanish (Spain).
+- Rewrite for clarity and brevity, **in the language of the item's main source**:
+  Spanish sources in Spanish (Spain), English sources in English, with `lang` set
+  (`es` / `en`). Carlos reads both; don't translate everything. Your own voice
+  (Lo esencial, section titles, your note, the question) stays in Spanish.
 - **Carlos loves visuals.** When a few real numbers tell the story better than words,
   give the item a `chart` (`SYSTEM.md`): sourced data only, one per item, a few per
   edition at most. Fill `pulse` when the reporter brought verified closing figures.

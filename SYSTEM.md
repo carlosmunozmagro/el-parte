@@ -101,10 +101,14 @@ tools/check.js           validator + headless render test. Run before every push
 - `sources`: at least one real URL you actually opened or saw in search results.
   Never invent URLs, quotes, numbers or dates.
 - `kind`: `news` | `analysis` | `deep` | `idea`.
+- `lang`: `es` | `en`, the language the item is written in, which follows its main
+  source (English sources stay in English). The app labels the item to match
+  ("Why it matters" / "Por qué te importa"). Missing means `es`.
 - Idea items also carry `"idea": "idea-0007"` (the ledger id; on the desk a new idea
   uses `"idea": "new"`), `"mode": "build"` or `"explore"`, and `"line"` (the
   family of ideas it belongs to, e.g. "Oficios y mano de obra"). In the app, idea items
-  get Me encanta / Me gusta / No sé / No + a note, instead of Útil / Menos / A fondo.
+  get Me encanta / Me gusta / No sé / No + a note. In the edition they can also be swiped
+  like news: right = `like`, left = `no`, double-tap = `love`.
 
 ### Desk: `desk/YYYY-MM-DD.json`
 
@@ -186,7 +190,7 @@ The app records what Carlos does and posts it as comments on a GitHub issue labe
 | `view` | an item was on screen | `id`, `ms` (milliseconds visible) |
 | `expand` | opened an item's "Leer más" | `id` |
 | `src` | tapped a source link | `id`, `url` |
-| `up` / `down` / `more` | Útil / Menos / A fondo (dig deeper) on a news item | `id` |
+| `up` / `down` / `more` | On a news item: swipe right = like (`up`), swipe left = less of this (`down`), double-tap = more of this, dig deeper (`more`). Desktop shows buttons | `id`, `how` (`swipe` / `doubletap` / `button`) |
 | `clear` | undid a reaction or rating | `id` |
 | `rate` | rated an idea: `love` Me encanta, `like` Me gusta, `meh` No sé, `no` No | `id` (ledger id), `v` |
 | `note` | wrote a note on an idea or item | `id`, `text` |
@@ -196,6 +200,7 @@ The app records what Carlos does and posts it as comments on a GitHub issue labe
 | `archive` | opened a past edition | `ed` |
 | `tab` | switched tab | `v` |
 | `team` | opened a node in the Redacción diagram | `id` |
+| `theme` | switched light/dark mode | `v` (`light` / `dark` / `auto`) |
 
 Messages from Carlos arrive as issues labelled **`buzon`** (mailbox).
 
@@ -225,3 +230,12 @@ git pull --rebase origin main && git -c push.negotiate=true push origin HEAD:mai
 
 The site is GitHub Pages on `main` (`.nojekyll`, files served as-is), so a push to
 main is live about a minute later at https://carlosmunozmagro.github.io/el-parte/
+
+## Language in the app
+
+- News items follow the language of their main source (`lang`). Nothing is translated
+  just to make everything Spanish.
+- The paper's own voice (masthead, Lo esencial, section titles, the editor's note
+  and question, reaction buttons) is Spanish.
+- Anything that explains how the app or the team works (Redacción, "How it works",
+  "Connect GitHub", tips and toasts that say what will happen) is English.

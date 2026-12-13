@@ -1,5 +1,12 @@
 # Novedades de El Parte
 
+## 13 Dec 2026 · Swipe, dark mode and two languages
+
+- **Swipe to react.** Swipe a story right if you like it, left for less of it. Double-tap for more of it (the reporter digs deeper). The small pill under the story shows your reaction; tap it to undo. Ideas in the edition work the same way (right = like, left = no, double-tap = love). On a computer the buttons are still there.
+- **Light or dark, your choice.** Tap the moon or sun next to "Madrid", or pick Auto / Light / Dark in the Buzón.
+- **Each story in its source's language.** English sources stay in English, Spanish ones in Spanish. Nothing is translated just for the sake of it.
+- **How the app works is now explained in English:** Redacción, "How it works", connecting GitHub, tips and this list.
+
 ## 13 dic 2026 · La Redacción, en visual
 
 - **Nueva pestaña Redacción.** Un diagrama vivo de cómo se hace El Parte: el turno de

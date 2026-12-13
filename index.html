@@ -6,6 +6,7 @@
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F5F0E6">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#13110E">
+<script>try{var t=JSON.parse(localStorage.getItem("ep.theme")||"null");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
@@ -26,12 +27,18 @@
   --sans:-apple-system,BlinkMacSystemFont,'SF Pro Text','Segoe UI',system-ui,sans-serif;
 }
 @media (prefers-color-scheme:dark){
-  :root{
+  :root:not([data-theme=light]){color-scheme:dark;
     --paper:#13110E; --ink:#ECE5D8; --ink2:#CDC4B4; --muted:#9A9080; --rule:#2E2A24;
     --card:#1B1814; --accent:#EE8A3C; --accent-soft:#EE8A3C1F; --up:#5DC48A; --down:#FF7B6B;
     --mark:#E0782A; --dim:#6A6254; --grid:#28241E; --opus:#E0782A; --sonnet:#4F97DB;
   }
 }
+:root[data-theme=dark]{color-scheme:dark;
+    --paper:#13110E; --ink:#ECE5D8; --ink2:#CDC4B4; --muted:#9A9080; --rule:#2E2A24;
+    --card:#1B1814; --accent:#EE8A3C; --accent-soft:#EE8A3C1F; --up:#5DC48A; --down:#FF7B6B;
+    --mark:#E0782A; --dim:#6A6254; --grid:#28241E; --opus:#E0782A; --sonnet:#4F97DB;
+}
+:root[data-theme=light]{color-scheme:light}
 *{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-text-size-adjust:100%}
 body{
@@ -279,6 +286,48 @@ input[type=password],input[type=text]{width:100%;font:15px var(--sans);color:var
   background:var(--ink);color:var(--paper);font:500 13.5px/1.35 var(--sans);padding:10px 16px;border-radius:12px;max-width:calc(100% - 40px);transition:opacity .2s,transform .2s;z-index:20;text-align:center}
 .toast.on{opacity:1;transform:translate(-50%,0)}
 .loading{padding:60px 0;text-align:center;color:var(--muted);font:14px var(--sans)}
+
+/* ---------- Theme switch ---------- */
+.mm-l{display:flex;align-items:center;gap:6px}
+.themeb{display:inline-grid;place-items:center;width:30px;height:30px;margin:-10px -2px -10px -8px;background:none;border:0;border-radius:999px;color:var(--muted);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.themeb svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.seg{display:inline-flex;margin-top:12px;border:1px solid var(--rule);border-radius:999px;padding:3px;gap:2px}
+.seg button{font:600 13px/1 var(--sans);color:var(--ink2);background:none;border:0;padding:9px 16px;border-radius:999px;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+
+/* ---------- Swipe to react ---------- */
+.item{position:relative;touch-action:pan-y pinch-zoom}
+.item .sw-in{position:relative;z-index:1;background:var(--paper);transition:transform .28s cubic-bezier(.2,.8,.2,1)}
+.item.drag{overflow:hidden}
+.item.drag .sw-in{transition:none}
+.swbg{position:absolute;inset:0;display:flex;align-items:flex-start;justify-content:space-between;padding:0 2px;font:700 11.5px/1.1 var(--sans);letter-spacing:.02em;pointer-events:none}
+.swbg span{display:flex;flex-direction:column;align-items:center;gap:5px;width:68px;text-align:center;opacity:0;transition:opacity .1s,transform .15s}
+.swbg span.go{transform:scale(1.12)}
+.swbg .l{color:var(--up)} .swbg .r{color:var(--down)}
+.swbg svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.item[data-r]::before{content:'';position:absolute;left:-12px;top:22px;bottom:14px;width:3px;border-radius:2px;background:var(--up)}
+.item[data-r="down"]::before{background:var(--down)}
+.item[data-r="more"]::before{background:var(--accent)}
+.rstate{display:none;align-items:center;gap:6px;font:600 12.5px/1 var(--sans);padding:8px 11px;border-radius:999px;border:0;margin-left:auto;cursor:pointer;color:var(--up);background:color-mix(in srgb,var(--up) 13%,transparent)}
+.rstate[data-r="down"]{color:var(--down);background:color-mix(in srgb,var(--down) 12%,transparent)}
+.rstate[data-r="more"]{color:var(--accent);background:var(--accent-soft)}
+.rstate i{font-style:normal;opacity:.7}
+.stamp{position:absolute;left:50%;top:50%;z-index:3;transform:translate(-50%,-50%) scale(.6);opacity:0;pointer-events:none;display:flex;align-items:center;gap:8px;
+  font:700 15px/1 var(--sans);padding:12px 18px;border-radius:999px;color:var(--paper);background:var(--up);box-shadow:0 6px 24px #0003;animation:stamp .9s ease forwards}
+.stamp[data-r="down"]{background:var(--down)} .stamp[data-r="more"]{background:var(--accent)}
+.stamp svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+@keyframes stamp{20%{opacity:1;transform:translate(-50%,-50%) scale(1.05)}35%{transform:translate(-50%,-50%) scale(1)}75%{opacity:1}100%{opacity:0;transform:translate(-50%,-50%) scale(1)}}
+.swhint{display:none;margin:26px 0 -14px;padding:12px 14px;border:1px dashed var(--rule);border-radius:12px;font:500 13px/1.45 var(--sans);color:var(--ink2);gap:10px;align-items:center}
+.swhint svg{flex:none;width:34px;height:22px;stroke:var(--accent);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.swhint button{margin-left:auto;background:none;border:0;color:var(--muted);font:600 18px/1 var(--sans);padding:4px 6px;cursor:pointer}
+@media (hover:none){
+  .react{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+  .rstate:not([hidden]){display:inline-flex}
+  .swhint:not([hidden]){display:flex}
+  .swhint + .sec .item:first-of-type .sw-in{animation:nudge 1.8s ease 1s 2}
+}
+@keyframes nudge{0%,100%{transform:none}25%{transform:translateX(34px)}50%{transform:none}75%{transform:translateX(-24px)}}
+@media (prefers-reduced-motion:reduce){.item .sw-in{animation:none!important}.stamp{animation-duration:.01s}}
 </style>
 </head>
 <body>
@@ -465,11 +514,20 @@ function rateHTML(id) {
   </div>`;
 }
 const KIND = {analysis:"Análisis", idea:"Idea", deep:"A fondo"};
+const KIND_EN = {analysis:"Analysis", idea:"Idea", deep:"Deep dive"};
+const RLBL = {up:"Te gusta", down:"Menos", more:"Más de esto"};
+const ICO = {
+  up:'<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
+  down:'<svg viewBox="0 0 24 24"><path d="M6 12h12"/></svg>',
+  more:'<svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>',
+  moon:'<svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 019.5 4a8 8 0 1010.5 10.5z"/></svg>',
+  sun:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.5 12h-2M21.5 12h-2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg>',
+};
 
 /* ---------- Hoy ---------- */
 function mastHTML(ed, min) {
   return `<header class="mast">
-    <div class="mast-meta"><span>Madrid</span><a href="#archivo">${ed ? "Edición nº " + esc(ed.number) + " · " : ""}Archivo ›</a></div>
+    <div class="mast-meta"><span class="mm-l">${themeBtn()}Madrid</span><a href="#archivo">${ed ? "Edición nº " + esc(ed.number) + " · " : ""}Archivo ›</a></div>
     <h1 class="nameplate" id="nameplate" title="Recargar">El Parte</h1>
     <div class="dateline">${ed ? esc(dLong(ed.date)) + (min ? ` · ${min} min de lectura` : "") : esc(dLong(new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Madrid"}).format(new Date())))}</div>
   </header>`;
@@ -481,22 +539,24 @@ function itemHTML(it) {
     const name = s.name || host(s.url), n = seen[name] = (seen[name] || 0) + 1;
     return `<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener" data-src>${esc(n > 1 ? `${name} (${n})` : name)}</a>`;
   }).join("<span>·</span>");
-  return `<article class="item" data-id="${esc(it.id)}">
-    ${it.kind === "idea" ? `<div class="kind">${it.mode === "explore" ? "Idea · salto" : "Idea"}${it.line ? " · " + esc(lineName(it.line)) : ""}</div>` : it.kind && KIND[it.kind] ? `<div class="kind">${KIND[it.kind]}</div>` : ""}
+  const en = it.lang === "en", K = en ? KIND_EN : KIND;
+  return `<article class="item" data-id="${esc(it.id)}"${it.lang ? ` lang="${en ? "en" : "es"}"` : ""}${r && it.kind !== "idea" ? ` data-r="${r}"` : ""}><div class="sw-in">
+    ${it.kind === "idea" ? `<div class="kind">${it.mode === "explore" ? (en ? "Idea · leap" : "Idea · salto") : "Idea"}${it.line ? " · " + esc(lineName(it.line)) : ""}</div>` : it.kind && K[it.kind] ? `<div class="kind">${K[it.kind]}</div>` : ""}
     <h3>${esc(it.title)}</h3>
     <p class="sum">${inline(esc(it.summary))}</p>
-    ${it.why ? `<p class="why"><b>Por qué te importa</b>${inline(esc(it.why))}</p>` : ""}
+    ${it.why ? `<p class="why"><b>${en ? "Why it matters" : "Por qué te importa"}</b>${inline(esc(it.why))}</p>` : ""}
     ${it.chart ? chartHTML(it.chart) : ""}
-    ${it.body ? `<details class="more"><summary>Leer más</summary><div class="md">${md(it.body)}</div></details>` : ""}
+    ${it.body ? `<details class="more"><summary>${en ? "Read more" : "Leer más"}</summary><div class="md">${md(it.body)}</div></details>` : ""}
     ${it.kind === "idea" ? `<div class="foot"><div class="srcs">${srcs}</div></div>${rateHTML(it.idea && it.idea !== "new" ? it.idea : it.id)}` : `<div class="foot">
       <div class="srcs">${srcs}</div>
       <div class="react" role="group" aria-label="Tu reacción">
-        <button data-r="up" aria-pressed="${r === "up"}">Útil</button>
+        <button data-r="up" aria-pressed="${r === "up"}">Me gusta</button>
         <button data-r="down" aria-pressed="${r === "down"}">Menos</button>
-        <button data-r="more" aria-pressed="${r === "more"}">A fondo</button>
+        <button data-r="more" aria-pressed="${r === "more"}">Más de esto</button>
       </div>
+      <button class="rstate" data-r="${r}" ${r ? "" : "hidden"} aria-label="Quitar tu reacción">${r ? `${ICO[r]}${RLBL[r]} <i>✕</i>` : ""}</button>
     </div>`}
-  </article>`;
+  </div></article>`;
 }
 function editionHTML(ed, isLatest) {
   const items = (ed.sections || []).flatMap(s => s.items || []);
@@ -514,6 +574,7 @@ function editionHTML(ed, isLatest) {
     }).join("")}</div>${asof ? `<div class="pulse-asof">${esc(asof)}</div>` : ""}</div>`;
   }
   if (ed.editor_note) h += `<p class="note">${inline(esc(ed.editor_note))}<span class="sig">— El editor</span></p>`;
+  if (isLatest && LS.get("gestures", 0) < 3 && !LS.get("hintOff")) h += `<div class="swhint" id="swhint"><svg viewBox="0 0 34 22"><path d="M3 11h28M25 5l6 6-6 6M9 5l-6 6 6 6"/></svg><span lang="en">Swipe a story <b>right</b> if you like it, <b>left</b> for less. <b>Double-tap</b> for more of it.</span><button data-hintoff aria-label="Hide tip">×</button></div>`;
   for (const s of ed.sections || []) {
     if (!s.items?.length) continue;
     h += `<section class="sec"><h2 class="kicker rule">${esc(s.title)}</h2>${s.items.map(itemHTML).join("")}</section>`;
@@ -637,13 +698,14 @@ function showMailbox() {
   <section class="block" id="props-wrap" hidden><h2 class="kicker rule">Propuestas para ti</h2><ul class="msgs" id="props"></ul></section>
   <section class="block"><h2 class="kicker rule">Novedades</h2><div class="md" id="news"><p class="hint">Cargando…</p></div></section>
   <section class="block"><h2 class="kicker rule">Lo que el editor sabe de ti</h2><div class="md" id="reader"><p class="hint">Cargando…</p></div></section>
-  <section class="block"><h2 class="kicker rule">Conexión</h2><div id="conn"></div></section>
-  <section class="block"><h2 class="kicker rule">Cómo funciona</h2><div class="md">
-    <p>Cada noche, sobre las 2:15, <strong>el reportero</strong> reparte la lectura entre varios ayudantes, uno por tema, dirige la mesa de ideas y deja los candidatos sobre la mesa. Sobre las 4:45 <strong>el editor</strong> los juzga: tira lo repetido, lo flojo y lo que no te aporta, y publica la edición.</p>
-    <p>El editor aprende de cómo usas El Parte: qué lees y cuánto rato, qué abres, qué marcas como <em>Útil</em>, <em>Menos</em> o <em>A fondo</em>, cómo puntúas las ideas y lo que le escribes aquí. Con eso entrena al reportero y a la mesa de ideas.</p>
-    <p>Los viernes por la tarde, antes de que se renueve tu uso semanal, <strong>el arquitecto</strong> mira la semana entera y mejora la app y la forma de trabajar del equipo. Ningún agente edita sus propias instrucciones; todos los cambios aparecen en <em>Novedades</em>.</p>
-    <p>Míralo todo, en visual, en <a href="#redaccion">Redacción</a>.</p>
-    <p>Todo vive en GitHub: <a href="https://github.com/${OWNER}/${REPO}">${OWNER}/${REPO}</a>. Tus intereses están en <a href="https://github.com/${OWNER}/${REPO}/blob/main/ME.md">ME.md</a>: edítalo cuando quieras.</p>
+  <section class="block"><h2 class="kicker rule">Appearance</h2><div class="seg" id="themeseg" role="group" aria-label="Appearance">${[["auto", "Auto"], ["light", "Light"], ["dark", "Dark"]].map(([k, l]) => `<button data-theme-set="${k}" aria-pressed="${(LS.get("theme", "") || "auto") === k}">${l}</button>`).join("")}</div><p class="hint" style="margin-top:8px">Auto follows your phone. The moon/sun next to “Madrid” on the front page switches too.</p></section>
+  <section class="block"><h2 class="kicker rule">Connect GitHub</h2><div id="conn"></div></section>
+  <section class="block"><h2 class="kicker rule">How it works</h2><div class="md">
+    <p>Every night around 2:15, <strong>the reporter</strong> splits the reading among several helpers, one per beat, runs the ideas desk and leaves the candidates on the desk. Around 4:45 <strong>the editor</strong> judges them: drops repeats, weak stories and anything that doesn't add to your day, and publishes the edition. Each story stays in the language of its source; nothing is translated for the sake of it.</p>
+    <p>The editor learns from how you use El Parte: what you read and for how long, what you open, which stories you <strong>swipe right</strong> (like) or <strong>left</strong> (less of this), which ones you <strong>double-tap</strong> (more of this, dig deeper), how you rate ideas and what you write here. It uses all that to coach the reporter and the ideas desk.</p>
+    <p>On Friday afternoons, before your weekly usage resets, <strong>the architect</strong> looks at the whole week and improves the app and how the team works. No agent edits its own instructions; every change shows up under <em>Novedades</em>.</p>
+    <p>See it all, visually, in <a href="#redaccion">Redacción</a>.</p>
+    <p>Everything lives on GitHub: <a href="https://github.com/${OWNER}/${REPO}">${OWNER}/${REPO}</a>. Your interests are in <a href="https://github.com/${OWNER}/${REPO}/blob/main/ME.md">ME.md</a>: edit it whenever you like.</p>
   </div></section>`;
   renderConn();
   getText("memory/reader.md").then(t => $("#reader").innerHTML = md(t.replace(/^\s*#\s[^\n]*\n/, ""))).catch(() => $("#reader").innerHTML = `<p class="hint">No disponible.</p>`);
@@ -664,31 +726,31 @@ function renderConn() {
   const c = $("#conn"); if (!c) return;
   const t = GHT.token(), pend = Sig.q.length, last = LS.get("lastSync", "");
   if (t) {
-    c.innerHTML = `<p class="hint"><span class="ok">Conectado.</span> Lo que lees y tus reacciones llegan al editor.
-      ${pend ? `${pend} señales pendientes de enviar.` : "Todo enviado."}${last ? ` Último envío: ${esc(dRel(last))}.` : ""}</p>
-      <div class="row"><button class="btn ghost" id="sync">Enviar ahora</button><button class="btn ghost" id="disc">Desconectar</button></div>`;
-    $("#sync").onclick = async () => { await Sig.flush(); renderConn(); toast(Sig.q.length ? "No se ha podido enviar" : "Enviado"); };
+    c.innerHTML = `<p class="hint"><span class="ok">Connected.</span> What you read and how you react reaches the editor.
+      ${pend ? `${pend} signals waiting to be sent.` : "Everything sent."}${last ? ` Last sent: ${esc(dRel(last))}.` : ""}</p>
+      <div class="row"><button class="btn ghost" id="sync">Send now</button><button class="btn ghost" id="disc">Disconnect</button></div>`;
+    $("#sync").onclick = async () => { await Sig.flush(); renderConn(); toast(Sig.q.length ? "Couldn't send" : "Sent"); };
     $("#disc").onclick = () => { LS.del("token"); LS.del("sigIssue"); renderConn(); };
   } else {
-    const link = "https://github.com/settings/personal-access-tokens/new?name=El+Parte&description=" + encodeURIComponent("La app El Parte publica tus señales y mensajes al editor como issues en el-parte.") + "&expires_in=366&issues=write";
-    c.innerHTML = `<p class="hint">Para que el editor aprenda de lo que lees, conecta El Parte con GitHub una vez (1 minuto). Hasta entonces tus reacciones se guardan en este móvil y no se pierden${pend ? ` (${pend} pendientes)` : ""}.</p>
+    const link = "https://github.com/settings/personal-access-tokens/new?name=El+Parte&description=" + encodeURIComponent("The El Parte app posts your signals and messages to the editor as issues in el-parte.") + "&expires_in=366&issues=write";
+    c.innerHTML = `<p class="hint">So the editor can learn from what you read, connect El Parte to GitHub once (1 minute). Until then your reactions are kept on this phone and nothing is lost${pend ? ` (${pend} waiting)` : ""}.</p>
       <ol class="steps">
-        <li><a class="btn small" href="${link}" target="_blank" rel="noopener">Crear la llave en GitHub</a><br>Se abre ya rellenada (nombre, 1 año, permiso solo para <em>Issues</em>).</li>
-        <li>En <em>Repository access</em> toca <strong>Only select repositories</strong> y elige <strong>el-parte</strong>.</li>
-        <li>Abajo, <strong>Generate token</strong>, y cópialo.</li>
-        <li>Vuelve aquí y pégalo. Se guarda solo en este móvil.</li>
+        <li><a class="btn small" href="${link}" target="_blank" rel="noopener">Create the key on GitHub</a><br>It opens already filled in (name, 1 year, permission for <em>Issues</em> only).</li>
+        <li>Under <em>Repository access</em>, tap <strong>Only select repositories</strong> and pick <strong>el-parte</strong>.</li>
+        <li>At the bottom, tap <strong>Generate token</strong> and copy it.</li>
+        <li>Come back here and paste it. It's stored only on this phone.</li>
       </ol>
       <div class="row"><input type="password" id="tok" placeholder="github_pat_…" autocomplete="off" autocapitalize="off" spellcheck="false"></div>
-      <div class="row"><button class="btn ghost" id="paste" type="button">Pegar</button><button class="btn" id="save">Conectar</button></div>`;
-    $("#paste").onclick = async () => { try { const t = (await navigator.clipboard.readText()).trim(); if (t) { $("#tok").value = t; $("#save").click(); } } catch { $("#tok").focus(); toast("Mantén pulsado el campo y elige Pegar."); } };
+      <div class="row"><button class="btn ghost" id="paste" type="button">Paste</button><button class="btn" id="save">Connect</button></div>`;
+    $("#paste").onclick = async () => { try { const t = (await navigator.clipboard.readText()).trim(); if (t) { $("#tok").value = t; $("#save").click(); } } catch { $("#tok").focus(); toast("Press and hold the field, then choose Paste."); } };
     $("#save").onclick = async () => {
       const val = $("#tok").value.trim(); if (!val) return;
       LS.set("token", val);
       try {
         const n = await GHT.signalsIssue();
         await GHT.api(`/issues/${n}/comments`, {method:"POST", body:JSON.stringify({body:"📱 El Parte conectado desde el móvil."})});
-        await Sig.flush(); toast("Conectado. Tus señales ya llegan al editor.");
-      } catch { LS.del("token"); LS.del("sigIssue"); toast("Esa llave no puede escribir en el-parte. Revisa: Only select repositories → el-parte, e Issues: Read and write."); }
+        await Sig.flush(); toast("Connected. Your signals now reach the editor.");
+      } catch { LS.del("token"); LS.del("sigIssue"); toast("That key can't write to el-parte. Check: Only select repositories → el-parte, and Issues: Read and write."); }
       renderConn();
     };
   }
@@ -870,6 +932,20 @@ function ago(iso) {
   if (s < 86400) return `hace ${Math.round(s / 3600)} h`;
   const d = Math.round(s / 86400); return d === 1 ? "ayer" : `hace ${d} días`;
 }
+const DAY_EN = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
+function agoEN(iso) {
+  const s = (Date.now() - new Date(iso)) / 1000;
+  if (!(s >= 0)) return "";
+  if (s < 3600) return `${Math.max(1, Math.round(s / 60))} min ago`;
+  if (s < 86400) return `${Math.round(s / 3600)} h ago`;
+  const d = Math.round(s / 86400); return d === 1 ? "yesterday" : `${d} days ago`;
+}
+const whenEN = a => {
+  const d = a.when?.days || "daily", t = a.when?.time || "";
+  if (d === "daily") return `${hm(t) < 7 * 60 ? "every night" : "every day"} at ${t}`;
+  return d.split(",").map(x => (DAY_EN[DAYS[x.trim()]] || x) + "s").join(" and ") + ` at ${t}`;
+};
+const dEN = (iso, o = {weekday:"long", day:"numeric", month:"long"}) => new Date(iso + "T12:00:00").toLocaleDateString("en-GB", o);
 const whenES = a => {
   const d = a.when?.days || "daily", t = a.when?.time || "";
   if (d === "daily") return `${hm(t) < 7 * 60 ? "cada noche" : "cada día"} a las ${t}`;
@@ -937,13 +1013,13 @@ async function liveStatus(team, list, now) {
   }
   return {live:null};
 }
-const LIVE_TXT = {reporter:"El reportero está leyendo el mundo con sus ayudantes.", editor:"El editor está eligiendo y escribiendo tu edición.", architect:"El arquitecto está revisando la semana."};
+const LIVE_TXT = {reporter:"The reporter and its helpers are reading the world.", editor:"The editor is choosing and writing your edition.", architect:"The architect is reviewing the week."};
 function statusHTML(team, st, now, edToday) {
-  if (st.live) return `<div class="status live"><i></i><span><b>En marcha.</b> ${LIVE_TXT[st.live] || ""} Lleva ${inDur(st.since)}.</span></div>`;
+  if (st.live) return `<div class="status live"><i></i><span><b>Working now.</b> ${LIVE_TXT[st.live] || ""} Started ${inDur(st.since)} ago.</span></div>`;
   const nx = team.agents.map(a => ({a, m:nextRun(a, now)})).filter(x => x.m != null).sort((x, y) => x.m - y.m)[0];
   let day = "";
-  if (nx) { const k = Math.floor((now.min + nx.m) / 1440); day = k === 0 ? "" : k === 1 ? "mañana " : "el " + DAY_ES[(now.wd + k) % 7] + " "; }
-  return `<div class="status"><i></i><span>${edToday ? "Tu edición de hoy ya está lista." : "La redacción descansa."}${nx ? ` Próximo turno: <b>${esc(nx.a.name)}</b>, ${day}a las ${esc(nx.a.when.time)} (en ${inDur(nx.m)}).` : ""}</span></div>`;
+  if (nx) { const k = Math.floor((now.min + nx.m) / 1440); day = k === 0 ? "" : k === 1 ? "tomorrow " : "on " + DAY_EN[(now.wd + k) % 7] + " "; }
+  return `<div class="status"><i></i><span>${edToday ? "Today's edition is ready." : "The newsroom is resting."}${nx ? ` Next shift: <b>${esc(nx.a.name)}</b>, ${day}at ${esc(nx.a.when.time)} (in ${inDur(nx.m)}).` : ""}</span></div>`;
 }
 
 function nightSVG(ctx, live) {
@@ -985,7 +1061,7 @@ function nightSVG(ctx, live) {
   // your signals loop back to the editor
   const lp = path("flp", `M${cx + 21},${yT}H${W - 18}Q${W - 6},${yT} ${W - 6},${yT - 12}V${yE + 12}Q${W - 6},${yE} ${W - 18},${yE}H${cx + 120}`, NC.ink, `class="loop" stroke-opacity=".55" marker-end="url(#ahI)"`);
   dots += dot(lp, NC.ink, 3.4, -0.4, 2.2) + dot(lp, NC.ink, 3.4, -2.1, 2.2);
-  lines += `<text x="${W - 14}" y="${yT - 8}" font-size="10.5" fill="${NC.mute}" text-anchor="end">tus señales</text>`;
+  lines += `<text x="${W - 14}" y="${yT - 8}" font-size="10.5" fill="${NC.mute}" text-anchor="end">your signals</text>`;
   // the architect looks after the whole team
   const ap = path("fap", `M${cx - 118},${yA}H18Q8,${yA} 8,${yA - 10}V${yR + 10}Q8,${yR} 18,${yR}H${cx - 120}`, NC.opus, `stroke-dasharray="1.5 4" stroke-linecap="round" stroke-opacity=".75" marker-end="url(#ahO)"`);
   lines += `<path d="M8,${yE}H${cx - 120}" fill="none" stroke="${NC.opus}" stroke-width="1.4" stroke-dasharray="1.5 4" stroke-linecap="round" stroke-opacity=".75" marker-end="url(#ahO)"/>`;
@@ -993,10 +1069,10 @@ function nightSVG(ctx, live) {
   // nodes
   const g = (id, label, inner) => `<g class="nd" data-node="${esc(id)}" tabindex="0" role="button" aria-label="${esc(label)}">${inner}</g>`;
   const glow = (x, y, w, h, rx, on) => on ? `<rect class="glow" x="${x - 5}" y="${y - 5}" width="${w + 10}" height="${h + 10}" rx="${rx + 5}" fill="none" stroke="${NC.opus}" stroke-width="2"/>` : "";
-  nodes += g("world", "El mundo", `<rect class="box" x="${cx - 92}" y="${wy - 20}" width="184" height="40" rx="20" fill="${NC.node}" stroke="${NC.line}"/>
+  nodes += g("world", "The world", `<rect class="box" x="${cx - 92}" y="${wy - 20}" width="184" height="40" rx="20" fill="${NC.node}" stroke="${NC.line}"/>
     <g transform="translate(${cx - 70},${wy})" fill="none" stroke="${NC.mute}" stroke-width="1.2"><circle r="9"/><ellipse rx="4" ry="9"/><path d="M-9,0H9M-7.5,-4.5H7.5M-7.5,4.5H7.5"/></g>
-    <text x="${cx + 8}" y="${wy - 3}" text-anchor="middle" class="tt" font-size="14" fill="${NC.ink}">El mundo</text>
-    <text x="${cx + 8}" y="${wy + 11}" text-anchor="middle" font-size="10.5" fill="${NC.mute}">${desk?.meta?.sources ? esc(desk.meta.sources) + " fuentes anoche" : "medios, webs y datos"}</text>`);
+    <text x="${cx + 8}" y="${wy - 3}" text-anchor="middle" class="tt" font-size="14" fill="${NC.ink}">The world</text>
+    <text x="${cx + 8}" y="${wy + 11}" text-anchor="middle" font-size="10.5" fill="${NC.mute}">${desk?.meta?.sources ? esc(desk.meta.sources) + " sources last night" : "news, sites and data"}</text>`);
   chips.forEach(c => {
     const col = modelColor(c.model), on = live === "reporter";
     nodes += g("beat:" + c.id, c.name, `${on ? `<rect class="glow" x="${f1(c.x - 3)}" y="${c.y - 3}" width="${c.w + 6}" height="${chipH + 6}" rx="10" fill="none" stroke="${col}" stroke-width="1.5"/>` : ""}
@@ -1009,63 +1085,63 @@ function nightSVG(ctx, live) {
     <rect class="box" x="${cx - 118}" y="${y - 25}" width="236" height="50" rx="12" fill="${NC.node}" stroke="${NC.line}"/>
     <rect x="${cx - 108}" y="${y - 13}" width="4" height="26" rx="2" fill="${modelColor(a.model)}"/>
     <text x="${cx - 94}" y="${y - 2}" class="tt" font-size="16" fill="${NC.ink}">${esc(a.name)}</text>
-    <text x="${cx - 94}" y="${y + 14}" font-size="10.5" fill="${NC.mute}">${esc(a.model)} · ${esc(a.when?.days === "daily" ? "cada noche" : "viernes")} ${esc(a.when?.time || "")}</text>
+    <text x="${cx - 94}" y="${y + 14}" font-size="10.5" fill="${NC.mute}">${esc(a.model)} · ${esc(a.when?.days === "daily" ? "nightly" : "Fridays")} ${esc(a.when?.time || "")}</text>
     ${right ? `<text x="${cx + 106}" y="${y + 4}" font-size="11" fill="${NC.mute}" text-anchor="end">${esc(right)}</text>` : ""}`);
-  nodes += agentNode(rep, yR, beats.length ? `${beats.length} ayudantes` : "");
-  nodes += agentNode(edi, yE, items.length ? `elige ${items.length}` : "");
-  nodes += agentNode(arq, yA, "cada semana");
+  nodes += agentNode(rep, yR, beats.length ? `${beats.length} helpers` : "");
+  nodes += agentNode(edi, yE, items.length ? `picks ${items.length}` : "");
+  nodes += agentNode(arq, yA, "weekly");
   // desk and edition glyphs on the spine
   const deskT = madridMin(desk?.meta?.finished_at), edT = madridMin(ed?.meta?.finished_at);
-  nodes += g("desk", "La mesa", `<rect x="${cx - 60}" y="${yD - 16}" width="200" height="32" fill="transparent"/>
+  nodes += g("desk", "The desk", `<rect x="${cx - 60}" y="${yD - 16}" width="200" height="32" fill="transparent"/>
     <rect x="${cx - 7}" y="${yD - 12}" width="16" height="21" rx="2" fill="${NC.node}" stroke="${NC.mute}"/><rect x="${cx - 10}" y="${yD - 9}" width="16" height="21" rx="2" fill="${NC.node}" stroke="${NC.ink}"/>
     <path d="M${cx - 6},${yD - 3}h8M${cx - 6},${yD + 1}h8M${cx - 6},${yD + 5}h5" stroke="${NC.mute}" stroke-width="1"/>
-    <text x="${cx + 18}" y="${yD + 4}" font-size="12" fill="${NC.ink}"><tspan font-weight="700">La mesa</tspan>${cands ? ` · ${cands} candidatos` : ""}</text>
+    <text x="${cx + 18}" y="${yD + 4}" font-size="12" fill="${NC.ink}"><tspan font-weight="700">The desk</tspan>${cands ? ` · ${cands} candidates` : ""}</text>
     ${deskT != null ? `<text x="${cx - 20}" y="${yD + 4}" font-size="11" fill="${NC.mute}" text-anchor="end">${clock(deskT)}</text>` : ""}`);
-  nodes += g("edition", "Tu edición", `<rect x="${cx - 60}" y="${yP - 16}" width="200" height="32" fill="transparent"/>
+  nodes += g("edition", "Your edition", `<rect x="${cx - 60}" y="${yP - 16}" width="200" height="32" fill="transparent"/>
     <rect x="${cx - 11}" y="${yP - 12}" width="22" height="24" rx="2" fill="${NC.ink}"/><path d="M${cx - 7},${yP - 6}h14M${cx - 7},${yP - 1}h6M${cx - 7},${yP + 3}h6M${cx - 7},${yP + 7}h6" stroke="#171B26" stroke-width="1.3"/><rect x="${cx + 1}" y="${yP - 2}" width="6" height="10" fill="#171B26" opacity=".35"/>
-    <text x="${cx + 18}" y="${yP + 4}" font-size="12" fill="${NC.ink}"><tspan font-weight="700">Tu edición</tspan>${items.length ? ` · ${items.length} piezas` : ""}</text>
+    <text x="${cx + 18}" y="${yP + 4}" font-size="12" fill="${NC.ink}"><tspan font-weight="700">Your edition</tspan>${items.length ? ` · ${items.length} stories` : ""}</text>
     ${edT != null ? `<text x="${cx - 20}" y="${yP + 4}" font-size="11" fill="${NC.mute}" text-anchor="end">${clock(edT)}</text>` : ""}`);
-  nodes += g("you", "Tú", `${live ? "" : `<circle class="glow" cx="${cx}" cy="${yT}" r="25" fill="none" stroke="${NC.ink}" stroke-width="1.5"/>`}
+  nodes += g("you", "You", `${live ? "" : `<circle class="glow" cx="${cx}" cy="${yT}" r="25" fill="none" stroke="${NC.ink}" stroke-width="1.5"/>`}
     <circle class="box" cx="${cx}" cy="${yT}" r="20" fill="${NC.node}" stroke="${NC.ink}" stroke-width="1.5"/>
-    <text x="${cx}" y="${yT + 5}" text-anchor="middle" class="tt" font-size="15" fill="${NC.ink}">Tú</text>
-    <text x="${cx}" y="${yT + 39}" text-anchor="middle" font-size="10.5" fill="${NC.mute}">lees · reaccionas · puntúas · escribes</text>`);
-  return `<svg class="flow" viewBox="0 0 ${W} ${H}" role="img" aria-label="Diagrama: el mundo, los ayudantes, el reportero, la mesa, el editor, tu edición y tú; tus señales vuelven al editor; el arquitecto revisa todo cada viernes."><defs>${defs}</defs>${bg}${lines}${dots}${nodes}</svg>`;
+    <text x="${cx}" y="${yT + 5}" text-anchor="middle" class="tt" font-size="15" fill="${NC.ink}">You</text>
+    <text x="${cx}" y="${yT + 39}" text-anchor="middle" font-size="10.5" fill="${NC.mute}">read · swipe · rate · write</text>`);
+  return `<svg class="flow" viewBox="0 0 ${W} ${H}" role="img" aria-label="Diagram: the world, the helpers, the reporter, the desk, the editor, your edition and you; your signals flow back to the editor; the architect reviews everything every Friday."><defs>${defs}</defs>${bg}${lines}${dots}${nodes}</svg>`;
 }
 
 function nodeDetailHTML(id, ctx) {
   const {team, desk, ed} = ctx, items = edItems(ed), gh = f => `https://github.com/${OWNER}/${REPO}/blob/main/${f}`;
-  const link = (f, t = "Leer sus instrucciones") => f ? `<p><a href="${esc(gh(f))}" target="_blank" rel="noopener">${t} ›</a></p>` : "";
+  const link = (f, t = "Read its instructions") => f ? `<p><a href="${esc(gh(f))}" target="_blank" rel="noopener">${t} ›</a></p>` : "";
   const box = (t, m, p, extra = "") => `<b>${esc(t)}</b>${m ? `<div class="m">${m}</div>` : ""}<p>${p}</p>${extra}`;
   if (id.startsWith("beat:")) {
     const b = teamBeats(team, desk).find(x => "beat:" + x.id === id); if (!b) return "";
-    const role = b.role || `Lee a fondo lo suyo (${esc(b.name)}) y trae candidatos con fuentes. Usa Sonnet: rápido y más barato para leer mucho; el reportero comprueba lo dudoso.`;
-    return box(b.name, `${esc(cap(b.model))} · ayudante del reportero`, esc(role), (b.n != null ? `<p>Anoche trajo <b>${esc(b.n)}</b> candidatos.</p>` : "") + link(b.file));
+    const role = b.role || `Reads deeply on its own beat (${esc(b.name)}) and brings back sourced candidates. Runs on Sonnet: fast and cheaper for reading a lot; the reporter double-checks anything doubtful.`;
+    return box(b.name, `${esc(cap(b.model))} · reporter's helper`, esc(role), (b.n != null ? `<p>Last night it brought <b>${esc(b.n)}</b> candidates.</p>` : "") + link(b.file));
   }
   const a = team.agents.find(x => x.id === id);
   if (a) {
     let run = "";
-    if (a.id === "reporter" && desk?.meta) run = `Anoche: ${madridMin(desk.meta.started_at) != null ? "empezó a las " + clock(madridMin(desk.meta.started_at)) : ""}${mins(desk.meta) != null ? `, trabajó ${inDur(mins(desk.meta))}` : ""}${desk.meta.subagents ? `, con ${desk.meta.subagents} ayudantes` : ""}${desk.candidates ? ` y dejó ${desk.candidates.length} candidatos` : ""}.`;
-    if (a.id === "editor" && ed) run = `Hoy: ${ed.meta?.desk_candidates ? `de ${ed.meta.desk_candidates} candidatos ` : ""}publicó ${items.length} piezas${mins(ed.meta) != null ? ` en ${inDur(mins(ed.meta))}` : ""}.`;
-    return box(a.name, `${esc(a.model)} · ${esc(whenES(a))}`, esc(a.role || ""), (run ? `<p>${esc(run)}</p>` : "") + link(a.file));
+    if (a.id === "reporter" && desk?.meta) run = `Last night: ${madridMin(desk.meta.started_at) != null ? "started at " + clock(madridMin(desk.meta.started_at)) : ""}${mins(desk.meta) != null ? `, worked ${inDur(mins(desk.meta))}` : ""}${desk.meta.subagents ? `, with ${desk.meta.subagents} helpers` : ""}${desk.candidates ? `, and left ${desk.candidates.length} candidates` : ""}.`;
+    if (a.id === "editor" && ed) run = `Today: ${ed.meta?.desk_candidates ? `out of ${ed.meta.desk_candidates} candidates it ` : "it "}published ${items.length} stories${mins(ed.meta) != null ? ` in ${inDur(mins(ed.meta))}` : ""}.`;
+    return box(a.name, `${esc(a.model)} · ${esc(whenEN(a))}`, esc(a.role || ""), (run ? `<p>${esc(run)}</p>` : "") + link(a.file));
   }
   const R = LS.get("reads", {}), week = Object.entries(R).filter(([d]) => d >= madrid(new Date(Date.now() - 7 * 86400000)).date).reduce((n, [, v]) => n + v.length, 0);
   const rated = Object.values(ratings).filter(Boolean).length;
   return {
-    world: () => box("El mundo", "", `Medios, webs oficiales, datos de mercado y lo que pidas en el buzón. Cada ayudante busca y lee lo suyo; nada se publica sin fuente.${desk?.meta?.sources ? ` Anoche se consultaron <b>${esc(desk.meta.sources)}</b> fuentes.` : ""}`),
-    desk: () => box("La mesa", "desk/" + esc(desk?.date || "FECHA") + ".json", `Los candidatos del reportero, con sus fuentes y notas para el editor. Más de lo que te llega: el editor descarta lo repetido, lo flojo y lo que no te aporta.${desk?.candidates ? ` Anoche: <b>${desk.candidates.length}</b> candidatos.` : ""}`, desk?.date ? link(`desk/${desk.date}.json`, "Ver la mesa de anoche") : ""),
-    edition: () => box("Tu edición", ed ? esc(dLong(ed.date)) : "", `Lo que el editor decide que merece tu tiempo: lo esencial, unas pocas piezas bien contadas y 2 o 3 ideas.${items.length ? ` Hoy: <b>${items.length}</b> piezas.` : ""}`, `<p><a href="#hoy">Leer la edición ›</a></p>`),
-    you: () => box("Tú", "", `Lees, marcas <em>Útil</em>, <em>Menos</em> o <em>A fondo</em>, puntúas ideas y escribes al buzón. Cada noche el editor lo lee y ajusta al equipo; nadie más decide qué te importa.${week || rated ? ` Esta semana has leído <b>${week}</b> piezas${rated ? ` y tienes <b>${rated}</b> ideas puntuadas` : ""}.` : ""}`, GHT.token() ? "" : `<p><a href="#buzon">Conecta GitHub en el Buzón para que tus señales lleguen ›</a></p>`),
+    world: () => box("The world", "", `News outlets, official sites, market data and whatever you ask for in the Buzón. Each helper searches and reads its own beat; nothing is published without a source.${desk?.meta?.sources ? ` Last night they checked <b>${esc(desk.meta.sources)}</b> sources.` : ""}`),
+    desk: () => box("The desk", "desk/" + esc(desk?.date || "DATE") + ".json", `The reporter's candidates, with sources and notes for the editor. More than reaches you: the editor drops repeats, weak stories and anything that doesn't add to your day.${desk?.candidates ? ` Last night: <b>${desk.candidates.length}</b> candidates.` : ""}`, desk?.date ? link(`desk/${desk.date}.json`, "See last night's desk") : ""),
+    edition: () => box("Your edition", ed ? esc(dEN(ed.date)) : "", `What the editor decides deserves your time: the essentials, a few stories told well, and 2 or 3 ideas. Each story is in the language of its source.${items.length ? ` Today: <b>${items.length}</b> stories.` : ""}`, `<p><a href="#hoy">Read the edition ›</a></p>`),
+    you: () => box("You", "", `You read, swipe stories right (like) or left (less), double-tap for more, rate ideas and write to the Buzón. Every night the editor reads all of it and adjusts the team; nobody else decides what matters to you.${week || rated ? ` This week you've read <b>${week}</b> stories${rated ? ` and rated <b>${rated}</b> ideas` : ""}.` : ""}`, GHT.token() ? "" : `<p><a href="#buzon">Connect GitHub in the Buzón so your signals reach the editor ›</a></p>`),
   }[id]?.() || "";
 }
 
 function numbersHTML(desk, ed) {
-  const head = `<section class="block"><h2 class="kicker rule">Anoche, en números</h2>`;
-  if (!desk && !ed) return head + `<p class="empty">Después de la primera noche verás aquí cuánto leyó el equipo, cuánto descartó el editor y cuánto llegó a tu móvil.</p></section>`;
+  const head = `<section class="block"><h2 class="kicker rule">Last night, in numbers</h2>`;
+  if (!desk && !ed) return head + `<p class="empty">After the first night you'll see here how much the team read, how much the editor cut and how much reached your phone.</p></section>`;
   const items = edItems(ed), nIdeas = items.filter(i => i.kind === "idea").length;
   const work = [mins(desk?.meta), mins(ed?.meta)].filter(x => x != null);
-  const tiles = [[work.length ? work.reduce((a, b) => a + b, 0) : null, "minutos de trabajo"], [desk?.meta?.subagents ?? null, "ayudantes"], [ed ? nIdeas : null, nIdeas === 1 ? "idea" : "ideas"]].filter(t => t[0] != null);
+  const tiles = [[work.length ? work.reduce((a, b) => a + b, 0) : null, "minutes of work"], [desk?.meta?.subagents ?? null, "helpers"], [ed ? nIdeas : null, nIdeas === 1 ? "idea" : "ideas"]].filter(t => t[0] != null);
   const reads = ed ? (LS.get("reads", {})[ed.date] || []).length : null;
-  const rows = [["Fuentes consultadas", desk?.meta?.sources], ["En la mesa", desk?.candidates?.length], ["Publicadas", ed ? items.length : null], ["Leídas por ti", reads]].filter(r => typeof r[1] === "number");
+  const rows = [["Sources checked", desk?.meta?.sources], ["On the desk", desk?.candidates?.length], ["Published", ed ? items.length : null], ["Read by you", reads]].filter(r => typeof r[1] === "number");
   let viz = "";
   if (rows.length >= 2) {
     const W = 340, lw = 128, x1 = W - 40, rowH = 34, bh = 18, max = Math.max(...rows.map(r => r[1]), 1), H = rows.length * rowH;
@@ -1074,13 +1150,13 @@ function numbersHTML(desk, ed) {
       const y = i * rowH + (rowH - bh) / 2, X = lw + v / max * (x1 - lw);
       s += `<text x="0" y="${y + bh / 2 + 4}" font-size="12.5" fill="var(--ink2)">${esc(l)}</text>`;
       s += `<rect x="${lw}" y="${y}" width="${x1 - lw}" height="${bh}" rx="4" fill="var(--grid)"/>`;
-      s += `<path d="${hbarP(lw, X, y, bh)}" fill="${i === rows.length - 1 && l === "Leídas por ti" ? "var(--ink2)" : "var(--mark)"}"/>`;
+      s += `<path d="${hbarP(lw, X, y, bh)}" fill="${i === rows.length - 1 && l === "Read by you" ? "var(--ink2)" : "var(--mark)"}"/>`;
       s += `<text x="${f1(Math.max(X, lw) + 6)}" y="${y + bh / 2 + 4.5}" font-size="13" font-weight="700" fill="var(--ink)">${esc(NUM(v))}</text>`;
-      pts.push({x:X, y:y + bh / 2, ty:y, t:`${NUM(v)} · ${l.toLowerCase()}`, s:i ? `${Math.round(v / (rows[0][1] || 1) * 100)} % del primer paso` : ""});
+      pts.push({x:X, y:y + bh / 2, ty:y, t:`${NUM(v)} · ${l.toLowerCase()}`, s:i ? `${Math.round(v / (rows[0][1] || 1) * 100)}% of the first step` : ""});
     });
-    viz = `<h3 class="vh">Del mundo a tu móvil</h3><svg class="viz" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(rows.map(r => r[0] + " " + r[1]).join(", "))}" ${svgPts(pts, "y")}>${s}</svg>`;
+    viz = `<h3 class="vh">From the world to your phone</h3><svg class="viz" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(rows.map(r => r[0] + " " + r[1]).join(", "))}" ${svgPts(pts, "y")}>${s}</svg>`;
   }
-  return head + (ed ? `<p class="hint" style="margin-top:10px">Edición del ${esc(dShort(ed.date).toLowerCase())}.</p>` : "") +
+  return head + (ed ? `<p class="hint" style="margin-top:10px">Edition of ${esc(dEN(ed.date))}.</p>` : "") +
     (tiles.length ? `<div class="stats">${tiles.map(([n, l]) => `<div class="stat"><div class="n">${esc(NUM(n))}</div><div class="l">${esc(l)}</div></div>`).join("")}</div>` : "") + viz + `</section>`;
 }
 
@@ -1099,12 +1175,12 @@ function cutHTML(desk, ed) {
     s += `<text x="0" y="${y + bh / 2 + 4}" font-size="12.5" fill="var(--ink2)">${esc(trunc(name, 15))}</text>`;
     s += `<path d="${hbarP(lw, Xn, y, bh)}" fill="var(--dim)"/>`;
     if (r.p) s += `<path d="${hbarP(lw, Xp, y + 4, bh - 8)}" fill="var(--mark)" stroke="var(--paper)" stroke-width="2" paint-order="stroke"/>`;
-    s += `<text x="${f1(Xn + 6)}" y="${y + bh / 2 + 4.5}" font-size="12" fill="var(--ink)"><tspan font-weight="700">${r.p}</tspan> de ${r.n}</text>`;
-    pts.push({x:Xn, y:y + bh / 2, ty:y, t:`${r.p} de ${r.n} pasaron el corte`, s:name});
+    s += `<text x="${f1(Xn + 6)}" y="${y + bh / 2 + 4.5}" font-size="12" fill="var(--ink)"><tspan font-weight="700">${r.p}</tspan> of ${r.n}</text>`;
+    pts.push({x:Xn, y:y + bh / 2, ty:y, t:`${r.p} of ${r.n} made the cut`, s:name});
   });
-  return `<section class="block"><h2 class="kicker rule">El corte del editor</h2><p class="hint" style="margin-top:10px">Cuánto de lo que trajo cada tema llegó a tu edición.</p>
-    <div class="keys"><span><i style="background:var(--dim)"></i>En la mesa</span><span><i style="background:var(--mark)"></i>Publicadas</span></div>
-    <svg class="viz" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(rows.map(r => `${r.k}: ${r.p} de ${r.n}`).join(", "))}" ${svgPts(pts, "y")}>${s}</svg></section>`;
+  return `<section class="block"><h2 class="kicker rule">The editor's cut</h2><p class="hint" style="margin-top:10px">How much of what each beat brought in made it into your edition.</p>
+    <div class="keys"><span><i style="background:var(--dim)"></i>On the desk</span><span><i style="background:var(--mark)"></i>Published</span></div>
+    <svg class="viz" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(rows.map(r => `${r.k}: ${r.p} of ${r.n}`).join(", "))}" ${svgPts(pts, "y")}>${s}</svg></section>`;
 }
 
 function dialSVG(ctx) {
@@ -1131,20 +1207,20 @@ function dialSVG(ctx) {
     } else {
       const [x, y] = P(st, R);
       s += `<circle cx="${f1(x)}" cy="${f1(y)}" r="6" fill="var(--paper)" stroke="var(--opus)" stroke-width="2.5"/>`;
-      s += label(st, a.name, (a.when.days.split(",").map(d => (DAY_ES[DAYS[d.trim()]] || d).slice(0, 3)).join(", ")) + " " + a.when.time);
-      pts.push({x, y, t:`${a.name}: ${whenES(a)}`, s:a.model});
+      s += label(st, a.name, (a.when.days.split(",").map(d => (DAY_EN[DAYS[d.trim()]] || d).slice(0, 3)).join(", ")) + " " + a.when.time);
+      pts.push({x, y, t:`${a.name}: ${whenEN(a)}`, s:a.model});
     }
   }
   const rw = readingWindow();
   if (rw) {
     s += `<path d="${arc(rw[0], rw[1], R)}" fill="none" stroke="var(--ink2)" stroke-width="14" stroke-linecap="round"/>`;
-    s += label((rw[0] + rw[1]) / 2, "Tú lees", `${clock(rw[0])}–${clock(rw[1])}`);
-    const [x, y] = P((rw[0] + rw[1]) / 2, R); pts.push({x, y, t:`Sueles leer ${clock(rw[0])}–${clock(rw[1])}`, s:"según este móvil"});
+    s += label((rw[0] + rw[1]) / 2, "You read", `${clock(rw[0])}–${clock(rw[1])}`);
+    const [x, y] = P((rw[0] + rw[1]) / 2, R); pts.push({x, y, t:`You usually read ${clock(rw[0])}–${clock(rw[1])}`, s:"from this phone"});
   }
   const [nx, ny] = P(now.min, R), [ix, iy] = P(now.min, R - 13);
   s += `<line x1="${f1(ix)}" y1="${f1(iy)}" x2="${f1(nx)}" y2="${f1(ny)}" stroke="var(--ink)" stroke-width="2" stroke-linecap="round"/><circle cx="${f1(nx)}" cy="${f1(ny)}" r="5" fill="var(--ink)" stroke="var(--paper)" stroke-width="2"/>`;
-  s += `<text x="${cx}" y="${cy + 6}" text-anchor="middle" class="tt" font-size="34" fill="var(--ink)">${clock(now.min)}</text><text x="${cx}" y="${cy + 24}" text-anchor="middle" font-size="11" fill="var(--muted)">ahora en Madrid</text>`;
-  return `<svg class="viz dial" id="dial" viewBox="0 0 ${W} ${H}" role="img" aria-label="Reloj de 24 horas con los turnos del equipo" ${svgPts(pts, "xy")}>${s}</svg>`;
+  s += `<text x="${cx}" y="${cy + 6}" text-anchor="middle" class="tt" font-size="34" fill="var(--ink)">${clock(now.min)}</text><text x="${cx}" y="${cy + 24}" text-anchor="middle" font-size="11" fill="var(--muted)">now in Madrid</text>`;
+  return `<svg class="viz dial" id="dial" viewBox="0 0 ${W} ${H}" role="img" aria-label="24-hour clock with the team's shifts" ${svgPts(pts, "xy")}>${s}</svg>`;
 }
 
 function weekSVG(ctx) {
@@ -1156,7 +1232,7 @@ function weekSVG(ctx) {
   for (let k = 0; k < 7; k++) {
     const m = 420 + k * 1440, end = k === 6 ? WEEK : m + 1440;
     s += `<line x1="${f1(X(m))}" x2="${f1(X(m))}" y1="${top - 12}" y2="${H - 20}" stroke="var(--grid)"/>`;
-    s += `<text x="${f1(X((m + end) / 2))}" y="${H - 5}" text-anchor="middle" font-size="10.5" fill="var(--muted)">${DAY_ES[(5 + k) % 7].slice(0, 3)}</text>`;
+    s += `<text x="${f1(X((m + end) / 2))}" y="${H - 5}" text-anchor="middle" font-size="10.5" fill="var(--muted)">${DAY_EN[(5 + k) % 7].slice(0, 3)}</text>`;
   }
   s += `<line x1="${x1}" x2="${x1}" y1="${top - 14}" y2="${H - 20}" stroke="var(--ink)" stroke-width="1.5"/><text x="${x1}" y="${top - 18}" text-anchor="end" font-size="10.5" font-weight="700" fill="var(--ink)">↻</text>`;
   agents.forEach((a, i) => {
@@ -1170,31 +1246,31 @@ function weekSVG(ctx) {
       if (done) s += `<circle cx="${f1(x)}" cy="${y}" r="4.5" fill="var(--opus)"/>`;
       else if (past) s += `<line x1="${f1(x - 3)}" x2="${f1(x + 3)}" y1="${y}" y2="${y}" stroke="var(--dim)" stroke-width="2" stroke-linecap="round"/>`;
       else s += `<circle cx="${f1(x)}" cy="${y}" r="4" fill="var(--paper)" stroke="var(--opus)" stroke-width="1.6"/>`;
-      pts.push({x, y, t:`${a.name} · ${DAY_ES[wd]} ${a.when.time}`, s:done ? "hecho" : past ? "sin turno" : "previsto"});
+      pts.push({x, y, t:`${a.name} · ${DAY_EN[wd]} ${a.when.time}`, s:done ? "done" : past ? "no run" : "scheduled"});
     }
   });
   const nxp = X(since), lx = Math.max(x0 + 14, Math.min(x1 - 24, nxp));
-  s += `<line x1="${f1(nxp)}" x2="${f1(nxp)}" y1="${top - 12}" y2="${H - 20}" stroke="var(--accent)" stroke-width="1.5"/><text x="${f1(lx)}" y="${top - 18}" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--ink)">ahora</text>`;
-  return `<svg class="viz" viewBox="0 0 ${W} ${H}" role="img" aria-label="La semana de uso, de viernes 17:00 a viernes 17:00, con los turnos de cada agente" ${svgPts(pts, "xy")}>${s}</svg>`;
+  s += `<line x1="${f1(nxp)}" x2="${f1(nxp)}" y1="${top - 12}" y2="${H - 20}" stroke="var(--accent)" stroke-width="1.5"/><text x="${f1(lx)}" y="${top - 18}" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--ink)">now</text>`;
+  return `<svg class="viz" viewBox="0 0 ${W} ${H}" role="img" aria-label="The usage week, Friday 17:00 to Friday 17:00, with each agent's shifts" ${svgPts(pts, "xy")}>${s}</svg>`;
 }
 
 function chainHTML(team) {
-  const name = id => id === "you" ? "Tú" : team.agents.find(a => a.id === id)?.name || team.agents.flatMap(a => a.helpers || []).find(h => h.id === id)?.name || id;
+  const name = id => id === "you" ? "You" : team.agents.find(a => a.id === id)?.name || team.agents.flatMap(a => a.helpers || []).find(h => h.id === id)?.name || id;
   const model = id => team.agents.find(a => a.id === id)?.model || team.agents.flatMap(a => a.helpers || []).find(h => h.id === id)?.model || "";
   const E = team.coaching || [];
   if (!E.length) return "";
   const levels = [[...new Set(E.map(e => e.from).filter(f => !E.some(e => e.to === f)))]];
   const seen = new Set(levels[0]);
   while (levels.length < 6) { const nx = [...new Set(E.filter(e => levels[levels.length - 1].includes(e.from)).map(e => e.to))].filter(x => !seen.has(x)); if (!nx.length) break; nx.forEach(x => seen.add(x)); levels.push(nx); }
-  const ini = id => id === "you" ? "Tú" : name(id)[0];
+  const ini = id => id === "you" ? "You" : name(id)[0];
   const cls = id => /sonnet/i.test(model(id)) ? "sonnet" : model(id) ? "opus" : "you";
   let h = `<ol class="chain">`;
   levels.forEach((lv, i) => {
-    h += `<li class="lvl"><div class="avs">${lv.map(id => `<span class="av ${cls(id)}">${esc(ini(id))}</span>`).join("")}</div><h3>${lv.map(id => esc(name(id))).join(" y ")}</h3></li>`;
+    h += `<li class="lvl"><div class="avs">${lv.map(id => `<span class="av ${cls(id)}">${esc(ini(id))}</span>`).join("")}</div><h3>${lv.map(id => esc(name(id))).join(" and ")}</h3></li>`;
     const out = E.filter(e => (levels[i + 1] || []).includes(e.to) && lv.includes(e.from));
-    if (out.length) h += `<li class="edge"><span class="ar"></span><p>${[...new Set(out.map(e => e.how))].map(esc).join(", ")}, edita ${out.map(e => `<code>${esc(e.file.replace(/^agents\//, ""))}</code>`).join(" y ")}${out.map(e => `<small data-f="${esc(e.file)}"></small>`).join("")}</p></li>`;
+    if (out.length) h += `<li class="edge"><span class="ar"></span><p>${[...new Set(out.map(e => e.how))].map(esc).join(", ")}, edits ${out.map(e => `<code>${esc(e.file.replace(/^agents\//, ""))}</code>`).join(" and ")}${out.map(e => `<small data-f="${esc(e.file)}"></small>`).join("")}</p></li>`;
   });
-  return h + `</ol><p class="hint" style="margin-top:4px">Ningún agente edita sus propias instrucciones. Cada cambio queda en GitHub y en <a href="#buzon">Novedades</a>.</p>`;
+  return h + `</ol><p class="hint" style="margin-top:4px">No agent edits its own instructions. Every change is kept in GitHub and listed under <a href="#buzon">Novedades</a>.</p>`;
 }
 async function fileTimes() {
   const els = $$("#v-redaccion small[data-f]"); if (!els.length) return;
@@ -1203,38 +1279,38 @@ async function fileTimes() {
     const f = el.dataset.f;
     try {
       if (!(f in S.ftimes)) S.ftimes[f] = (await GHT.api(`/commits?path=${encodeURIComponent(f)}&per_page=1`))[0]?.commit?.committer?.date || null;
-      if (S.ftimes[f]) el.textContent = `${f.replace(/^agents\//, "")} cambió por última vez ${ago(S.ftimes[f])}`;
+      if (S.ftimes[f]) el.textContent = `${f.replace(/^agents\//, "")} last changed ${agoEN(S.ftimes[f])}`;
     } catch { S.ftimes[f] = null; }
   }
 }
 
 async function showTeam() {
   const v = $("#v-redaccion");
-  if (!v.innerHTML) v.innerHTML = `<div class="loading">Cargando la redacción…</div>`;
+  if (!v.innerHTML) v.innerHTML = `<div class="loading">Loading the newsroom…</div>`;
   let ctx;
   try { ctx = await loadTeamData(); }
-  catch (e) { console.warn(e); v.innerHTML = `<p class="empty">No se ha podido cargar la redacción.</p>`; v.dataset.ready = "1"; return; }
+  catch (e) { console.warn(e); v.innerHTML = `<p class="empty">Couldn't load the newsroom.</p>`; v.dataset.ready = "1"; return; }
   S.teamCtx = ctx;
   const {team, ed, desk, list, now} = ctx;
   const st = await liveStatus(team, list, now).catch(() => ({live:null}));
   const edToday = list[0]?.date === now.date;
   S.selNode ||= st.live || "reporter";
-  v.innerHTML = `<header class="page-h"><div class="kicker">El Parte</div><h1>Redacción</h1><p>Quién hace tu periódico, cuándo y cómo. Toca cualquier pieza del diagrama.</p></header>
+  v.innerHTML = `<header class="page-h"><div class="kicker">El Parte</div><h1>Redacción</h1><p>Who makes your paper, when, and how. Tap any part of the diagram.</p></header>
     <section class="night">
-      <div class="kicker">El turno de noche</div>
-      <h2>Cómo se hace El Parte</h2>
+      <div class="kicker">The night shift</div>
+      <h2>How El Parte gets made</h2>
       <div id="tstatus">${statusHTML(team, st, now, edToday)}</div>
       ${nightSVG(ctx, st.live)}
-      <div class="legend"><span><i style="background:${NC.opus}"></i>Opus · piensa, decide y escribe</span><span><i style="background:${NC.sonnet}"></i>Sonnet · lee rápido y gasta menos</span></div>
+      <div class="legend"><span><i style="background:${NC.opus}"></i>Opus · thinks, decides and writes</span><span><i style="background:${NC.sonnet}"></i>Sonnet · reads fast and costs less</span></div>
       <div class="ndetail" id="ndetail" aria-live="polite">${nodeDetailHTML(S.selNode, ctx)}</div>
     </section>
     ${numbersHTML(desk, ed)}
     ${cutHTML(desk, ed)}
-    <section class="block"><h2 class="kicker rule">Un día en El Parte</h2><p class="hint" style="margin-top:10px">Cuándo trabaja cada uno${readingWindow() ? " y cuándo sueles leer tú" : ". Cuando lleves unos días leyendo, aquí verás también cuándo lees tú"}.</p>${dialSVG(ctx)}</section>
-    <section class="block"><h2 class="kicker rule">Tu semana de uso</h2><p class="hint" style="margin-top:10px">Tu uso semanal se renueva el viernes a las 17:00 (↻). El reportero y el editor trabajan cada noche; el arquitecto, el viernes justo antes del reinicio, para aprovechar lo que quede.</p>
-      <div class="keys"><span><i class="dot"></i>Hecho</span><span><i class="dot ring"></i>Previsto</span><span><i class="bar"></i>Ahora</span></div>${weekSVG(ctx)}</section>
-    <section class="block"><h2 class="kicker rule">Quién entrena a quién</h2>${chainHTML(team)}</section>
-    <p class="hint" style="margin:26px 0 8px">El equipo está descrito en <a href="https://github.com/${OWNER}/${REPO}/blob/main/team.json" target="_blank" rel="noopener">team.json</a>; el arquitecto lo mantiene fiel a cómo trabaja de verdad.</p>`;
+    <section class="block"><h2 class="kicker rule">A day at El Parte</h2><p class="hint" style="margin-top:10px">When each of them works${readingWindow() ? ", and when you usually read" : ". After a few days of reading you'll also see here when you read"}.</p>${dialSVG(ctx)}</section>
+    <section class="block"><h2 class="kicker rule">Your usage week</h2><p class="hint" style="margin-top:10px">Your weekly usage resets on Friday at 17:00 (↻). The reporter and the editor work every night; the architect on Friday just before the reset, to use whatever is left.</p>
+      <div class="keys"><span><i class="dot"></i>Done</span><span><i class="dot ring"></i>Scheduled</span><span><i class="bar"></i>Now</span></div>${weekSVG(ctx)}</section>
+    <section class="block"><h2 class="kicker rule">Who coaches whom</h2>${chainHTML(team)}</section>
+    <p class="hint" style="margin:26px 0 8px">The team is described in <a href="https://github.com/${OWNER}/${REPO}/blob/main/team.json" target="_blank" rel="noopener">team.json</a>; the architect keeps it true to how the team really works.</p>`;
   $(`.flow .nd[data-node="${CSS.escape(S.selNode)}"]`, v)?.classList.add("sel");
   v.dataset.ready = "1";
   clearInterval(S.teamTimer);
@@ -1254,20 +1330,126 @@ function pickNode(el) {
 document.addEventListener("click", e => { const n = e.target.closest?.(".flow .nd"); if (n) pickNode(n); });
 document.addEventListener("keydown", e => { const n = e.target.closest?.(".flow .nd"); if (n && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); pickNode(n); } });
 
+/* ---------- Theme ---------- */
+const effTheme = () => document.documentElement.dataset.theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+const themeBtn = () => `<button class="themeb" type="button" aria-label="${effTheme() === "dark" ? "Switch to light mode" : "Switch to dark mode"}">${effTheme() === "dark" ? ICO.sun : ICO.moon}</button>`;
+function applyTheme(t) {
+  const de = document.documentElement;
+  if (t === "light" || t === "dark") de.dataset.theme = t; else delete de.dataset.theme;
+  const metas = $$('meta[name="theme-color"]');
+  metas.forEach((m, i) => m.content = t ? (t === "dark" ? "#13110E" : "#F5F0E6") : (i ? "#13110E" : "#F5F0E6"));
+  $$(".themeb").forEach(b => b.outerHTML = themeBtn());
+  $$("[data-theme-set]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.themeSet === (t || "auto"))));
+}
+function setTheme(t) { if (t) LS.set("theme", t); else LS.del("theme"); applyTheme(t); Sig.add("theme", {v:t || "auto"}); }
+matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change", () => applyTheme(LS.get("theme", "")));
+
+/* ---------- Reactions: swipe right = like, left = less, double-tap = more ---------- */
+function setReaction(it, now, how, y) {
+  if (!it) return;
+  const id = it.dataset.id, wrap = $(".rate-wrap", it);
+  if (wrap) { // ideas inside the edition: right = like, left = no, double-tap = love
+    const v = {up:"like", down:"no", more:"love"}[now] || "";
+    const b = v && $(`.rate button[data-v="${v}"]`, wrap);
+    if (b && b.getAttribute("aria-pressed") !== "true") b.click();
+    if (now) stamp(it, now, y);
+    return;
+  }
+  if (now) reactions[id] = now; else delete reactions[id];
+  LS.set("react", reactions);
+  $$(".react button", it).forEach(b => b.setAttribute("aria-pressed", String(b.dataset.r === now)));
+  if (now) it.dataset.r = now; else delete it.dataset.r;
+  const st = $(".rstate", it);
+  if (st) { st.dataset.r = now; st.hidden = !now; st.innerHTML = now ? `${ICO[now]}${RLBL[now]} <i>✕</i>` : ""; }
+  Sig.add(now || "clear", {id, how});
+  if (!now) return;
+  if (how !== "button") stamp(it, now, y);
+  const n = LS.get("reactToasts", 0);
+  if (n < 3) { LS.set("reactToasts", n + 1); toast(now === "more" ? "Noted: the reporter will dig deeper into this tonight." : !GHT.token() ? "Saved on this phone. Connect GitHub in the Buzón so it reaches the editor." : now === "up" ? "Noted: the editor will see it tonight." : "Noted: less of this from tomorrow."); }
+}
+function stamp(it, r, y) {
+  const el = document.createElement("div");
+  if (y != null) el.style.top = Math.max(30, Math.min(it.offsetHeight - 30, y - it.getBoundingClientRect().top)) + "px";
+  el.className = "stamp"; el.dataset.r = r; el.setAttribute("aria-hidden", "true");
+  el.innerHTML = `${ICO[r]}${RLBL[r === "up" ? "up" : r]}`;
+  it.appendChild(el); setTimeout(() => el.remove(), 950);
+}
+function hideHint() { $("#swhint")?.remove(); }
+function gestureDone() { const g = LS.get("gestures", 0) + 1; LS.set("gestures", g); if (g >= 3) hideHint(); }
+const NOSW = "a,button,input,textarea,select,summary,.cdata,.rate-wrap,.react,.tip,svg.chart";
+let SW = null, lastTap = null, lastTouch = 0;
+document.addEventListener("pointerdown", e => {
+  if (e.pointerType === "mouse" || !e.isPrimary) return;
+  lastTouch = Date.now();
+  const it = e.target.closest?.(".item[data-id]");
+  SW = it && !e.target.closest(NOSW) ? {it, x:e.clientX, y:e.clientY, t:Date.now(), dx:0, lock:null, pid:e.pointerId} : null;
+}, {passive:true});
+document.addEventListener("pointermove", e => {
+  if (!SW || e.pointerId !== SW.pid) return;
+  const dx = e.clientX - SW.x, dy = e.clientY - SW.y;
+  if (!SW.lock) {
+    if (Math.abs(dx) < 9 && Math.abs(dy) < 9) return;
+    SW.lock = Math.abs(dx) > Math.abs(dy) * 1.2 ? "x" : "y";
+    if (SW.lock === "y") { SW = null; return; }
+    SW.it.classList.add("drag");
+    SW.bg = document.createElement("div"); SW.bg.className = "swbg"; SW.bg.setAttribute("aria-hidden", "true");
+    SW.bg.innerHTML = `<span class="l">${ICO.up}Me gusta</span><span class="r">${ICO.down}Menos</span>`;
+    SW.bg.style.paddingTop = Math.max(10, Math.min(SW.it.offsetHeight - 60, SW.y - SW.it.getBoundingClientRect().top - 24)) + "px";
+    SW.it.prepend(SW.bg);
+  }
+  const w = SW.it.offsetWidth, TH = Math.min(110, w * .28), ad = Math.abs(dx);
+  const shown = ad <= TH ? dx : Math.sign(dx) * (TH + (ad - TH) * .35);
+  SW.dx = dx; SW.TH = TH;
+  $(".sw-in", SW.it).style.transform = `translateX(${shown}px)`;
+  const pr = Math.min(1, ad / TH);
+  $(".l", SW.bg).style.opacity = dx > 0 ? pr : 0;
+  $(".r", SW.bg).style.opacity = dx < 0 ? pr : 0;
+  $(".l", SW.bg).classList.toggle("go", dx >= TH); $(".r", SW.bg).classList.toggle("go", -dx >= TH);
+}, {passive:true});
+function endSwipe(commit) {
+  const s = SW; SW = null; if (!s) return;
+  if (s.lock === "x") {
+    const inner = $(".sw-in", s.it);
+    inner.style.transform = "";
+    s.it.classList.remove("drag");
+    setTimeout(() => s.bg?.remove(), 280);
+    if (commit && Math.abs(s.dx) >= s.TH) { setReaction(s.it, s.dx > 0 ? "up" : "down", "swipe", s.y); gestureDone(); }
+    return true;
+  }
+}
+document.addEventListener("pointerup", e => {
+  if (!SW || e.pointerId !== SW.pid) return;
+  const s = SW;
+  if (endSwipe(true)) { lastTap = null; return; }
+  // a tap: two quick taps on the same story = "more of this"
+  if (Date.now() - s.t > 350) { lastTap = null; return; }
+  if (lastTap && lastTap.it === s.it && Date.now() - lastTap.t < 330 && Math.hypot(e.clientX - lastTap.x, e.clientY - lastTap.y) < 40) {
+    lastTap = null; window.getSelection?.().removeAllRanges?.();
+    setReaction(s.it, "more", "doubletap", e.clientY); gestureDone();
+  } else lastTap = {it:s.it, t:Date.now(), x:e.clientX, y:e.clientY};
+}, {passive:true});
+document.addEventListener("pointercancel", () => endSwipe(false), {passive:true});
+document.addEventListener("dblclick", e => {
+  if (Date.now() - lastTouch < 800) return;
+  const it = e.target.closest?.(".item[data-id]");
+  if (!it || e.target.closest(NOSW)) return;
+  window.getSelection?.().removeAllRanges?.();
+  setReaction(it, "more", "doubletap", e.clientY);
+});
+
 /* ---------- Interactions ---------- */
 document.addEventListener("click", e => {
   const rb = e.target.closest(".react button");
   if (rb) {
-    const id = rb.closest(".item").dataset.id, r = rb.dataset.r;
-    const now = reactions[id] === r ? "" : r;
-    if (now) reactions[id] = now; else delete reactions[id];
-    LS.set("react", reactions);
-    $$(".react button", rb.parentElement).forEach(b => b.setAttribute("aria-pressed", String(b.dataset.r === now)));
-    Sig.add(now || "clear", {id});
-    const n = LS.get("reactToasts", 0);
-    if (now && n < 3) { LS.set("reactToasts", n + 1); toast(now === "more" ? "Anotado: el reportero lo investigará a fondo esta noche." : GHT.token() ? "Anotado. El editor lo tendrá en cuenta esta noche." : "Anotado en este móvil. Conecta GitHub en el Buzón para que llegue al editor."); }
+    const it = rb.closest(".item"), r = rb.dataset.r;
+    setReaction(it, reactions[it.dataset.id] === r ? "" : r, "button");
     return;
   }
+  const cl = e.target.closest(".rstate");
+  if (cl) { setReaction(cl.closest(".item"), "", "button"); return; }
+  if (e.target.closest("[data-hintoff]")) { LS.set("hintOff", true); hideHint(); return; }
+  const tb = e.target.closest("[data-theme-set], .themeb");
+  if (tb) { setTheme(tb.dataset.themeSet ? (tb.dataset.themeSet === "auto" ? "" : tb.dataset.themeSet) : effTheme() === "dark" ? "light" : "dark"); return; }
   const rv = e.target.closest(".rate button[data-v]");
   if (rv) {
     const id = rv.closest(".rate-wrap").dataset.idea, v = rv.dataset.v;
@@ -1340,6 +1522,7 @@ addEventListener("pagehide", onHide);
 
 (async function init() {
   S.loadedAt = Date.now();
+  applyTheme(LS.get("theme", ""));
   await route();
   Sig.add("open", {ed:S.ed?.date || null});
   markOpen();

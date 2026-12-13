@@ -33,7 +33,9 @@ Reading the web is bulk work; judgment is yours. So:
    `agents/ideas.md`, the ideas ledger and Carlos's idea ratings and notes.
 4. **Verify and choose.** Check the claims you doubt (open the source), drop
    duplicates and stale items, and keep the best 12–18 candidates plus the ideas.
-   Write them in Spanish (Spain), plainly, as you'd explain them to a smart friend.
+   Write each one in the language of its main source (Spanish source → Spanish
+   from Spain; English source → English) and set `lang` to `es` or `en`. Don't
+   translate for the sake of it. Plainly, as you'd explain them to a smart friend.
 
 ## What good looks like
 
@@ -48,7 +50,7 @@ Reading the web is bulk work; judgment is yours. So:
 
 ## When Carlos asks for more
 
-A `more` signal ("A fondo") or a mailbox message about something means: dig into it
+A `more` signal (a double-tap: "more of this") or a mailbox message about something means: dig into it
 properly tonight. Bring a `deep` candidate with a `body`.
 
 ## Output
