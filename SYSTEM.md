@@ -16,7 +16,7 @@ Judgment, taste and priorities live in `ME.md` and `agents/*.md`, not here.
 `YYYY-MM-DD` is always today's date in Madrid: `TZ=Europe/Madrid date +%F`.
 
 **How a run starts:** a scheduled task wakes a small dispatcher session ("El Parte –
-Turnos", Haiku). The dispatcher starts a fresh session for the agent with this repository
+Turnos", Sonnet). The dispatcher starts a fresh session for the agent with this repository
 attached, so the agent can push. That session follows `RUN.md`.
 
 **Subagents:** spawn them with the Agent tool and its `model` parameter (`"sonnet"` for

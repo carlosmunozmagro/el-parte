@@ -666,21 +666,25 @@ function renderConn() {
     $("#sync").onclick = async () => { await Sig.flush(); renderConn(); toast(Sig.q.length ? "No se ha podido enviar" : "Enviado"); };
     $("#disc").onclick = () => { LS.del("token"); LS.del("sigIssue"); renderConn(); };
   } else {
-    c.innerHTML = `<p class="hint">Para que el editor aprenda de lo que lees, conecta El Parte con GitHub una vez. Hasta entonces tus reacciones se guardan solo en este móvil${pend ? ` (${pend} pendientes)` : ""}.</p>
+    const link = "https://github.com/settings/personal-access-tokens/new?name=El+Parte&description=" + encodeURIComponent("La app El Parte publica tus señales y mensajes al editor como issues en el-parte.") + "&expires_in=366&issues=write";
+    c.innerHTML = `<p class="hint">Para que el editor aprenda de lo que lees, conecta El Parte con GitHub una vez (1 minuto). Hasta entonces tus reacciones se guardan en este móvil y no se pierden${pend ? ` (${pend} pendientes)` : ""}.</p>
       <ol class="steps">
-        <li>Abre <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub › Nuevo token</a> (fine-grained).</li>
-        <li>Nombre: <em>El Parte</em>. Caducidad: la que quieras.</li>
-        <li><em>Repository access</em> → <em>Only select repositories</em> → <strong>el-parte</strong>.</li>
-        <li><em>Permissions</em> → <em>Issues</em> → <strong>Read and write</strong>. Nada más.</li>
-        <li>Genera el token y pégalo aquí. Se guarda solo en este móvil.</li>
+        <li><a class="btn small" href="${link}" target="_blank" rel="noopener">Crear la llave en GitHub</a><br>Se abre ya rellenada (nombre, 1 año, permiso solo para <em>Issues</em>).</li>
+        <li>En <em>Repository access</em> toca <strong>Only select repositories</strong> y elige <strong>el-parte</strong>.</li>
+        <li>Abajo, <strong>Generate token</strong>, y cópialo.</li>
+        <li>Vuelve aquí y pégalo. Se guarda solo en este móvil.</li>
       </ol>
       <div class="row"><input type="password" id="tok" placeholder="github_pat_…" autocomplete="off" autocapitalize="off" spellcheck="false"></div>
-      <div class="row"><button class="btn" id="save">Conectar</button></div>`;
+      <div class="row"><button class="btn ghost" id="paste" type="button">Pegar</button><button class="btn" id="save">Conectar</button></div>`;
+    $("#paste").onclick = async () => { try { const t = (await navigator.clipboard.readText()).trim(); if (t) { $("#tok").value = t; $("#save").click(); } } catch { $("#tok").focus(); toast("Mantén pulsado el campo y elige Pegar."); } };
     $("#save").onclick = async () => {
       const val = $("#tok").value.trim(); if (!val) return;
       LS.set("token", val);
-      try { await GHT.api(`/issues?per_page=1`); await Sig.flush(); toast("Conectado"); }
-      catch { LS.del("token"); toast("Ese token no funciona. Revisa los permisos."); }
+      try {
+        const n = await GHT.signalsIssue();
+        await GHT.api(`/issues/${n}/comments`, {method:"POST", body:JSON.stringify({body:"📱 El Parte conectado desde el móvil."})});
+        await Sig.flush(); toast("Conectado. Tus señales ya llegan al editor.");
+      } catch { LS.del("token"); LS.del("sigIssue"); toast("Esa llave no puede escribir en el-parte. Revisa: Only select repositories → el-parte, e Issues: Read and write."); }
       renderConn();
     };
   }
