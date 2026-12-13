@@ -476,7 +476,11 @@ function mastHTML(ed, min) {
 }
 function itemHTML(it) {
   const r = reactions[it.id] || "";
-  const srcs = (it.sources || []).map(s => `<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener" data-src>${esc(s.name || host(s.url))}</a>`).join("<span>·</span>");
+  const seen = {};
+  const srcs = (it.sources || []).map(s => {
+    const name = s.name || host(s.url), n = seen[name] = (seen[name] || 0) + 1;
+    return `<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener" data-src>${esc(n > 1 ? `${name} (${n})` : name)}</a>`;
+  }).join("<span>·</span>");
   return `<article class="item" data-id="${esc(it.id)}">
     ${it.kind === "idea" ? `<div class="kind">${it.mode === "explore" ? "Idea · salto" : "Idea"}${it.line ? " · " + esc(lineName(it.line)) : ""}</div>` : it.kind && KIND[it.kind] ? `<div class="kind">${KIND[it.kind]}</div>` : ""}
     <h3>${esc(it.title)}</h3>
