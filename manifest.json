@@ -1,0 +1,15 @@
+{
+  "name": "El Parte",
+  "short_name": "El Parte",
+  "description": "Tu diario personal: lo que importa, cada mañana.",
+  "lang": "es",
+  "display": "standalone",
+  "start_url": "./",
+  "scope": "./",
+  "background_color": "#F5F0E6",
+  "theme_color": "#F5F0E6",
+  "icons": [
+    {"src": "icon-180.png", "sizes": "180x180", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+  ]
+}

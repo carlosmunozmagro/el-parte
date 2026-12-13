@@ -2,890 +2,623 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" media="(prefers-color-scheme: light)" content="#EEF1F4">
-<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0E1116">
-<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAADT0lEQVR42u3dwXETQRCG0fYkwMUBOAISIBMCJBMCIgNuPtmCAnu3/+73RaCafiXtStqZp+eXryW91bEEgkNwCA7BITgEh+AQHIJDcEhwCA7BITgEh+AQHIJDcAgOCQ7BITgEh+AQHIJDcAgOwSHBITgEh+AQHIJDcAT08/sviwDHuzL4gOPRewYfcDz6NOEDjkcO+DhkuD6F4x9nv9nHIYMPOP5r3jt9HDL4gOMDZrzNxyGDDzg+bK57fBwy+FiN4zNmucHHIYOPpTg+e36zfRwy+FiH48qZTfVxyOBjEY675jTPxyGDjxU4Osxmko9DBh/DcXSbxwwfhww+xuLoPIN0H4cMPgbiSFn3XB+HDK92FI7PW+tvP77wEYzjs2XwkYrjmvcMPvJwXPlpwkcSjuuvM/g4ZLg+DcZx773JZh+HDD4icfT5PmOnj0MGH2E4en4Hus3HIYOPGBz9fzfZ4+OQwUcAjqzfWjf4OGTw0RpHoowNPg4ZfDTFkS5jto9DBh/tcEySMdXHIYOPRjimypjn41g+9Ht9rEz1MexN8bYL0nk+5n1c3nkrO8nHyAupm78Em+Fj6iX2/V+fp/sYfPPV4oe3XB+zb8u7/GSf6GO2jGr1Z58sH+NlVLe/Cab42CCjGv7BuL+PJTKq56MJnX3skVFtH2rq6WOVjOr8OGQ3H9tkVPMHqfv4WCij+m/B0MHHThkVsXnLvT7WyqiUbZ/u8rFZRgVtGHe9j+UyKmurySt9kFFxm9Re44OMSBwX+CDjtafnl68VWNw+4nEyKvdIjay1TpRR0YfxpKx4qIxKP8ar/7rnyqgBBwB2Xv1oGTXj6NCeM0iXUWMOHe42iQEyatJx5X3mMUPGKBw1fQsGOLJnM0nGQBw1cdsnOLLnNE/GWBw1ZatJOLJnNlXGcByVvL01HNk+ZstYgaPSjtSAI9vHBhmLcFTCMV5wZPvYI2Mdjup6dCgc2T62yViKozodVw5Hto+dMlbj+Mupr5WxHccfZ79ZBhyPBCyXAce7DsiA420NZMDxtg8yXkt9yl7eOQSH4BAcgkNwCA4JDsEhOASH4BAcgkNwCA7BIcEhOASH4BAcgkNwCA7BITgkOASH4BAcgkNwCA7BITg0vt9WiMK7Q3mBBwAAAABJRU5ErkJggg==">
-<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAADT0lEQVR42u3dwXETQRCG0fYkwMUBOAISIBMCJBMCIgNuPtmCAnu3/+73RaCafiXtStqZp+eXryW91bEEgkNwCA7BITgEh+AQHIJDcEhwCA7BITgEh+AQHIJDcAgOCQ7BITgEh+AQHIJDcAgOwSHBITgEh+AQHIJDcAT08/sviwDHuzL4gOPRewYfcDz6NOEDjkcO+DhkuD6F4x9nv9nHIYMPOP5r3jt9HDL4gOMDZrzNxyGDDzg+bK57fBwy+FiN4zNmucHHIYOPpTg+e36zfRwy+FiH48qZTfVxyOBjEY675jTPxyGDjxU4Osxmko9DBh/DcXSbxwwfhww+xuLoPIN0H4cMPgbiSFn3XB+HDK92FI7PW+tvP77wEYzjs2XwkYrjmvcMPvJwXPlpwkcSjuuvM/g4ZLg+DcZx773JZh+HDD4icfT5PmOnj0MGH2E4en4Hus3HIYOPGBz9fzfZ4+OQwUcAjqzfWjf4OGTw0RpHoowNPg4ZfDTFkS5jto9DBh/tcEySMdXHIYOPRjimypjn41g+9Ht9rEz1MexN8bYL0nk+5n1c3nkrO8nHyAupm78Em+Fj6iX2/V+fp/sYfPPV4oe3XB+zb8u7/GSf6GO2jGr1Z58sH+NlVLe/Cab42CCjGv7BuL+PJTKq56MJnX3skVFtH2rq6WOVjOr8OGQ3H9tkVPMHqfv4WCij+m/B0MHHThkVsXnLvT7WyqiUbZ/u8rFZRgVtGHe9j+UyKmurySt9kFFxm9Re44OMSBwX+CDjtafnl68VWNw+4nEyKvdIjay1TpRR0YfxpKx4qIxKP8ar/7rnyqgBBwB2Xv1oGTXj6NCeM0iXUWMOHe42iQEyatJx5X3mMUPGKBw1fQsGOLJnM0nGQBw1cdsnOLLnNE/GWBw1ZatJOLJnNlXGcByVvL01HNk+ZstYgaPSjtSAI9vHBhmLcFTCMV5wZPvYI2Mdjup6dCgc2T62yViKozodVw5Hto+dMlbj+Mupr5WxHccfZ79ZBhyPBCyXAce7DsiA420NZMDxtg8yXkt9yl7eOQSH4BAcgkNwCA4JDsEhOASH4BAcgkNwCA7BIcEhOASH4BAcgkNwCA7BITgkOASH4BAcgkNwCA7BITg0vt9WiMK7Q3mBBwAAAABJRU5ErkJggg==">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#F5F0E6">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#13110E">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="El Parte">
-<link rel="manifest" href='data:application/manifest+json,{"name":"El Parte","short_name":"El Parte","display":"standalone","start_url":".","background_color":"%23EEF1F4","theme_color":"%23D97A1F"}'>
-<link rel="preconnect" href="https://finnhub.io">
-<link rel="preconnect" href="https://api.coingecko.com">
-<title>El Parte — Morning Markets</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" href="icon-180.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<title>El Parte</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Spline+Sans+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&display=swap" rel="stylesheet">
 <style>
+:root{
+  --paper:#F5F0E6; --ink:#1C1A17; --ink2:#3B372F; --muted:#6F675A; --rule:#DCD2C1;
+  --card:#FBF8F1; --accent:#A84F0C; --accent-soft:#A84F0C14; --up:#2F7A4A; --down:#B3261E;
+  --serif:'Newsreader',ui-serif,'Iowan Old Style',Charter,Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,'SF Pro Text','Segoe UI',system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){
   :root{
-    --bg:#EEF1F4; --ink:#14202E; --muted:#5B6B7A; --line:#D7DDE3;
-    --card:#FFFFFF; --sun:#D97A1F;
-    --up:#1E8A50; --down:#CD3D2E;
-    --bar:#DCE2E8; --nav:#FFFFFFEE;
+    --paper:#13110E; --ink:#ECE5D8; --ink2:#CDC4B4; --muted:#9A9080; --rule:#2E2A24;
+    --card:#1B1814; --accent:#EE8A3C; --accent-soft:#EE8A3C1F; --up:#5DC48A; --down:#FF7B6B;
   }
-  @media (prefers-color-scheme: dark){
-    :root{
-      --bg:#0E1116; --ink:#ECEFF3; --muted:#8B97A3; --line:#262D36;
-      --card:#171C23; --sun:#E8923B;
-      --up:#30C463; --down:#FF5345;
-      --bar:#2A323C; --nav:#11151BEE;
-    }
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  body{
-    background:var(--bg); color:var(--ink);
-    font-family:'Archivo',system-ui,sans-serif; font-size:15px; line-height:1.45;
-    -webkit-font-smoothing:antialiased;
-    padding-top:env(safe-area-inset-top);
-    padding-bottom:calc(70px + env(safe-area-inset-bottom));
-  }
-  a{color:inherit}
-  .wrap{max-width:760px;margin:0 auto;padding:0 16px}
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{
+  background:var(--paper); color:var(--ink);
+  font-family:var(--serif); font-size:18px; line-height:1.5; font-optical-sizing:auto;
+  -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+  padding:env(safe-area-inset-top) 0 calc(76px + env(safe-area-inset-bottom));
+}
+a{color:inherit}
+button{font:inherit;color:inherit}
+.wrap{max-width:640px;margin:0 auto;padding:0 20px}
+.view{display:none} .view.on{display:block}
+.muted{color:var(--muted)}
 
-  /* ---------- Compact header (one line) ---------- */
-  header{
-    display:flex;justify-content:space-between;align-items:center;
-    padding:12px 0 8px;border-bottom:1px solid var(--line);
-  }
-  .brand{font-family:'Spline Sans Mono',monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--sun);font-weight:600}
-  .brand small{color:var(--muted);letter-spacing:.04em;margin-left:8px;text-transform:none;font-weight:400}
-  .clocks{display:flex;gap:10px;font-family:'Spline Sans Mono',monospace;font-size:10px;color:var(--muted)}
-  .clocks span{display:flex;align-items:center;gap:5px}
-  .dot{width:7px;height:7px;border-radius:50%;background:var(--muted)}
-  .dot.open{background:var(--up)} .dot.closed{background:var(--down)}
+/* ---------- Masthead ---------- */
+.mast{text-align:center;padding:16px 0 12px;border-bottom:1px solid var(--ink);position:relative}
+.mast::after{content:'';position:absolute;left:0;right:0;bottom:-4px;border-bottom:1px solid var(--ink)}
+.mast-meta{display:flex;justify-content:space-between;font:600 10.5px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding-bottom:10px;border-bottom:1px solid var(--rule)}
+.nameplate{font-weight:600;font-size:58px;line-height:1;letter-spacing:-.03em;margin:16px 0 10px;font-variation-settings:'opsz' 72;cursor:pointer;user-select:none;-webkit-user-select:none}
+.dateline{font:500 12.5px/1.3 var(--sans);color:var(--ink2);letter-spacing:.02em}
 
-  /* ---------- Index strip ---------- */
-  .idx{display:flex;gap:8px;overflow-x:auto;padding:10px 0 2px;scrollbar-width:none}
-  .idx::-webkit-scrollbar{display:none}
-  .idx a{flex:0 0 auto;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:7px 11px;text-decoration:none;min-width:104px}
-  .idx .nm{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:600}
-  .idx .v{font-family:'Spline Sans Mono',monospace;font-size:14px;font-weight:600;margin-top:2px}
-  .idx .c{font-family:'Spline Sans Mono',monospace;font-size:11px}
-  .c.up{color:var(--up)} .c.down{color:var(--down)}
+.kicker{font:700 11px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+.rule{display:flex;align-items:center;gap:12px}
+.rule::after{content:'';flex:1;height:1px;background:var(--rule)}
 
-  /* ---------- Hoy destacan ---------- */
-  .movers-head{font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;margin:10px 0 6px;color:var(--muted)}
-  .movers{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}
-  .movers::-webkit-scrollbar{display:none}
-  .mover{flex:0 0 auto;display:flex;gap:8px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px 5px 5px 12px;text-decoration:none}
-  .mover .s{font-family:'Spline Sans Mono',monospace;font-weight:600;font-size:13px}
+.banner{display:block;margin:18px 0 0;padding:10px 14px;border-radius:10px;background:var(--accent-soft);color:var(--accent);font:600 13px/1.3 var(--sans);text-decoration:none;text-align:center}
 
-  /* ---------- Hoy en agenda ---------- */
-  .today{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--sun);border-radius:12px;padding:12px 16px;margin-top:10px}
-  .today .meta-line{font-family:'Spline Sans Mono',monospace;font-size:11px;color:var(--muted);margin-bottom:6px}
-  .today .pri{font-size:14px;padding:3px 0;display:flex;gap:8px}
-  .today .pri::before{content:"◆";color:var(--sun);font-size:9px;line-height:2.1}
+/* ---------- Lo esencial ---------- */
+.essential{margin:28px 0 6px}
+.essential ol{list-style:none;counter-reset:e;margin-top:10px}
+.essential li{counter-increment:e;display:grid;grid-template-columns:24px 1fr;gap:4px;font-size:19.5px;line-height:1.38;padding:10px 0;border-top:1px solid var(--rule)}
+.essential li:first-child{border-top:0}
+.essential li::before{content:counter(e);font-weight:600;color:var(--accent)}
 
-  /* ---------- P&L card ---------- */
-  .pl-card{
-    display:grid;grid-template-columns:repeat(3,1fr);gap:8px;
-    background:var(--card);border:1px solid var(--line);border-radius:14px;
-    padding:14px 16px;margin-top:10px;
-  }
-  .pl-card .k{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:600}
-  .pl-card .v{font-family:'Spline Sans Mono',monospace;font-size:16px;font-weight:600;margin-top:2px}
-  .pl-card .s{font-family:'Spline Sans Mono',monospace;font-size:11px}
-  .pl-card .v.up,.pl-card .s.up{color:var(--up)}
-  .pl-card .v.down,.pl-card .s.down{color:var(--down)}
+/* ---------- Pulse ---------- */
+.pulse-wrap{margin:20px 0 0}
+.pulse{display:flex;overflow-x:auto;scrollbar-width:none;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.pulse::-webkit-scrollbar{display:none}
+.pulse>div{flex:0 0 auto;padding:10px 16px 10px 0;margin-right:16px;border-right:1px solid var(--rule)}
+.pulse>div:last-child{border-right:0;margin-right:0}
+.pulse .l{font:600 10px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.pulse .v{font-size:17px;font-weight:500;font-variant-numeric:tabular-nums;margin-top:5px;white-space:nowrap}
+.pulse .c{font:600 12px var(--sans);margin-left:6px}
+.up{color:var(--up)} .down{color:var(--down)}
+.pulse-asof{font:11px/1.3 var(--sans);color:var(--muted);margin-top:6px}
 
-  /* per-row holdings line */
-  .hold{font-family:'Spline Sans Mono',monospace;font-size:10.5px;color:var(--muted);margin-top:3px}
-  .hold b{font-weight:600}
-  .hold b.up{color:var(--up)} .hold b.down{color:var(--down)}
+/* ---------- Editor's note ---------- */
+.note{margin:24px 0 0;font-style:italic;color:var(--ink2);font-size:16.5px;line-height:1.5;padding-left:14px;border-left:2px solid var(--accent)}
+.note .sig{display:block;font:600 10.5px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:8px;font-style:normal}
 
-  /* earnings */
-  .ern{
-    font-family:'Spline Sans Mono',monospace;font-size:9px;font-weight:600;letter-spacing:.06em;
-    color:var(--muted);border:1px solid var(--line);border-radius:5px;padding:1px 5px;
-    vertical-align:2px;margin-left:6px;
-  }
-  .ecal{display:none;gap:8px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}
-  .ecal.show{display:flex}
-  .ecal::-webkit-scrollbar{display:none}
-  .ecal a{flex:0 0 auto;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 12px;text-decoration:none;font-family:'Spline Sans Mono',monospace;font-size:12px}
-  .ecal a b{font-weight:600}
-  .ecal a span{color:var(--muted);margin-left:6px}
+/* ---------- Items ---------- */
+.sec{margin-top:36px}
+.item{padding:18px 0 6px;border-bottom:1px solid var(--rule)}
+.sec .item:last-child{border-bottom:0}
+.kind{font:700 10px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.item h3{font-size:22.5px;line-height:1.22;font-weight:600;letter-spacing:-.012em;font-variation-settings:'opsz' 36}
+.sum{margin-top:8px}
+.why{margin-top:12px;font-size:16.5px;color:var(--ink2);line-height:1.45}
+.why b{display:block;font:700 10px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+details.more{margin-top:8px}
+details.more>summary{font:600 13px var(--sans);color:var(--accent);cursor:pointer;list-style:none;padding:8px 0;display:inline-block}
+details.more>summary::-webkit-details-marker{display:none}
+details.more>summary::after{content:' ↓'}
+details.more[open]>summary::after{content:' ↑'}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:2px 12px;margin-top:8px}
+.srcs{font:500 12.5px/1.5 var(--sans);color:var(--muted);display:flex;flex-wrap:wrap;gap:0 6px;min-width:0;padding:6px 0}
+.srcs a{text-decoration:none;color:var(--muted);border-bottom:1px solid var(--rule)}
+.react{display:flex;gap:2px;margin-left:auto;margin-right:-8px}
+.react button{font:600 12.5px/1 var(--sans);color:var(--muted);background:none;border:0;padding:10px 9px;border-radius:999px;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background .15s,color .15s}
+.react button[aria-pressed="true"]{color:var(--paper);background:var(--accent)}
 
-  /* ---------- Pills & badges ---------- */
-  .pill{
-    font-family:'Spline Sans Mono',monospace;font-size:12.5px;font-weight:600;
-    color:#fff;border-radius:7px;padding:3px 0;min-width:72px;text-align:center;display:inline-block;
-  }
-  .pill.up{background:var(--up)} .pill.down{background:var(--down)}
-  .pill.na{background:var(--bar);color:var(--muted)}
-  .tag{
-    font-family:'Spline Sans Mono',monospace;font-size:9px;font-weight:600;letter-spacing:.1em;
-    color:var(--sun);border:1px solid var(--sun);border-radius:5px;padding:1px 5px;
-    vertical-align:2px;margin-left:7px;
-  }
+/* ---------- Threads in edition / Ask ---------- */
+.tlist{list-style:none;margin-top:6px}
+.tlist li{padding:14px 0;border-bottom:1px solid var(--rule)}
+.tlist li:last-child{border-bottom:0}
+.tlist a{text-decoration:none;display:block}
+.tlist h3{font-size:19px;line-height:1.25;font-weight:600}
+.tlist h3::after{content:'\00a0→';color:var(--accent);font-weight:400}
+.tlist p{font-size:16px;color:var(--ink2);margin-top:4px}
+.tlist small{display:block;font:500 12px var(--sans);color:var(--muted);margin-top:6px}
 
-  /* ---------- Tabs ---------- */
-  .panel{display:none;padding-top:4px}
-  .panel.active{display:block}
-  nav{
-    position:fixed;bottom:0;left:0;right:0;z-index:50;
-    background:var(--nav);backdrop-filter:blur(12px);
-    border-top:1px solid var(--line);
-    display:flex;justify-content:space-around;
-    padding:8px 6px calc(8px + env(safe-area-inset-bottom));
-  }
-  nav button{
-    background:none;border:none;cursor:pointer;color:var(--muted);
-    font-family:'Archivo',sans-serif;font-size:11px;font-weight:600;letter-spacing:.06em;
-    display:flex;flex-direction:column;align-items:center;gap:3px;padding:4px 18px;border-radius:10px;
-  }
-  nav button .ico{font-size:17px;line-height:1}
-  nav button.active{color:var(--sun)}
-  nav button:focus-visible{outline:2px solid var(--sun)}
+.ask{margin-top:36px;padding:18px;border-radius:14px;background:var(--card);border:1px solid var(--rule)}
+.ask p{font-size:19px;line-height:1.35;margin-top:10px;font-weight:500}
+.opts{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.opts button{font:600 14px/1 var(--sans);padding:11px 16px;border-radius:999px;border:1px solid var(--rule);background:var(--paper);cursor:pointer}
+.opts button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--paper)}
 
-  /* ---------- Rows ---------- */
-  .sec-label{font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:16px 0 6px;display:flex;justify-content:space-between;align-items:baseline}
-  .sec-label .n{font-family:'Spline Sans Mono',monospace;font-weight:400;letter-spacing:0}
-  .list{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
-  .row{
-    display:grid;grid-template-columns:1fr auto;gap:4px 12px;align-items:center;
-    padding:11px 14px 9px;text-decoration:none;border-bottom:1px solid var(--line);
-  }
-  .row:last-child{border-bottom:none}
-  .row:active{background:var(--bg)}
-  .row .sym{font-family:'Spline Sans Mono',monospace;font-weight:600;font-size:15px}
-  .row .nm{font-size:12px;color:var(--muted);margin-top:1px}
-  .row .right{text-align:right}
-  .row .px{font-family:'Spline Sans Mono',monospace;font-size:15px;font-weight:600;min-height:20px}
-  .row .pill{margin-top:3px}
-  .meta{grid-column:1 / -1;display:flex;align-items:center;gap:10px;margin-top:5px;min-height:14px}
-  .range{flex:1;position:relative;height:4px;border-radius:2px;background:var(--bar)}
-  .range .pos{position:absolute;top:-3px;width:10px;height:10px;border-radius:50%;background:var(--sun);border:2px solid var(--card);transform:translateX(-50%)}
-  .y1{font-family:'Spline Sans Mono',monospace;font-size:11px;white-space:nowrap;color:var(--muted)}
-  .y1 b{font-weight:600}
-  .y1 b.up{color:var(--up)} .y1 b.down{color:var(--down)}
-  .rng-lbl{font-family:'Spline Sans Mono',monospace;font-size:10px;color:var(--muted)}
+.end{text-align:center;margin:44px 0 8px;color:var(--muted)}
+.end .ast{font-size:20px;letter-spacing:.6em;margin-left:.6em}
+.end p{font:600 11px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;margin-top:10px}
+.end small{display:block;font:13px/1.4 var(--sans);margin-top:8px}
 
-  /* ---------- Prensa: brief + links ---------- */
-  .brief-card{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--sun);border-radius:12px;padding:14px 16px;margin-bottom:10px}
-  .brief-card .ch{font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--sun)}
-  .brief-card .ch a{text-decoration:none}
-  .brief-card .tk{font-family:'Spline Sans Mono',monospace;font-size:11px;color:var(--muted);margin:3px 0 6px}
-  .brief-card p{font-size:14px}
-  .news-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;margin-top:8px}
-  .news-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
-  .news-card h3{font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--sun);margin-bottom:8px}
-  .news-card a{display:block;text-decoration:none;font-size:14px;padding:4px 0}
-  .news-card a:hover{color:var(--sun)}
-  .news-card a::before{content:"→ ";color:var(--muted)}
-  .headline{font-size:14px;padding:5px 0;border-bottom:1px dashed var(--line)}
-  .headline:last-child{border-bottom:none}
+/* ---------- Pages ---------- */
+.page-h{padding:22px 0 14px;border-bottom:1px solid var(--ink)}
+.page-h .kicker{color:var(--muted)}
+.page-h h1{font-size:40px;line-height:1.05;font-weight:600;letter-spacing:-.025em;margin-top:10px;font-variation-settings:'opsz' 60}
+.page-h p{font:15px/1.4 var(--sans);color:var(--ink2);margin-top:8px}
+.back{display:inline-block;font:600 14px var(--sans);color:var(--accent);text-decoration:none;padding:16px 0 4px}
+.block{margin-top:32px}
+.empty{padding:28px 0;color:var(--ink2);font-size:17px}
 
-  /* ---------- Notas ---------- */
-  .note{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:13px 16px;margin-bottom:8px}
-  .note .d{font-family:'Spline Sans Mono',monospace;font-size:11px;color:var(--muted);margin-bottom:3px}
-  .note p{font-size:14px}
+/* ---------- Markdown ---------- */
+.md{font-size:17px;line-height:1.55}
+.md>*+*{margin-top:12px}
+.md h2{font-size:28px;line-height:1.15;font-weight:600;letter-spacing:-.02em;margin-top:22px}
+.md h2:first-child{margin-top:16px}
+.md h3{font-size:21px;line-height:1.25;font-weight:600;margin-top:26px}
+.md h4{font:700 11px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-top:24px}
+.md ul,.md ol{padding-left:22px}
+.md li+li{margin-top:6px}
+.md a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:2px}
+.md blockquote{padding-left:14px;border-left:2px solid var(--rule);color:var(--ink2);font-style:italic}
+.md hr{border:0;border-top:1px solid var(--rule);margin:22px 0}
+.md code{font:14px ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--card);padding:1px 4px;border-radius:4px}
+.md em{color:var(--ink2)}
+.md .tbl{overflow-x:auto}
+.md table{border-collapse:collapse;font:14px/1.4 var(--sans);min-width:100%}
+.md th,.md td{text-align:left;padding:7px 10px 7px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+.md th{font-weight:700;color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.06em}
 
-  .empty{
-    border:1px dashed var(--line);border-radius:12px;padding:16px;
-    font-size:13px;color:var(--muted);margin-top:8px;
-  }
-  .empty code{font-family:'Spline Sans Mono',monospace;font-size:12px}
-  .notice{margin-top:12px;font-size:13px;color:var(--muted);background:var(--card);border:1px dashed var(--line);border-radius:10px;padding:10px 14px}
-  .notice code{font-family:'Spline Sans Mono',monospace;font-size:12px}
-  footer{margin-top:36px;font-size:11px;color:var(--muted);font-family:'Spline Sans Mono',monospace}
+/* ---------- Buzón ---------- */
+textarea{width:100%;min-height:128px;resize:vertical;font:17px/1.45 var(--serif);color:var(--ink);background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:12px 14px;outline:none}
+textarea:focus{border-color:var(--accent)}
+input[type=password],input[type=text]{width:100%;font:15px var(--sans);color:var(--ink);background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:11px 12px;outline:none}
+.btn{display:inline-block;font:600 15px/1 var(--sans);background:var(--accent);color:var(--paper);border:0;border-radius:999px;padding:13px 20px;cursor:pointer;text-decoration:none}
+.btn.ghost{background:none;color:var(--accent);border:1px solid var(--rule)}
+.row{display:flex;gap:10px;align-items:center;margin-top:12px;flex-wrap:wrap}
+.hint{font:13.5px/1.45 var(--sans);color:var(--muted)}
+.steps{font:14.5px/1.5 var(--sans);color:var(--ink2);padding-left:20px;margin-top:10px}
+.steps li+li{margin-top:4px}
+.msgs{list-style:none;margin-top:4px}
+.msgs li{padding:12px 0;border-bottom:1px solid var(--rule)}
+.msgs li:last-child{border-bottom:0}
+.msgs a{text-decoration:none;display:block}
+.msgs .t{font-size:17px;line-height:1.35}
+.msgs .s{font:500 12px var(--sans);color:var(--muted);margin-top:4px}
+.msgs .s b{color:var(--accent)}
+.ok{color:var(--up);font-weight:700}
 
-  /* ---------- UX pass: loading skeletons ---------- */
-  .sk{display:inline-block;width:54px;height:13px;border-radius:4px;background:var(--bar);
-      animation:shimmer 1.4s ease-in-out infinite}
-  @keyframes shimmer{0%,100%{opacity:.45}50%{opacity:1}}
-  @media (prefers-reduced-motion: reduce){.sk{animation:none;opacity:.6}}
-
-  /* ---------- UX pass: carousels snap, links focusable ---------- */
-  .idx,.movers,.ecal{scroll-snap-type:x proximity;scroll-padding-left:4px}
-  .idx a,.mover,.ecal a{scroll-snap-align:start}
-  a:focus-visible,summary:focus-visible{outline:2px solid var(--sun);outline-offset:2px;border-radius:8px}
-
-  /* ---------- UX pass: touch targets ≥44px ---------- */
-  .idx a{min-height:48px}
-  .mover,.ecal a{min-height:36px;align-items:center;display:flex}
-  nav button{min-height:48px;min-width:64px}
-
-  /* freshness stamp */
-  .fresh{font-family:'Spline Sans Mono',monospace;font-size:9px;color:var(--muted)}
-
-  /* ---------- Aprende ---------- */
-  .learn-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}
-  .learn-card .cat{font-family:'Spline Sans Mono',monospace;font-size:9px;font-weight:600;letter-spacing:.12em;color:var(--sun);text-transform:uppercase}
-  .learn-card h3{font-size:15px;font-weight:800;margin:4px 0 5px;letter-spacing:-.01em}
-  .learn-card p{font-size:14px;line-height:1.55}
-  .learn-card.extra{border-left:3px solid var(--sun)}
-
-  /* ---------- Desktop ≥900px: top nav + two-column groups ---------- */
-  @media (min-width:900px){
-    .wrap{max-width:1100px;padding:0 28px}
-    body{padding-top:64px;padding-bottom:32px}
-    nav{
-      top:0;bottom:auto;border-top:none;border-bottom:1px solid var(--line);
-      justify-content:flex-end;gap:6px;padding:6px 28px;
-    }
-    nav button{flex-direction:row;gap:7px;min-height:44px;padding:4px 16px}
-    nav button .ico{font-size:14px}
-    #groups{columns:2;column-gap:24px;margin-top:4px}
-    .group{break-inside:avoid;margin-bottom:4px}
-    .news-grid{grid-template-columns:repeat(3,1fr)}
-    #learn-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-    .learn-card{margin-bottom:0}
-    .pl-card .v{font-size:18px}
-  }
+/* ---------- Tab bar & toast ---------- */
+.tabbar{position:fixed;left:0;right:0;bottom:0;z-index:10;display:flex;justify-content:center;
+  background:color-mix(in srgb,var(--paper) 86%,transparent);
+  -webkit-backdrop-filter:saturate(1.4) blur(16px);backdrop-filter:saturate(1.4) blur(16px);
+  border-top:1px solid var(--rule);padding:6px 8px calc(4px + env(safe-area-inset-bottom))}
+.tabbar .in{display:flex;width:100%;max-width:520px}
+.tabbar a{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;font:600 10.5px/1 var(--sans);color:var(--muted);text-decoration:none;padding:5px 0 4px;-webkit-tap-highlight-color:transparent}
+.tabbar svg{width:25px;height:25px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.tabbar a.on{color:var(--accent)}
+.toast{position:fixed;left:50%;bottom:calc(80px + env(safe-area-inset-bottom));transform:translate(-50%,12px);opacity:0;pointer-events:none;
+  background:var(--ink);color:var(--paper);font:500 13.5px/1.35 var(--sans);padding:10px 16px;border-radius:12px;max-width:calc(100% - 40px);transition:opacity .2s,transform .2s;z-index:20;text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.loading{padding:60px 0;text-align:center;color:var(--muted);font:14px var(--sans)}
 </style>
 </head>
 <body>
 
+<main class="wrap">
+  <section class="view" id="v-hoy" aria-label="Hoy"></section>
+  <section class="view" id="v-hilos" aria-label="Hilos"></section>
+  <section class="view" id="v-archivo" aria-label="Archivo"></section>
+  <section class="view" id="v-buzon" aria-label="Buzón"></section>
+</main>
+
+<nav class="tabbar" aria-label="Secciones"><div class="in">
+  <a href="#hoy" data-tab="hoy"><svg viewBox="0 0 24 24"><rect x="4" y="3.5" width="16" height="17" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>Hoy</a>
+  <a href="#hilos" data-tab="hilos"><svg viewBox="0 0 24 24"><path d="M12 3.5l8.5 4.5-8.5 4.5L3.5 8z"/><path d="M3.5 12.5l8.5 4.5 8.5-4.5"/><path d="M3.5 16.5l8.5 4.5 8.5-4.5" opacity=".55"/></svg>Hilos</a>
+  <a href="#archivo" data-tab="archivo"><svg viewBox="0 0 24 24"><rect x="3.5" y="4" width="17" height="5" rx="1.2"/><path d="M5 9v9.5A1.5 1.5 0 006.5 20h11a1.5 1.5 0 001.5-1.5V9M10 13h4"/></svg>Archivo</a>
+  <a href="#buzon" data-tab="buzon"><svg viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="M4 7l8 6 8-6"/></svg>Buzón</a>
+</div></nav>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
 <script>
-/* ==========================================================================
-   ✏️  CONFIG — THE ONLY BLOCK YOU (OR CLAUDE COWORK) EDIT
-   --------------------------------------------------------------------------
-   1. FINNHUB_KEY  → free key from https://finnhub.io (US prices, 52w, 1A)
-   2. OWNED        → symbols you hold. Any ticker here gets a CARTERA tag.
-   2b. P&L         → add sh (nº de títulos) y avg (coste medio en USD) to any
-                     Cartera item to activate the portfolio P&L card, e.g.
-                     {t:"GOOGL", n:"Alphabet", sh:10, avg:152.40},
-   3. LISTS        → the groups shown in Mercados. t=ticker, n=name,
-                     y=Yahoo symbol override, intl:true = link-only,
-                     crypto:"coingecko-id" = live without key.
-   4. BRIEF        → Claude Cowork rewrites this daily (YouTube + headlines).
-   5. NOTES        → Claude Cowork appends your daily ideas here.
-   ========================================================================== */
-const FINNHUB_KEY = "d8nfb69r01qvvn96osngd8nfb69r01qvvn96oso0"; // ← paste your free key here
+"use strict";
+/* =====================================================================
+   El Parte — the app shell. Content comes from the repo:
+   editions/*.json (editor), threads/*.md, memory/reader.md.
+   Reading signals go to a GitHub issue labelled "senales" (see SYSTEM.md).
+   ===================================================================== */
+const OWNER = "carlosmunozmagro", REPO = "el-parte";
+const GH = `https://api.github.com/repos/${OWNER}/${REPO}`;
 
-const OWNED = ["GOOGL","MSFT","AMZN","UBER","OXY","YPF","BYDDF","NVO","KO",
-               "DPZ","SATS","MSTR","IAG.L","OHLA.MC","TRG.MC","BTC","ETH","DOT"];
+/* ---------- utils ---------- */
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const LS = {
+  get(k, d) { try { const v = localStorage.getItem("ep." + k); return v == null ? d : JSON.parse(v); } catch { return d; } },
+  set(k, v) { try { localStorage.setItem("ep." + k, JSON.stringify(v)); } catch {} },
+  del(k) { try { localStorage.removeItem("ep." + k); } catch {} },
+};
+function safeUrl(u) { try { const x = new URL(u, location.href); return /^https?:$/.test(x.protocol) ? x.href : "#"; } catch { return "#"; } }
+function host(u) { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return "enlace"; } }
+const cap = s => s ? s[0].toUpperCase() + s.slice(1) : s;
+function dLong(iso) { return cap(new Date(iso + "T12:00:00").toLocaleDateString("es-ES", {weekday:"long", day:"numeric", month:"long", year:"numeric"})); }
+function dShort(iso) { return cap(new Date(iso + "T12:00:00").toLocaleDateString("es-ES", {weekday:"short", day:"numeric", month:"short"})); }
+function dRel(isoTs) { const d = new Date(isoTs); return d.toLocaleDateString("es-ES", {day:"numeric", month:"short"}); }
+async function getJSON(p) { const r = await fetch(p + (p.includes("?") ? "&" : "?") + "v=" + Date.now(), {cache:"no-store"}); if (!r.ok) throw new Error(p + " " + r.status); return r.json(); }
+async function getText(p) { const r = await fetch(p + "?v=" + Date.now(), {cache:"no-store"}); if (!r.ok) throw new Error(p + " " + r.status); return r.text(); }
+let toastT;
+function toast(msg) { const t = $("#toast"); t.textContent = msg; t.classList.add("on"); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove("on"), 2600); }
 
-const LISTS = [
-  {name:"Cartera", items:[
-    {t:"GOOGL", n:"Alphabet"},        {t:"MSFT", n:"Microsoft"},
-    {t:"AMZN",  n:"Amazon"},          {t:"UBER", n:"Uber"},
-    {t:"OXY",   n:"Occidental"},      {t:"YPF",  n:"YPF"},
-    {t:"BYDDF", n:"BYD"},             {t:"NVO",  n:"Novo Nordisk"},
-    {t:"KO",    n:"Coca-Cola"},       {t:"DPZ",  n:"Domino's"},
-    {t:"SATS",  n:"EchoStar"},        {t:"MSTR", n:"Strategy"},
-    {t:"IAG.L",   n:"IAG", intl:true},
-    {t:"OHLA.MC", n:"OHLA", intl:true},
-    {t:"TRG.MC",  n:"Tubos Reunidos", intl:true},
-    {t:"BTC", n:"Bitcoin",  crypto:"bitcoin"},
-    {t:"ETH", n:"Ethereum", crypto:"ethereum"},
-    {t:"DOT", n:"Polkadot", crypto:"polkadot"},
-  ]},
-  {name:"AI Power & Data Centers", items:[
-    {t:"VST",n:"Vistra"},{t:"TLN",n:"Talen Energy"},{t:"CEG",n:"Constellation"},
-    {t:"NRG",n:"NRG Energy"},{t:"GEV",n:"GE Vernova"},{t:"PWR",n:"Quanta Services"},
-    {t:"ETN",n:"Eaton"},{t:"VRT",n:"Vertiv"},{t:"FIX",n:"Comfort Systems"},
-    {t:"SMR",n:"NuScale"},{t:"OKLO",n:"Oklo"},{t:"NNE",n:"Nano Nuclear"},
-    {t:"CCJ",n:"Cameco"},{t:"UEC",n:"Uranium Energy"},{t:"UUUU",n:"Energy Fuels"},
-    {t:"NFE",n:"New Fortress"},
-  ]},
-  {name:"Precious Metals", items:[
-    {t:"GLD",n:"SPDR Gold"},{t:"SLV",n:"iShares Silver"},{t:"GDX",n:"Gold Miners"},
-    {t:"XAU",n:"Oro spot", y:"XAUUSD=X", intl:true},
-    {t:"XAG",n:"Plata spot", y:"XAGUSD=X", intl:true},
-  ]},
-  {name:"Defense", items:[
-    {t:"RHM.DE",n:"Rheinmetall", intl:true},{t:"RTX",n:"RTX"},
-    {t:"LMT",n:"Lockheed Martin"},{t:"ITA",n:"iShares Aerospace"},
-  ]},
-  {name:"Semiconductors", items:[
-    {t:"NVDA",n:"Nvidia"},{t:"ASML",n:"ASML"},{t:"TSM",n:"TSMC"},{t:"AVGO",n:"Broadcom"},
-  ]},
-  {name:"Broad Index (UCITS)", items:[
-    {t:"CSPX",n:"iShares S&P 500", y:"CSPX.L", intl:true},
-    {t:"IWDA",n:"iShares MSCI World", y:"IWDA.L", intl:true},
-    {t:"VUSA",n:"Vanguard S&P 500", y:"VUSA.L", intl:true},
-  ]},
-];
+/* ---------- tiny markdown ---------- */
+function inline(s) { // s is already escaped
+  return s
+    .replace(/`([^`]+)`/g, "<code>$1</code>")
+    .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
+    .replace(/(^|[^*\w])\*([^*\s][^*]*?)\*(?!\w)/g, "$1<em>$2</em>")
+    .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (m, t, u) => `<a href="${esc(safeUrl(u.replace(/&amp;/g, "&")))}" target="_blank" rel="noopener">${t}</a>`)
+    .replace(/(^|[\s(])(https?:\/\/[^\s<)]+)/g, (m, p, u) => `${p}<a href="${esc(safeUrl(u.replace(/&amp;/g, "&")))}" target="_blank" rel="noopener">${esc(host(u.replace(/&amp;/g, "&")))}</a>`);
+}
+function md(src) {
+  const lines = String(src || "").replace(/\r/g, "").replace(/<!--[\s\S]*?-->/g, "").split("\n");
+  let out = "", para = [], list = null, table = null;
+  const fP = () => { if (para.length) { out += "<p>" + inline(esc(para.join(" "))) + "</p>"; para = []; } };
+  const fL = () => { if (list) { out += `<${list.t}>` + list.items.map(i => "<li>" + inline(esc(i)) + "</li>").join("") + `</${list.t}>`; list = null; } };
+  const fT = () => {
+    if (!table) return;
+    const rows = table.filter(r => !/^\s*\|?\s*:?-{2,}/.test(r)).map(r => r.trim().replace(/^\||\|$/g, "").split("|").map(c => c.trim()));
+    if (rows.length) out += '<div class="tbl"><table><thead><tr>' + rows[0].map(c => "<th>" + inline(esc(c)) + "</th>").join("") + "</tr></thead><tbody>" +
+      rows.slice(1).map(r => "<tr>" + r.map(c => "<td>" + inline(esc(c)) + "</td>").join("") + "</tr>").join("") + "</tbody></table></div>";
+    table = null;
+  };
+  const flush = () => { fP(); fL(); fT(); };
+  for (const l of lines) {
+    let m;
+    if (!l.trim()) { flush(); continue; }
+    if (/^\s*\|/.test(l)) { fP(); fL(); (table ||= []).push(l); continue; } else fT();
+    if ((m = l.match(/^(#{1,4})\s+(.*)/))) { flush(); const n = Math.min(4, m[1].length + 1); out += `<h${n}>${inline(esc(m[2]))}</h${n}>`; continue; }
+    if (/^\s*(-{3,}|\*{3,})\s*$/.test(l)) { flush(); out += "<hr>"; continue; }
+    if ((m = l.match(/^\s*[-*•]\s+(.*)/))) { fP(); if (!list || list.t !== "ul") { fL(); list = {t:"ul", items:[]}; } list.items.push(m[1]); continue; }
+    if ((m = l.match(/^\s*\d+[.)]\s+(.*)/))) { fP(); if (!list || list.t !== "ol") { fL(); list = {t:"ol", items:[]}; } list.items.push(m[1]); continue; }
+    if ((m = l.match(/^>\s?(.*)/))) { flush(); out += "<blockquote>" + inline(esc(m[1])) + "</blockquote>"; continue; }
+    if (list && /^\s{2,}\S/.test(l)) { list.items[list.items.length - 1] += " " + l.trim(); continue; }
+    fL(); para.push(l.trim());
+  }
+  flush();
+  return out;
+}
 
-const INDEX_STRIP = [
-  {t:"SPY", n:"S&P 500"},
-  {t:"QQQ", n:"Nasdaq 100"},
-  {t:"GLD", n:"Oro"},
-  {t:"BTC", n:"Bitcoin", crypto:"bitcoin"},
-  {t:"EURUSD", n:"EUR/USD", fx:true},
-  {t:"IBEX", n:"IBEX 35", y:"%5EIBEX", linkOnly:true},
-];
-
-/* Channels Cowork scans daily for the brief. RSS = https://www.youtube.com/feeds/videos.xml?channel_id=ID */
-const YOUTUBE_CHANNELS = [
-  {name:"ZipTrader",           id:"UC0BGhWsIbV7Dm-lsvhdlMbA",
-   note:"IMPORTANTE: excluir siempre acciones patrocinadas/sponsored (segmentos pagados, 'paid promotion', tickers promocionados en la descripción). No incluirlas en el brief."},
-  {name:"El Arte de Invertir", id:"UC-yJ1V3fN75A4dlR6dgRgEg"},
-  {name:"Andrei Jikh",         id:"UCGy7SkBjcIAgTiwkXEtPnYg"},
-  {name:"Maxinomics",          id:"UCUEmaeh13ai1ivT5wzz5Lhg"},
-  {name:"Juan Ramón Rallo",    id:"UCBLCvUUCiSqBCEc-TqZ9rGw"},
-];
-
-/* Claude Cowork rewrites this every morning from your calendar + notes */
-const TODAY = {
-  date: "2026-06-14",
-  firstMeeting: "Todo el día – Cumple Javier",
-  meetings: 2,
-  priorities: ["Felicitar a Javier por su cumpleaños", "Revisar cartera y preparar semana", "Descanso y planificación semanal"],
+/* ---------- GitHub (optional token, stored only on this device) ---------- */
+const GHT = {
+  token: () => LS.get("token", ""),
+  async api(path, opts = {}) {
+    const headers = {"Accept":"application/vnd.github+json", "X-GitHub-Api-Version":"2022-11-28"};
+    const t = this.token(); if (t) headers.Authorization = "Bearer " + t;
+    if (opts.body) headers["Content-Type"] = "application/json";
+    const r = await fetch(GH + path, {...opts, headers});
+    if (!r.ok) throw new Error("GitHub " + r.status);
+    return r.status === 204 ? null : r.json();
+  },
+  async signalsIssue() {
+    let n = LS.get("sigIssue", 0);
+    if (n) return n;
+    const found = await this.api(`/issues?labels=senales&state=open&creator=${OWNER}&per_page=5`);
+    if (found.length) n = found[0].number;
+    else n = (await this.api("/issues", {method:"POST", body:JSON.stringify({
+      title:"📡 Señales de uso de El Parte",
+      body:"Issue automático. La app de El Parte publica aquí, como comentarios, lo que lees y cómo reaccionas, para que el editor aprenda cada noche. No hace falta tocarlo.",
+      labels:["senales"]})})).number;
+    LS.set("sigIssue", n);
+    return n;
+  },
 };
 
-/* Claude Cowork rewrites this object every morning */
-const BRIEF = {
-  date: "",          // e.g. "viernes 12 junio 2026"
-  youtube: [
-    // {channel:"Arte de Invertir", title:"Vídeo...", url:"https://...",
-    //  tickers:["NVDA","CCJ"], summary:"Recomendó... destacó..."}
-  ],
-  headlines: [
-    // "Titular 1 — fuente", "Titular 2 — fuente"
-  ],
+/* ---------- Signals ---------- */
+const Sig = {
+  q: LS.get("q", []),
+  busy: false,
+  add(e, data = {}) {
+    this.q.push({t:new Date().toISOString(), e, ...data});
+    if (this.q.length > 3000) this.q.splice(0, this.q.length - 3000);
+    LS.set("q", this.q);
+  },
+  async flush(keepalive = false) {
+    if (this.busy || !this.q.length || !GHT.token()) return;
+    this.busy = true;
+    const batch = this.q.slice(0, 350);
+    try {
+      const n = await GHT.signalsIssue();
+      const body = `Señales de El Parte · ${batch.length} eventos\n\n\`\`\`json\n${JSON.stringify(batch)}\n\`\`\``;
+      await GHT.api(`/issues/${n}/comments`, {method:"POST", body:JSON.stringify({body}), keepalive});
+      this.q.splice(0, batch.length); LS.set("q", this.q); LS.set("lastSync", new Date().toISOString());
+    } catch (e) {
+      if (String(e).includes("404") || String(e).includes("410")) LS.del("sigIssue");
+      console.warn("signals:", e.message);
+    } finally { this.busy = false; }
+  },
 };
 
-/* Claude Cowork appends your ideas here (newest first) */
-const NOTES = [
-  // {d:"2026-06-12", text:"Investigar exposición de PWR a data centers en Texas."},
-];
+/* Dwell time: how long each item is actually on screen */
+const Dwell = {
+  acc: {}, start: {}, io: null,
+  observe(els) {
+    this.io?.disconnect(); this.start = {};
+    this.io = new IntersectionObserver(entries => {
+      const now = performance.now();
+      for (const en of entries) {
+        const id = en.target.dataset.id;
+        const vis = en.isIntersecting && (en.intersectionRatio >= .5 || en.intersectionRect.height >= innerHeight * .4);
+        if (vis) { if (this.start[id] == null) this.start[id] = now; }
+        else if (this.start[id] != null) { this.acc[id] = (this.acc[id] || 0) + now - this.start[id]; delete this.start[id]; }
+      }
+    }, {threshold:[0, .25, .5, .75, 1]});
+    els.forEach(e => this.io.observe(e));
+  },
+  commit() {
+    const now = performance.now();
+    for (const id in this.start) { this.acc[id] = (this.acc[id] || 0) + now - this.start[id]; this.start[id] = now; }
+    for (const id in this.acc) { const ms = Math.round(this.acc[id]); if (ms >= 1500) Sig.add("view", {id, ms}); }
+    this.acc = {};
+  },
+  pause() { this.commit(); this.start = {}; },
+};
 
-/* Optional: Cowork can add fresh píldoras here; shown first when d = today */
-const LEARN_EXTRA = [
-  // {d:"2026-06-12", cat:"Geopolítica", title:"...", body:"..."},
-];
+/* ---------- State ---------- */
+const S = { index:null, threads:null, ed:null, edLatest:null, view:null, loadedAt:0, endSeen:new Set() };
+const reactions = LS.get("react", {});
+const answers = LS.get("answers", {});
+const KIND = {analysis:"Análisis", idea:"Idea", deep:"A fondo"};
 
-/* Banco de píldoras (semi-avanzado). Rotan 3 al día por fecha. Edita o amplía. */
-const LEARN_BANK = [
- {cat:"Matemáticas", title:"Ley de Benford", body:"En datos reales no manipulados (facturas, poblaciones, magnitudes físicas) el primer dígito es 1 un 30,1% de las veces, no el 11% que esperarías. La frecuencia sigue log₁₀(1+1/d). Hacienda y los auditores forenses la usan para detectar contabilidades inventadas: los humanos fabrican dígitos demasiado uniformes."},
- {cat:"Geografía", title:"Llívia, España dentro de Francia", body:"El Tratado de los Pirineos (1659) cedió a Francia 33 'villages' de la Cerdaña, pero Llívia tenía título de 'villa', no de pueblo — y se quedó fuera del trato. Resultado: un municipio gerundense completamente rodeado de territorio francés desde hace casi cuatro siglos, unido a Puigcerdà por una carretera 'neutral'."},
- {cat:"Economía", title:"Ley de Goodhart", body:"«Cuando una medida se convierte en objetivo, deja de ser una buena medida.» Formulada por un asesor del Banco de Inglaterra en los 70. Explica desde bancos que maquillan ratios de capital hasta equipos que optimizan KPIs vacíos. Corolario para inversores: desconfía de métricas que la dirección de una empresa promete maximizar."},
- {cat:"Ciencia", title:"Sesgo del superviviente: Abraham Wald", body:"En la 2ª Guerra Mundial, la USAAF quería blindar las zonas de los bombarderos que volvían más agujereadas. El estadístico Abraham Wald señaló lo contrario: hay que blindar donde NO hay agujeros — los aviones alcanzados ahí no volvían. El sesgo del superviviente distorsiona igual los rankings de fondos: solo ves los que no quebraron."},
- {cat:"Historia", title:"El real de a ocho, primera divisa global", body:"La moneda de plata española acuñada desde 1497 circuló de Manila a Boston durante tres siglos; el símbolo $ probablemente deriva de su ceca. En EE. UU. fue de curso legal hasta 1857, y de su división en octavos ('pieces of eight') viene que Wall Street cotizara en fracciones de ⅛ hasta 1997."},
- {cat:"Cultura", title:"Efecto Lindy", body:"Para lo no perecedero (ideas, tecnologías, libros), la esperanza de vida futura crece con la edad ya demostrada: lo que lleva 200 años en uso tiene más probabilidades de durar otros 200 que la novedad de ayer. Popularizado por Taleb, es un buen filtro mental para modas de inversión y stacks tecnológicos."},
- {cat:"Matemáticas", title:"Paradoja de Simpson", body:"Una tendencia puede invertirse al agregar los datos. Caso clásico: Berkeley 1973 — globalmente las mujeres parecían discriminadas en admisiones, pero departamento a departamento eran admitidas en mayor proporción; simplemente aplicaban más a los departamentos competitivos. Moraleja: nunca leas un agregado sin preguntar cómo se compone."},
- {cat:"Geografía", title:"El dilema de Malaca", body:"Por el estrecho de Malaca (2,8 km en su punto más angosto) pasa en torno a una cuarta parte del comercio marítimo mundial y la mayoría del crudo que importa China. Pekín llama 'dilema de Malaca' a esa vulnerabilidad: explica oleoductos por Myanmar, el corredor con Pakistán y media Franja y Ruta."},
- {cat:"Política", title:"Ley de Duverger", body:"Los sistemas electorales mayoritarios a una vuelta (EE. UU., Reino Unido) tienden al bipartidismo: el voto útil castiga a terceros partidos hasta extinguirlos. La representación proporcional (España, Países Bajos) produce multipartidismo y coaliciones. Pocas 'leyes' de la ciencia política predicen tanto con tan poco."},
- {cat:"Ciencia", title:"Síndrome de Kessler", body:"Propuesto por un científico de la NASA en 1978: a partir de cierta densidad de objetos en órbita baja, cada colisión genera fragmentos que provocan más colisiones — una cascada que podría inutilizar órbitas enteras durante generaciones. Con megaconstelaciones de miles de satélites, ha pasado de hipótesis a riesgo de negocio asegurable."},
- {cat:"Historia", title:"La Escuela de Salamanca", body:"Teólogos españoles del XVI (Vitoria, Azpilcueta, Mariana) anticiparon ideas económicas modernas: Azpilcueta formuló una teoría cuantitativa del dinero al observar que la plata americana disparaba los precios en Sevilla antes que en el resto de Europa. Hayek los consideraba precursores de la economía de mercado."},
- {cat:"Cultura", title:"Número de Dunbar", body:"El antropólogo Robin Dunbar halló correlación entre el tamaño del neocórtex de los primates y el de sus grupos sociales; extrapolado al humano da ~150 relaciones estables. Reaparece en tamaños de aldeas, compañías militares y startups: pasados ~150 empleados, la coordinación informal deja de funcionar y hace falta jerarquía."},
- {cat:"Matemáticas", title:"Monty Hall", body:"Tres puertas, un coche, dos cabras. Eliges una; el presentador, que sabe dónde está el coche, abre otra con cabra y te ofrece cambiar. Cambiar gana 2/3 de las veces: tu elección inicial solo acertaba 1/3, y toda esa probabilidad restante se concentra en la puerta que queda. Hasta Paul Erdős se resistió a aceptarlo."},
- {cat:"Geografía", title:"Punto Nemo", body:"El polo de inaccesibilidad oceánico, a ~2.688 km de la tierra firme más cercana, en el Pacífico Sur. Los humanos más próximos suelen ser los astronautas de la ISS al sobrevolarlo. Por eso las agencias espaciales lo usan como 'cementerio': allí cayó la Mir y allí se planea hundir la propia ISS."},
- {cat:"Economía", title:"Enfermedad holandesa", body:"Un boom exportador de materias primas aprecia la divisa y asfixia al resto de la industria del país. El término nació con el gas neerlandés de los 60; explica trayectorias de Venezuela, Nigeria o Rusia. Noruega es el contraejemplo: esteriliza la renta petrolera en su fondo soberano para no romper su tipo de cambio."},
- {cat:"Ciencia", title:"El puente del Milenio de Londres", body:"En su estreno (2000) osciló lateralmente tanto que cerró en dos días. No fue resonancia clásica: los peatones, para no caerse, sincronizaban el paso con el balanceo, amplificándolo — 'excitación lateral síncrona'. Es el ejemplo moderno favorito de los ingenieros sobre bucles de retroalimentación emergentes."},
- {cat:"Historia", title:"El pánico de 1907 y la Fed", body:"Una maniobra fallida para acaparar acciones de United Copper desató retiradas masivas en los trusts de Nueva York. Sin banco central, fue J.P. Morgan en persona quien organizó el rescate, encerrando a los banqueros en su biblioteca. El susto convenció al Congreso: en 1913 nació la Reserva Federal."},
- {cat:"Cultura", title:"Ley de Brandolini", body:"«La energía necesaria para refutar una tontería es un orden de magnitud mayor que la necesaria para producirla.» Formulada por un programador italiano en 2013, también se llama 'principio de asimetría de la basura informativa'. Explica por qué los desmentidos nunca alcanzan al bulo — y por qué conviene elegir bien las batallas."},
- {cat:"Matemáticas", title:"Paradoja del cumpleaños", body:"En un grupo de solo 23 personas hay más del 50% de probabilidad de que dos compartan cumpleaños; con 70, supera el 99,9%. La intuición falla porque no comparas contigo, sino todos los pares posibles: 253 con 23 personas. Es la base de los 'birthday attacks' en criptografía contra funciones hash."},
- {cat:"Geografía", title:"Baarle: la frontera más enrevesada de Europa", body:"Baarle-Hertog (Bélgica) son 22 enclaves dentro de Países Bajos, algunos con contraenclaves neerlandeses dentro. La frontera, herencia de tratados medievales entre señores feudales, atraviesa casas y cafés; la nacionalidad de cada vivienda la decide dónde cae su puerta principal — con impuestos y normativas distintas a cada lado."},
- {cat:"Economía", title:"Dilema de Triffin", body:"El emisor de la moneda de reserva mundial debe suministrar liquidez al planeta — es decir, incurrir en déficits persistentes — lo que a la larga erosiona la confianza en esa misma moneda. Formulado en 1960 contra Bretton Woods, predijo su colapso (1971) y es el argumento de fondo en todo debate sobre la 'desdolarización'."},
- {cat:"Ciencia", title:"Entropía de Shannon", body:"En 1948 Claude Shannon definió la información como reducción de incertidumbre, medible en bits, y demostró el límite teórico de compresión de cualquier mensaje. Toda la economía digital — del ZIP al 5G o los LLM — opera dentro de los márgenes que fijó aquel único artículo de Bell Labs."},
- {cat:"Historia", title:"La VOC, primera cotizada de la historia", body:"La Compañía Neerlandesa de las Indias Orientales (1602) inventó a la vez la sociedad anónima moderna, la bolsa de valores (Ámsterdam) y, casi de inmediato, los derivados y las ventas en corto — prohibidas ya en 1610. En su pico valió más que varias de las mayores tecnológicas actuales juntas, ajustado a PIB."},
- {cat:"Cultura", title:"La ventana de Overton", body:"El rango de políticas que el público considera 'aceptables' en cada momento. No se desplaza con argumentos moderados sino con posiciones extremas que hacen parecer razonable lo que ayer era radical. Entenderla permite leer estrategias políticas (y de mercado) como movimientos deliberados del marco, no del contenido."},
- {cat:"Matemáticas", title:"Ley de Zipf", body:"En cualquier idioma, la palabra más frecuente aparece ~2 veces más que la segunda, 3 más que la tercera… La misma distribución rige tamaños de ciudades, visitas web o capitalizaciones bursátiles. Las distribuciones de ley de potencias no tienen 'término medio' representativo: la media engaña y los extremos dominan."},
- {cat:"Geografía", title:"El canal de Panamá funciona con agua dulce", body:"Cada tránsito consume ~200 millones de litros del lago Gatún, alimentado por lluvia. En las sequías de 2023-24 el canal recortó los cruces diarios un 36%, disparando fletes globales. Una infraestructura clave del comercio mundial depende, literalmente, de que llueva en una cuenca tropical de 5.500 km²."},
- {cat:"Economía", title:"Coste de Baumol", body:"Un cuarteto de cuerda tarda hoy lo mismo que en 1800 en tocar una pieza, pero sus músicos cobran salarios modernos: los sectores sin ganancias de productividad (sanidad, educación, justicia) encarecen inevitablemente respecto al resto. No es mala gestión: es aritmética. Clave para entender el gasto sanitario de cualquier país desarrollado."},
- {cat:"Ciencia", title:"El problema de los tres cuerpos", body:"Dos cuerpos bajo gravedad tienen solución exacta; tres, en general, no — Poincaré lo demostró en 1889 y de paso fundó la teoría del caos: sensibilidad extrema a las condiciones iniciales. Por eso las trayectorias interplanetarias se calculan numéricamente y por eso el clima es predecible en días, no en meses."},
- {cat:"Historia", title:"El 'Nixon shock' de 1971", body:"Un domingo por la noche, sin avisar a sus aliados, Nixon suspendió 'temporalmente' la convertibilidad del dólar en oro. La suspensión cumple 55 años: desde entonces todo el sistema monetario mundial es fiat puro, anclado solo en la confianza. El oro pasó de 35 $/onza a cotizar libre — contexto útil para cualquier debate sobre BTC."},
- {cat:"Cultura", title:"Paradoja de Jevons", body:"En 1865 Jevons observó que las máquinas de vapor más eficientes no redujeron el consumo de carbón británico: lo multiplicaron, al abaratar su uso. La eficiencia expande la demanda. Hoy reaparece en los data centers: cada generación de chips más eficientes ha venido acompañada de más consumo eléctrico total, no menos."},
- {cat:"Matemáticas", title:"Cuaterniones", body:"Hamilton los descubrió en 1843 y grabó las fórmulas a navaja en un puente de Dublín. Extienden los números complejos a 4 dimensiones y describen rotaciones 3D sin el 'gimbal lock' que sufren los ángulos de Euler. Cada videojuego, dron y nave espacial moderna orienta su cámara o fuselaje con ellos."},
- {cat:"Geografía", title:"La paradoja de la línea de costa", body:"¿Cuánto mide la costa de España? Depende de la regla: cuanto más corta, más detalle captura y más larga sale la medición — sin converger a un valor. Richardson lo descubrió midiendo fronteras; Mandelbrot lo convirtió en el punto de partida de la geometría fractal. Por eso dos atlas serios dan cifras distintas."},
- {cat:"Política", title:"Paradoja de Condorcet", body:"Con tres votantes y tres opciones, la mayoría puede preferir A sobre B, B sobre C y C sobre A: las preferencias colectivas pueden ser circulares aunque las individuales sean racionales. Arrow generalizó en 1951: ningún sistema de votación cumple a la vez todos los criterios deseables. Quien controla el orden de votación, controla el resultado."},
- {cat:"Ciencia", title:"Efecto Mpemba", body:"En ciertas condiciones, el agua caliente se congela antes que la fría. Lo describió Aristóteles, lo redescubrió un estudiante tanzano en 1963 y sigue sin explicación consensuada (evaporación, convección, enlaces de hidrógeno…). Recordatorio sano: fenómenos cotidianos de física básica siguen abiertos en 2026."},
- {cat:"Historia", title:"La tulipomanía fue más mito que crac", body:"La investigación moderna (Anne Goldgar, archivos de Ámsterdam) encontró pocos compradores reales, contratos que rara vez se ejecutaron y ninguna ola de quiebras en 1637. El relato de la 'primera burbuja' se infló en el siglo XIX con fines moralizantes. Útil recordarlo cuando se usa como analogía perezosa de cualquier activo."},
- {cat:"Cultura", title:"Valla de Chesterton", body:"Si encuentras una valla en medio del campo y no entiendes para qué sirve, no la quites: averígualo primero. El principio de Chesterton (1929) es la heurística favorita de los ingenieros de software ante código legado — y de los inversores ante regulaciones o estructuras corporativas que parecen absurdas hasta que dejan de estarlo."},
-];
-
-const NEWS = [
-  {cat:"España · Mercados", links:[
-    ["Expansión Mercados","https://www.expansion.com/mercados.html"],
-    ["Cinco Días","https://cincodias.elpais.com/mercados-financieros/"],
-    ["El Economista","https://www.eleconomista.es/mercados-cotizaciones/"],
-    ["El Confidencial Mercados","https://www.elconfidencial.com/mercados/"],
-  ]},
-  {cat:"Global Markets", links:[
-    ["Bloomberg Markets","https://www.bloomberg.com/markets"],
-    ["Reuters Markets","https://www.reuters.com/markets/"],
-    ["Financial Times","https://www.ft.com/markets"],
-    ["Yahoo Finance","https://finance.yahoo.com/"],
-  ]},
-  {cat:"Energy · Nuclear · Uranium", links:[
-    ["OilPrice.com","https://oilprice.com/"],
-    ["World Nuclear News","https://www.world-nuclear-news.org/"],
-    ["NEI Magazine","https://www.neimagazine.com/"],
-    ["Uranium Price (Cameco)","https://www.cameco.com/invest/markets/uranium-price"],
-  ]},
-  {cat:"AI Infra · Semis · Big Tech", links:[
-    ["Data Center Dynamics","https://www.datacenterdynamics.com/en/"],
-    ["SemiAnalysis","https://semianalysis.com/"],
-    ["TechCrunch AI","https://techcrunch.com/category/artificial-intelligence/"],
-    ["The Information","https://www.theinformation.com/"],
-  ]},
-  {cat:"Defense · EVs · Pharma", links:[
-    ["Defense News","https://www.defensenews.com/"],
-    ["Electrek (EVs)","https://electrek.co/"],
-    ["CnEVPost (BYD)","https://cnevpost.com/"],
-    ["Fierce Pharma (GLP-1)","https://www.fiercepharma.com/"],
-  ]},
-  {cat:"Crypto · PE / Startups", links:[
-    ["CoinDesk","https://www.coindesk.com/"],
-    ["The Block","https://www.theblock.co/"],
-    ["TechCrunch Startups","https://techcrunch.com/category/startups/"],
-    ["PitchBook News","https://pitchbook.com/news"],
-  ]},
-];
-/* ======================== END OF CONFIG ================================ */
-</script>
-
-<div class="wrap">
-
-  <header>
-    <div class="brand">El Parte<small id="datestamp"></small></div>
-    <div class="clocks">
-      <span><span class="dot" id="dot-bme"></span>BME</span>
-      <span><span class="dot" id="dot-nyse"></span>NYSE</span>
+/* ---------- Hoy ---------- */
+function mastHTML(ed, min) {
+  return `<header class="mast">
+    <div class="mast-meta"><span>Madrid</span><span>${ed ? "Edición nº " + esc(ed.number) : "Diario personal"}</span></div>
+    <h1 class="nameplate" id="nameplate" title="Recargar">El Parte</h1>
+    <div class="dateline">${ed ? esc(dLong(ed.date)) + (min ? ` · ${min} min de lectura` : "") : esc(dLong(new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Madrid"}).format(new Date())))}</div>
+  </header>`;
+}
+function itemHTML(it) {
+  const r = reactions[it.id] || "";
+  const srcs = (it.sources || []).map(s => `<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener" data-src>${esc(s.name || host(s.url))}</a>`).join("<span>·</span>");
+  return `<article class="item" data-id="${esc(it.id)}">
+    ${it.kind && KIND[it.kind] ? `<div class="kind">${KIND[it.kind]}</div>` : ""}
+    <h3>${esc(it.title)}</h3>
+    <p class="sum">${inline(esc(it.summary))}</p>
+    ${it.why ? `<p class="why"><b>Por qué te importa</b>${inline(esc(it.why))}</p>` : ""}
+    ${it.body ? `<details class="more"><summary>Leer más</summary><div class="md">${md(it.body)}</div></details>` : ""}
+    <div class="foot">
+      <div class="srcs">${srcs}</div>
+      <div class="react" role="group" aria-label="Tu reacción">
+        <button data-r="up" aria-pressed="${r === "up"}">Útil</button>
+        <button data-r="down" aria-pressed="${r === "down"}">Menos</button>
+        <button data-r="more" aria-pressed="${r === "more"}">A fondo</button>
+      </div>
     </div>
-  </header>
-
-  <main>
-    <!-- ============ MERCADOS ============ -->
-    <section class="panel active" id="panel-mercados">
-      <div class="today" id="today" hidden>
-        <div class="meta-line" id="today-meta"></div>
-        <div id="today-pri"></div>
-      </div>
-      <div class="pl-card" id="pl-card" hidden>
-        <div><div class="k">Mi cartera</div><div class="v" id="pl-val">—</div><div class="s" id="pl-ccy"></div></div>
-        <div><div class="k">Hoy</div><div class="v" id="pl-day">—</div><div class="s" id="pl-day-pct"></div></div>
-        <div><div class="k">Total</div><div class="v" id="pl-tot">—</div><div class="s" id="pl-tot-pct"></div></div>
-      </div>
-      <div class="idx" id="idx"></div>
-      <div class="movers-head">Hoy destacan</div>
-      <div class="movers" id="movers"><span class="rng-lbl">cargando movimientos…</span></div>
-      <div class="movers-head" id="ecal-head" hidden>Próximos resultados</div>
-      <div class="ecal" id="ecal"></div>
-      <div id="groups"></div>
-      <div class="notice" id="key-notice" hidden>
-        Para precios en vivo, rango 52 sem. y tendencia 1A en valores de EE. UU., pega una clave gratuita de
-        <a href="https://finnhub.io" target="_blank" rel="noopener">finnhub.io</a> en <code>FINNHUB_KEY</code>.
-        Cripto y EUR/USD ya son en vivo. Cualquier fila abre Yahoo Finance.
-      </div>
-    </section>
-
-    <!-- ============ PRENSA ============ -->
-    <section class="panel" id="panel-prensa">
-      <div class="sec-label">Brief de YouTube <span class="n" id="brief-date"></span></div>
-      <div id="brief"></div>
-      <div class="sec-label">Titulares del día</div>
-      <div id="headlines"></div>
-      <div class="sec-label">Fuentes</div>
-      <div class="news-grid" id="news"></div>
-    </section>
-
-    <!-- ============ APRENDE ============ -->
-    <section class="panel" id="panel-aprende">
-      <div class="sec-label">Píldoras de hoy <span class="n" id="learn-date"></span></div>
-      <div id="learn-cards"></div>
-      <div class="hint" style="margin-top:10px">3 nuevas cada día, rotando entre matemáticas, geografía, economía, ciencia, historia y cultura. Cowork puede añadir píldoras frescas en <span style="font-family:'Spline Sans Mono',monospace">LEARN_EXTRA</span>.</div>
-    </section>
-
-    <!-- ============ NOTAS ============ -->
-    <section class="panel" id="panel-notas">
-      <div class="sec-label">Ideas & investigación</div>
-      <div id="notes"></div>
-    </section>
-
-    <footer>el-parte v7 · editado vía Claude Cowork · datos: CoinGecko / Finnhub / BCE · internacionales (.MC .L .DE) → Yahoo</footer>
-  </main>
-</div>
-
-<nav aria-label="Secciones">
-  <button data-tab="mercados" class="active"><span class="ico">◈</span>Mercados</button>
-  <button data-tab="prensa"><span class="ico">¶</span>Prensa</button>
-  <button data-tab="aprende"><span class="ico">∴</span>Aprende</button>
-  <button data-tab="notas"><span class="ico">✎</span>Notas</button>
-</nav>
-
-<script>
-/* ---------- helpers ---------- */
-const $ = id => document.getElementById(id);
-const idOf = t => "r-" + t.replace(/[^A-Za-z0-9]/g,"_");
-const yahooURL = it => "https://finance.yahoo.com/quote/" + (it.y || encodeURIComponent(it.crypto ? it.t + "-USD" : it.t));
-const fmt = n => n >= 1000 ? n.toLocaleString("en-US",{maximumFractionDigits:0})
-                           : n.toLocaleString("en-US",{maximumFractionDigits:2});
-const sleep = ms => new Promise(r=>setTimeout(r,ms));
-const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const store = {};                       // t -> {px, chg, lo, hi, y1}
-const ownedSet = new Set(OWNED);
-const ALL = LISTS.flatMap(l=>l.items);
-
-/* ---------- header: date & market dots ---------- */
-$("datestamp").textContent = " · " + new Date().toLocaleDateString("es-ES",{weekday:"short",day:"numeric",month:"short"});
-function marketStatus(tz,oH,oM,cH,cM){
-  const p = new Intl.DateTimeFormat("en-GB",{timeZone:tz,hour:"2-digit",minute:"2-digit",weekday:"short",hour12:false}).formatToParts(new Date());
-  const g = t => p.find(x=>x.type===t).value;
-  const mins = (+g("hour"))*60 + (+g("minute"));
-  const weekend = ["Sat","Sun"].includes(g("weekday"));
-  return !weekend && mins >= oH*60+oM && mins < cH*60+cM;
+  </article>`;
 }
-$("dot-bme").classList.add(marketStatus("Europe/Madrid",9,0,17,30)?"open":"closed");
-$("dot-nyse").classList.add(marketStatus("America/New_York",9,30,16,0)?"open":"closed");
-
-/* ---------- tabs ---------- */
-document.querySelectorAll("nav button").forEach(b=>{
-  b.addEventListener("click",()=>{
-    document.querySelectorAll("nav button").forEach(x=>{x.classList.remove("active");x.removeAttribute("aria-current");});
-    document.querySelectorAll(".panel").forEach(x=>x.classList.remove("active"));
-    b.classList.add("active"); b.setAttribute("aria-current","page");
-    $("panel-"+b.dataset.tab).classList.add("active");
-    window.scrollTo({top:0});
-  });
-});
-
-/* ---------- build merged Mercados list ---------- */
-function row(it){
-  const a=document.createElement("a");
-  a.className="row"; a.href=yahooURL(it); a.target="_blank"; a.rel="noopener"; a.id=idOf(it.t);
-  const tag = ownedSet.has(it.t) ? `<span class="tag">CARTERA</span>` : "";
-  a.innerHTML =
-    `<div><div class="sym">${it.t}${tag}</div><div class="nm">${it.n||""}</div></div>`+
-    `<div class="right"><div class="px" data-px>${it.intl?"":'<span class="sk"></span>'}</div>`+
-    `<span class="pill na" data-pill>${it.intl?"→ Yahoo":'<span class="sk" style="width:44px;height:10px"></span>'}</span>`+
-    `<div class="hold" data-hold hidden></div></div>`+
-    `<div class="meta" data-meta hidden>`+
-      `<span class="rng-lbl" data-lo></span>`+
-      `<div class="range"><div class="pos" data-pos></div></div>`+
-      `<span class="rng-lbl" data-hi></span>`+
-      `<span class="y1" data-y1></span>`+
-    `</div>`;
-  return a;
-}
-LISTS.forEach(gr=>{
-  const wrap=document.createElement("div"); wrap.className="group";
-  const lbl=document.createElement("div");
-  lbl.className="sec-label"; lbl.innerHTML=`${gr.name} <span class="n">${gr.items.length}</span>`;
-  wrap.appendChild(lbl);
-  const list=document.createElement("div"); list.className="list";
-  gr.items.forEach(it=>list.appendChild(row(it)));
-  wrap.appendChild(list);
-  $("groups").appendChild(wrap);
-});
-
-/* ---------- index strip ---------- */
-INDEX_STRIP.forEach(it=>{
-  const a=document.createElement("a");
-  a.href=yahooURL(it); a.target="_blank"; a.rel="noopener"; a.id="idx-"+it.t;
-  a.innerHTML=`<div class="nm">${it.n}</div><div class="v">${it.linkOnly?"→ Yahoo":'<span class="sk"></span>'}</div><div class="c"></div>`;
-  $("idx").appendChild(a);
-});
-/* freshness stamp: shows/updates when live data lands */
-let stampEl=null;
-function stamp(){
-  if(!stampEl){
-    stampEl=document.createElement("span"); stampEl.className="fresh";
-    document.querySelector(".clocks").appendChild(stampEl);
+function editionHTML(ed, isLatest) {
+  const items = (ed.sections || []).flatMap(s => s.items || []);
+  const words = [...(ed.essential || []), ...items.map(i => [i.title, i.summary, i.why].join(" "))].join(" ").split(/\s+/).length;
+  const min = Math.max(1, Math.round(words / 220));
+  let h = mastHTML(ed, min);
+  if (!isLatest) h += `<a class="banner" href="#hoy">Edición anterior · Volver a la de hoy</a>`;
+  if (ed.essential?.length) h += `<section class="essential"><h2 class="kicker">Lo esencial</h2><ol>${ed.essential.map(e => `<li><span>${inline(esc(e))}</span></li>`).join("")}</ol></section>`;
+  if (ed.pulse?.length) {
+    const asof = [...new Set(ed.pulse.map(p => p.asof).filter(Boolean))].join(" · ");
+    h += `<div class="pulse-wrap"><div class="pulse">${ed.pulse.map(p => {
+      const ch = String(p.change || ""), cls = /^[-−]/.test(ch) ? "down" : /^\+/.test(ch) ? "up" : "";
+      const inner = `<div class="l">${esc(p.label)}</div><div class="v">${esc(p.value)}${ch ? `<span class="c ${cls}">${esc(ch)}</span>` : ""}</div>`;
+      return `<div>${p.source ? `<a href="${esc(safeUrl(p.source))}" target="_blank" rel="noopener" style="text-decoration:none">${inner}</a>` : inner}</div>`;
+    }).join("")}</div>${asof ? `<div class="pulse-asof">${esc(asof)}</div>` : ""}</div>`;
   }
-  stampEl.textContent="act. "+new Date().toLocaleTimeString("es-ES",{hour:"2-digit",minute:"2-digit"});
-}
-
-/* ---------- Aprende: 3 píldoras/día rotando por fecha ---------- */
-(function(){
-  const now=new Date();
-  const start=new Date(now.getFullYear(),0,0);
-  const doy=Math.floor((now-start)/864e5);
-  $("learn-date").textContent=now.toLocaleDateString("es-ES",{day:"numeric",month:"short"});
-  const todayISO=now.toLocaleDateString("sv-SE");
-  const cards=[];
-  LEARN_EXTRA.filter(x=>x.d===todayISO).forEach(x=>cards.push({...x,extra:true}));
-  for(let k=0;k<3;k++) cards.push(LEARN_BANK[(doy*3+k)%LEARN_BANK.length]);
-  cards.forEach(c=>{
-    const d=document.createElement("div");
-    d.className="learn-card"+(c.extra?" extra":"");
-    d.innerHTML=`<div class="cat">${esc(c.cat)}</div><h3>${esc(c.title)}</h3><p>${esc(c.body)}</p>`;
-    $("learn-cards").appendChild(d);
-  });
-})();
-function setIdx(t,v,chg){
-  const el=$("idx-"+t); if(!el) return;
-  el.querySelector(".v").textContent=fmt(v);
-  if(chg!=null){
-    const c=el.querySelector(".c");
-    c.textContent=(chg>=0?"+":"")+chg.toFixed(2)+"%";
-    c.className="c "+(chg>=0?"up":"down");
+  if (ed.editor_note) h += `<p class="note">${inline(esc(ed.editor_note))}<span class="sig">— El editor</span></p>`;
+  for (const s of ed.sections || []) {
+    if (!s.items?.length) continue;
+    h += `<section class="sec"><h2 class="kicker rule">${esc(s.title)}</h2>${s.items.map(itemHTML).join("")}</section>`;
   }
-}
-
-/* ---------- Hoy en agenda (written by Cowork) ---------- */
-if(TODAY.date && (TODAY.firstMeeting || TODAY.priorities.length)){
-  const todayISO = new Date().toLocaleDateString("sv-SE"); // YYYY-MM-DD local
-  const stale = TODAY.date !== todayISO ? " · ⚠ de otro día" : "";
-  const bits=[];
-  if(TODAY.firstMeeting) bits.push("primera: "+TODAY.firstMeeting);
-  if(TODAY.meetings) bits.push(TODAY.meetings+" eventos");
-  $("today-meta").textContent = "HOY EN AGENDA · " + bits.join(" · ") + stale;
-  TODAY.priorities.slice(0,3).forEach(p=>{
-    const d=document.createElement("div"); d.className="pri"; d.textContent=p;
-    $("today-pri").appendChild(d);
-  });
-  $("today").hidden=false;
-}
-
-/* ---------- Prensa: YouTube brief + headlines + sources ---------- */
-$("brief-date").textContent = BRIEF.date || "";
-if(BRIEF.youtube && BRIEF.youtube.length){
-  BRIEF.youtube.forEach(b=>{
-    const c=document.createElement("div"); c.className="brief-card";
-    c.innerHTML =
-      `<div class="ch">${b.url?`<a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.channel)}</a>`:esc(b.channel)}</div>`+
-      (b.tickers&&b.tickers.length?`<div class="tk">${b.tickers.map(esc).join(" · ")}</div>`:"")+
-      `<p>${esc(b.summary||"")}</p>`;
-    $("brief").appendChild(c);
-  });
-}else{
-  $("brief").innerHTML =
-    `<div class="empty">Aún no hay brief. Programa una tarea diaria en Claude Cowork que revise tus canales
-     (<code>YOUTUBE_CHANNELS</code> en CONFIG), resuma recomendaciones y titulares, y reescriba el objeto
-     <code>BRIEF</code> de este archivo antes de hacer push.</div>`;
-}
-if(BRIEF.headlines && BRIEF.headlines.length){
-  BRIEF.headlines.forEach(t=>{
-    const d=document.createElement("div"); d.className="headline"; d.textContent=t;
-    $("headlines").appendChild(d);
-  });
-}else{
-  $("headlines").innerHTML=`<div class="empty">Cowork también puede escribir aquí 5 titulares de tus sectores cada mañana (<code>BRIEF.headlines</code>).</div>`;
-}
-NEWS.forEach(s=>{
-  const c=document.createElement("div"); c.className="news-card";
-  c.innerHTML=`<h3>${s.cat}</h3>`+s.links.map(([n,u])=>`<a href="${u}" target="_blank" rel="noopener">${n}</a>`).join("");
-  $("news").appendChild(c);
-});
-
-/* ---------- Notas ---------- */
-if(NOTES.length){
-  NOTES.forEach(n=>{
-    const c=document.createElement("div"); c.className="note";
-    c.innerHTML=`<div class="d">${esc(n.d)}</div><p>${esc(n.text)}</p>`;
-    $("notes").appendChild(c);
-  });
-}else{
-  $("notes").innerHTML =
-    `<div class="empty">Vacío por ahora. Dile a Claude Cowork: «añade a mis notas de el-parte: investigar X»
-     y lo escribirá en <code>NOTES</code> (CONFIG) y hará push. Queda versionado en git — tu diario de research.</div>`;
-}
-
-/* ---------- update UI ---------- */
-function setQuote(t,px,chg){
-  store[t]={...(store[t]||{}),px,chg};
-  const el=$(idOf(t));
-  if(el){
-    el.querySelector("[data-px]").textContent=fmt(px);
-    const p=el.querySelector("[data-pill]");
-    p.textContent=(chg>=0?"+":"")+chg.toFixed(2)+"%";
-    p.className="pill "+(chg>=0?"up":"down");
+  if (ed.threads?.length) {
+    h += `<section class="sec"><h2 class="kicker rule">Tus hilos</h2><ul class="tlist">${ed.threads.map(t =>
+      `<li><a href="#hilos/${encodeURIComponent(t.id)}"><h3>${esc(t.title || t.id)}</h3>${t.update ? `<p>${inline(esc(t.update))}</p>` : ""}</a></li>`).join("")}</ul></section>`;
   }
-  renderMovers(); recomputePL(); stamp();
+  if (ed.ask?.q) {
+    const a = answers[ed.ask.id];
+    h += `<section class="ask" data-ask="${esc(ed.ask.id)}"><h2 class="kicker">Una pregunta del editor</h2><p>${inline(esc(ed.ask.q))}</p>
+      <div class="opts">${(ed.ask.options || []).map(o => `<button data-opt="${esc(o)}" aria-pressed="${a === o}">${esc(o)}</button>`).join("")}</div></section>`;
+  }
+  h += `<div class="end" id="end"><div class="ast">***</div><p>Fin de la edición</p><small>${isLatest ? "La próxima, mañana antes de las 6:00." : `<a href="#hoy">Ir a la edición de hoy</a>`}</small></div>`;
+  return {html:h, count:items.length};
 }
-
-/* ---------- P&L (activates when Cartera items have sh & avg) ---------- */
-let eurusd = null; // USD per EUR
-function recomputePL(){
-  const pos = ALL.filter(i=>i.sh>0 && i.avg>0 && store[i.t] && store[i.t].px!=null);
-  if(!pos.length) return;
-  let val=0, day=0, cost=0;
-  pos.forEach(i=>{
-    const d=store[i.t], v=d.px*i.sh;
-    val+=v; cost+=i.avg*i.sh;
-    const prev=d.px/(1+(d.chg||0)/100);
-    day+=(d.px-prev)*i.sh;
-    /* per-row line */
-    const el=$(idOf(i.t));
-    if(el){
-      const h=el.querySelector("[data-hold]"); h.hidden=false;
-      const r=(d.px-i.avg)/i.avg*100, cls=r>=0?"up":"down";
-      h.innerHTML=`${i.sh} u · <b class="${cls}">${r>=0?"+":""}${r.toFixed(1)}%</b>`;
+async function showEdition(date) {
+  const v = $("#v-hoy");
+  try {
+    if (!S.index) S.index = await getJSON("editions/index.json");
+    const params = new URLSearchParams(location.search);
+    const src = params.get("src");
+    const list = S.index.editions || [];
+    let ed, isLatest = true;
+    if (src && /^[\w./-]+\.json$/.test(src) && !src.includes("..")) ed = await getJSON(src);
+    else {
+      if (!list.length) {
+        v.innerHTML = mastHTML(null) + `<div class="empty"><p class="kicker" style="margin:26px 0 12px">Primera edición</p>
+          <p>La primera edición está en camino. Cada noche el reportero sale a buscar (≈2:15) y el editor decide qué merece tu tiempo (≈4:45). Estará aquí antes de las 6:00.</p>
+          <p class="hint" style="margin-top:14px">Mientras tanto, mira los <a href="#hilos">hilos</a> o escribe al editor en el <a href="#buzon">buzón</a>.</p></div>`;
+        return done(0);
+      }
+      const d = date && list.some(e => e.date === date) ? date : list[0].date;
+      isLatest = d === list[0].date;
+      ed = await getJSON(`editions/${d}.json`);
     }
-  });
-  const tot=val-cost;
-  const toEUR = x => eurusd ? x/eurusd : x;
-  const sym = eurusd ? "€" : "$";
-  $("pl-card").hidden=false;
-  $("pl-val").textContent=sym+fmt(toEUR(val));
-  $("pl-ccy").textContent=eurusd?("$"+fmt(val)):"";
-  const dp=$("pl-day"); dp.textContent=(day>=0?"+":"−")+sym+fmt(Math.abs(toEUR(day)));
-  dp.className="v "+(day>=0?"up":"down");
-  const dpp=$("pl-day-pct"); dpp.textContent=(day>=0?"+":"")+(day/(val-day)*100).toFixed(2)+"%";
-  dpp.className="s "+(day>=0?"up":"down");
-  const tp=$("pl-tot"); tp.textContent=(tot>=0?"+":"−")+sym+fmt(Math.abs(toEUR(tot)));
-  tp.className="v "+(tot>=0?"up":"down");
-  const tpp=$("pl-tot-pct"); tpp.textContent=(tot>=0?"+":"")+(tot/cost*100).toFixed(1)+"%";
-  tpp.className="s "+(tot>=0?"up":"down");
+    S.ed = ed;
+    const {html, count} = editionHTML(ed, isLatest);
+    v.innerHTML = html;
+    Dwell.observe($$(".item", v));
+    const end = $("#end", v);
+    new IntersectionObserver((es, o) => { if (es[0].isIntersecting) { if (!S.endSeen.has(ed.date)) { S.endSeen.add(ed.date); Sig.add("end", {ed:ed.date}); } o.disconnect(); } }).observe(end);
+    if (!isLatest) Sig.add("archive", {ed:ed.date});
+    done(count);
+  } catch (e) {
+    console.warn(e);
+    v.innerHTML = mastHTML(null) + `<div class="empty"><p>No se ha podido cargar la edición.</p><div class="row"><button class="btn ghost" onclick="location.reload()">Reintentar</button></div></div>`;
+    done(0);
+  }
+  function done(n) { document.body.dataset.items = n; document.body.dataset.ready = "1"; }
 }
 
-/* ---------- earnings radar ---------- */
-const ecal=[]; // {t, date}
-function addEarnings(t,date){
-  if(ecal.some(e=>e.t===t)) return;
-  ecal.push({t,date});
-  ecal.sort((a,b)=>a.date.localeCompare(b.date));
-  const el=$(idOf(t));
-  const human=d=>new Date(d+"T12:00:00").toLocaleDateString("es-ES",{day:"numeric",month:"short"});
-  if(el && !el.querySelector(".ern")){
-    el.querySelector(".sym").insertAdjacentHTML("beforeend",`<span class="ern">📅 ${human(date)}</span>`);
-  }
-  $("ecal-head").hidden=false; $("ecal").classList.add("show");
-  $("ecal").innerHTML="";
-  ecal.forEach(e=>{
-    const a=document.createElement("a");
-    const it=[...ALL].find(i=>i.t===e.t)||{t:e.t};
-    a.href=yahooURL(it); a.target="_blank"; a.rel="noopener";
-    a.innerHTML=`<b>${e.t}</b><span>${human(e.date)}</span>`;
-    $("ecal").appendChild(a);
-  });
+/* ---------- Hilos ---------- */
+async function showThreads(id) {
+  const v = $("#v-hilos");
+  try {
+    if (!S.threads) S.threads = (await getJSON("threads/index.json")).threads || [];
+    if (id) {
+      const t = S.threads.find(x => x.id === id);
+      const text = await getText(`threads/${encodeURIComponent(id)}.md`);
+      v.innerHTML = `<a class="back" href="#hilos">‹ Hilos</a><article class="md">${md(text)}</article>
+        <p class="hint" style="margin-top:28px">${t?.updated ? "Actualizado " + esc(dShort(t.updated)) + ". " : ""}¿Quieres que el editor mire algo concreto? <a href="#buzon">Escríbele</a>.</p>`;
+      Sig.add("thread", {id});
+      scrollTo(0, 0);
+      return;
+    }
+    v.innerHTML = `<header class="page-h"><div class="kicker">El Parte</div><h1>Hilos</h1><p>Temas que el editor sigue en profundidad, noche a noche.</p></header>` +
+      (S.threads.length ? `<ul class="tlist">${S.threads.map(t => `<li><a href="#hilos/${encodeURIComponent(t.id)}"><h3>${esc(t.title)}</h3>${t.summary ? `<p>${esc(t.summary)}</p>` : ""}<small>${esc(cap(t.status || ""))}${t.updated ? " · actualizado " + esc(dShort(t.updated)) : ""}</small></a></li>`).join("")}</ul>`
+        : `<p class="empty">Aún no hay hilos.</p>`);
+  } catch (e) { v.innerHTML = `<p class="empty">No se han podido cargar los hilos.</p>`; }
 }
-function setRange(t,lo,hi,y1){
-  store[t]={...(store[t]||{}),lo,hi,y1};
-  const el=$(idOf(t)); if(!el) return;
-  const m=el.querySelector("[data-meta]"); m.hidden=false;
-  const px=store[t].px;
-  if(lo!=null && hi!=null && px!=null && hi>lo){
-    el.querySelector("[data-lo]").textContent=fmt(lo);
-    el.querySelector("[data-hi]").textContent=fmt(hi);
-    const pct=Math.min(100,Math.max(0,(px-lo)/(hi-lo)*100));
-    el.querySelector("[data-pos]").style.left=pct+"%";
-  } else { el.querySelector(".range").style.display="none"; }
-  if(y1!=null){
-    el.querySelector("[data-y1]").innerHTML=
-      `1A <b class="${y1>=0?"up":"down"}">${y1>=0?"+":""}${y1.toFixed(1)}%</b>`;
+
+/* ---------- Archivo ---------- */
+async function showArchive() {
+  const v = $("#v-archivo");
+  try {
+    if (!S.index) S.index = await getJSON("editions/index.json");
+    const list = S.index.editions || [];
+    v.innerHTML = `<header class="page-h"><div class="kicker">El Parte</div><h1>Archivo</h1><p>${list.length ? list.length + (list.length === 1 ? " edición" : " ediciones") : "Aún no hay ediciones"}.</p></header>` +
+      `<ul class="tlist">${list.map((e, i) => `<li><a href="${i === 0 ? "#hoy" : "#ed/" + e.date}"><h3>${esc(dShort(e.date))} · nº ${esc(e.number)}</h3>${e.lead ? `<p>${inline(esc(e.lead))}</p>` : ""}<small>${esc(e.items ?? "")} piezas${i === 0 ? " · la de hoy" : ""}</small></a></li>`).join("")}</ul>`;
+  } catch (e) { v.innerHTML = `<p class="empty">No se ha podido cargar el archivo.</p>`; }
+}
+
+/* ---------- Buzón ---------- */
+function showMailbox() {
+  const v = $("#v-buzon");
+  const t = GHT.token();
+  v.innerHTML = `<header class="page-h"><div class="kicker">El Parte</div><h1>Buzón</h1><p>Escribe al editor. Lo lee cada noche y te contesta.</p></header>
+  <form class="block" id="mail" style="margin-top:22px">
+    <textarea id="mailtext" placeholder="Una idea, un tema nuevo, «menos de esto», una pregunta…" aria-label="Mensaje al editor"></textarea>
+    <div class="row"><button class="btn" type="submit">Enviar al editor</button><span class="hint">${t ? "Se envía directamente." : "Se abrirá GitHub para enviarlo."}</span></div>
+  </form>
+  <section class="block"><h2 class="kicker rule">Tus mensajes</h2><ul class="msgs" id="msgs"><li class="hint">Cargando…</li></ul></section>
+  <section class="block"><h2 class="kicker rule">Lo que el editor sabe de ti</h2><div class="md" id="reader"><p class="hint">Cargando…</p></div></section>
+  <section class="block"><h2 class="kicker rule">Conexión</h2><div id="conn"></div></section>
+  <section class="block"><h2 class="kicker rule">Cómo funciona</h2><div class="md">
+    <p>Cada noche, sobre las 2:15, <strong>el reportero</strong> lee el mundo y deja sus candidatos sobre la mesa. Sobre las 4:45 <strong>el editor</strong> los juzga: tira lo repetido, lo flojo y lo que no te aporta, y publica la edición.</p>
+    <p>El editor aprende de cómo usas El Parte: qué lees y cuánto rato, qué abres, qué marcas como <em>Útil</em>, <em>Menos</em> o <em>A fondo</em>, y lo que le escribes aquí. Con eso reescribe las instrucciones del reportero y, una vez por semana, puede mejorar la propia app.</p>
+    <p>Todo vive en GitHub: <a href="https://github.com/${OWNER}/${REPO}">${OWNER}/${REPO}</a>. Tus intereses están en <a href="https://github.com/${OWNER}/${REPO}/blob/main/ME.md">ME.md</a>: edítalo cuando quieras.</p>
+  </div></section>`;
+  renderConn();
+  getText("memory/reader.md").then(t => $("#reader").innerHTML = md(t.replace(/^\s*#\s[^\n]*\n/, ""))).catch(() => $("#reader").innerHTML = `<p class="hint">No disponible.</p>`);
+  loadMsgs();
+  $("#mail").addEventListener("submit", sendMail);
+}
+function renderConn() {
+  const c = $("#conn"); if (!c) return;
+  const t = GHT.token(), pend = Sig.q.length, last = LS.get("lastSync", "");
+  if (t) {
+    c.innerHTML = `<p class="hint"><span class="ok">Conectado.</span> Lo que lees y tus reacciones llegan al editor.
+      ${pend ? `${pend} señales pendientes de enviar.` : "Todo enviado."}${last ? ` Último envío: ${esc(dRel(last))}.` : ""}</p>
+      <div class="row"><button class="btn ghost" id="sync">Enviar ahora</button><button class="btn ghost" id="disc">Desconectar</button></div>`;
+    $("#sync").onclick = async () => { await Sig.flush(); renderConn(); toast(Sig.q.length ? "No se ha podido enviar" : "Enviado"); };
+    $("#disc").onclick = () => { LS.del("token"); LS.del("sigIssue"); renderConn(); };
+  } else {
+    c.innerHTML = `<p class="hint">Para que el editor aprenda de lo que lees, conecta El Parte con GitHub una vez. Hasta entonces tus reacciones se guardan solo en este móvil${pend ? ` (${pend} pendientes)` : ""}.</p>
+      <ol class="steps">
+        <li>Abre <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub › Nuevo token</a> (fine-grained).</li>
+        <li>Nombre: <em>El Parte</em>. Caducidad: la que quieras.</li>
+        <li><em>Repository access</em> → <em>Only select repositories</em> → <strong>el-parte</strong>.</li>
+        <li><em>Permissions</em> → <em>Issues</em> → <strong>Read and write</strong>. Nada más.</li>
+        <li>Genera el token y pégalo aquí. Se guarda solo en este móvil.</li>
+      </ol>
+      <div class="row"><input type="password" id="tok" placeholder="github_pat_…" autocomplete="off" autocapitalize="off" spellcheck="false"></div>
+      <div class="row"><button class="btn" id="save">Conectar</button></div>`;
+    $("#save").onclick = async () => {
+      const val = $("#tok").value.trim(); if (!val) return;
+      LS.set("token", val);
+      try { await GHT.api(`/issues?per_page=1`); await Sig.flush(); toast("Conectado"); }
+      catch { LS.del("token"); toast("Ese token no funciona. Revisa los permisos."); }
+      renderConn();
+    };
   }
 }
-function renderMovers(){
-  const all=Object.entries(store).filter(([,d])=>d.chg!=null)
-    .map(([t,d])=>({t,chg:d.chg})).sort((a,b)=>b.chg-a.chg);
-  if(!all.length) return;
-  const sig=all.filter(x=>Math.abs(x.chg)>=1.5);
-  if(!sig.length){
-    $("movers").innerHTML='<span class="rng-lbl">sin grandes movimientos (±1,5%) por ahora</span>';
+async function loadMsgs() {
+  const ul = $("#msgs"); if (!ul) return;
+  try {
+    const list = await GHT.api(`/issues?labels=buzon&state=all&creator=${OWNER}&per_page=8&sort=created`);
+    ul.innerHTML = list.length ? list.map(i => {
+      const st = i.state === "closed" ? "Hecho" : i.comments ? "<b>Respondido</b>" : "Pendiente";
+      return `<li><a href="${esc(i.html_url)}" target="_blank" rel="noopener"><div class="t">${esc(i.title)}</div><div class="s">${st} · ${esc(dRel(i.created_at))}${i.comments ? ` · ${i.comments} ${i.comments === 1 ? "respuesta" : "respuestas"}` : ""}</div></a></li>`;
+    }).join("") : `<li class="hint">Aún no le has escrito.</li>`;
+  } catch { ul.innerHTML = `<li class="hint">No se han podido cargar.</li>`; }
+}
+async function sendMail(ev) {
+  ev.preventDefault();
+  const text = $("#mailtext").value.trim(); if (!text) return;
+  const title = text.split("\n")[0].slice(0, 80) + (text.split("\n")[0].length > 80 ? "…" : "");
+  const body = text + "\n\n_Enviado desde El Parte._";
+  if (GHT.token()) {
+    try {
+      await GHT.api("/issues", {method:"POST", body:JSON.stringify({title, body, labels:["buzon"]})});
+      $("#mailtext").value = ""; toast("Enviado. El editor lo leerá esta noche."); loadMsgs();
+    } catch { toast("No se ha podido enviar. Inténtalo de nuevo."); }
+  } else {
+    const u = `https://github.com/${OWNER}/${REPO}/issues/new?labels=buzon&title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
+    window.open(u, "_blank", "noopener");
+  }
+}
+
+/* ---------- Interactions ---------- */
+document.addEventListener("click", e => {
+  const rb = e.target.closest(".react button");
+  if (rb) {
+    const id = rb.closest(".item").dataset.id, r = rb.dataset.r;
+    const now = reactions[id] === r ? "" : r;
+    if (now) reactions[id] = now; else delete reactions[id];
+    LS.set("react", reactions);
+    $$(".react button", rb.parentElement).forEach(b => b.setAttribute("aria-pressed", String(b.dataset.r === now)));
+    Sig.add(now || "clear", {id});
+    const n = LS.get("reactToasts", 0);
+    if (now && n < 3) { LS.set("reactToasts", n + 1); toast(now === "more" ? "Anotado: el reportero lo investigará a fondo esta noche." : GHT.token() ? "Anotado. El editor lo tendrá en cuenta esta noche." : "Anotado en este móvil. Conecta GitHub en el Buzón para que llegue al editor."); }
     return;
   }
-  const pick=[...sig.slice(0,3),...sig.slice(-3)].filter((v,i,arr)=>arr.findIndex(x=>x.t===v.t)===i);
-  const find=t=>[...ALL,...INDEX_STRIP].find(i=>i.t===t)||{t};
-  $("movers").innerHTML="";
-  pick.forEach(({t,chg})=>{
-    const a=document.createElement("a"); a.className="mover";
-    a.href=yahooURL(find(t)); a.target="_blank"; a.rel="noopener";
-    a.innerHTML=`<span class="s">${t}</span><span class="pill ${chg>=0?"up":"down"}">${chg>=0?"+":""}${chg.toFixed(2)}%</span>`;
-    $("movers").appendChild(a);
-  });
-}
-
-/* ---------- data: queue (respects Finnhub 60 calls/min) ---------- */
-const q=[]; let running=false;
-function enqueue(fn){ q.push(fn); if(!running) runQ(); }
-async function runQ(){
-  running=true;
-  while(q.length){ try{ await q.shift()(); }catch(e){ console.warn(e); } await sleep(1100); }
-  running=false;
-}
-async function finnhub(path){
-  const r=await fetch(`https://finnhub.io/api/v1/${path}&token=${FINNHUB_KEY}`);
-  return r.json();
-}
-let keyErrorShown=false;
-function keyError(msg){
-  if(keyErrorShown) return; keyErrorShown=true;
-  const n=$("key-notice"); n.hidden=false;
-  n.innerHTML="⚠ "+msg+' Revisa <code>FINNHUB_KEY</code> en este archivo (clave gratuita en <a href="https://finnhub.io" target="_blank" rel="noopener">finnhub.io</a>).';
-}
-
-const usQuotable=[...ALL,...INDEX_STRIP].filter(i=>!i.crypto && !i.intl && !i.fx && !i.linkOnly);
-function loadUSQuotes(items){
-  items.forEach(it=>enqueue(async()=>{
-    const j=await finnhub(`quote?symbol=${it.t}`);
-    if(j&&j.error){ keyError("La API de Finnhub devolvió un error («"+j.error+"»)."); return; }
-    if(j&&j.c){ setQuote(it.t,j.c,j.dp??0); setIdx(it.t,j.c,j.dp??0); }
-  }));
-}
-
-if(FINNHUB_KEY){
-  /* portfolio first: owned quotes → all quotes → 52w/1A metrics */
-  const ordered=[...usQuotable].sort((a,b)=>(ownedSet.has(b.t)?1:0)-(ownedSet.has(a.t)?1:0));
-  loadUSQuotes(ordered);
-  ordered.forEach(it=>{
-    if(it.linkOnly||INDEX_STRIP.includes(it)) return;
-    enqueue(async()=>{
-      const j=await finnhub(`stock/metric?symbol=${it.t}&metric=all`);
-      const m=j&&j.metric;
-      if(m) setRange(it.t, m["52WeekLow"], m["52WeekHigh"], m["52WeekPriceReturnDaily"]);
-    });
-  });
-  /* earnings in the next 14 days */
-  const d=new Date(), to=new Date(Date.now()+14*864e5);
-  const iso=x=>x.toISOString().slice(0,10);
-  ordered.forEach(it=>{
-    if(it.linkOnly||INDEX_STRIP.includes(it)) return;
-    enqueue(async()=>{
-      const j=await finnhub(`calendar/earnings?from=${iso(d)}&to=${iso(to)}&symbol=${it.t}`);
-      const e=j&&j.earningsCalendar&&j.earningsCalendar[0];
-      if(e&&e.date) addEarnings(it.t,e.date);
-    });
-  });
-}else{
-  $("key-notice").hidden=false;
-  /* no key: stop skeleton shimmer, show static placeholders */
-  [...ALL,...INDEX_STRIP].filter(i=>!i.crypto && !i.intl && !i.fx && !i.linkOnly).forEach(it=>{
-    const el=$(idOf(it.t));
-    if(el){ el.querySelector("[data-px]").textContent="—";
-            const p=el.querySelector("[data-pill]"); p.textContent="→ Yahoo"; p.className="pill na"; }
-    const ix=$("idx-"+it.t);
-    if(ix) ix.querySelector(".v").textContent="—";
-  });
-}
-
-/* crypto: price + 24h + 1A, no key (CoinGecko) */
-async function loadCrypto(){
-  const cryptos=[...ALL,...INDEX_STRIP].filter(i=>i.crypto);
-  if(!cryptos.length) return;
-  try{
-    const ids=[...new Set(cryptos.map(i=>i.crypto))].join(",");
-    const r=await fetch(`https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=${ids}&price_change_percentage=24h,1y`);
-    const j=await r.json();
-    if(!Array.isArray(j)) throw new Error("CoinGecko rate-limited");
-    j.forEach(c=>{
-      cryptos.forEach(i=>{
-        if(i.crypto!==c.id) return;
-        if(ALL.includes(i)){
-          setQuote(i.t, c.current_price, c.price_change_percentage_24h??0);
-          setRange(i.t, null, null, c.price_change_percentage_1y_in_currency);
-        }
-        setIdx(i.t, c.current_price, c.price_change_percentage_24h??0);
-      });
-    });
-  }catch(e){ console.warn("CoinGecko:",e); }
-}
-loadCrypto();
-
-/* failsafe: any skeleton still shimmering after 15s becomes a static dash */
-setTimeout(()=>{
-  document.querySelectorAll(".sk").forEach(s=>{ s.replaceWith(document.createTextNode("—")); });
-}, 15000);
-
-/* EUR/USD via ECB (frankfurter.app, no key) */
-async function loadFx(){
-  try{
-    const r=await fetch("https://api.frankfurter.app/latest?from=EUR&to=USD");
-    const j=await r.json();
-    if(j&&j.rates){ setIdx("EURUSD", j.rates.USD, null); eurusd=j.rates.USD; recomputePL(); }
-  }catch(e){ console.warn("FX:",e); }
-}
-loadFx();
-
-/* auto-refresh: every 5 min while visible; on return to the app after >10 min */
-let lastRefresh=Date.now();
-function refreshQuotes(){
-  lastRefresh=Date.now();
-  loadCrypto(); loadFx();
-  if(FINNHUB_KEY && !keyErrorShown)
-    loadUSQuotes(usQuotable.filter(i=>ownedSet.has(i.t)||INDEX_STRIP.includes(i)));
-}
-setInterval(()=>{ if(document.visibilityState==="visible") refreshQuotes(); }, 5*60*1000);
-document.addEventListener("visibilitychange",()=>{
-  if(document.visibilityState==="visible" && Date.now()-lastRefresh>10*60*1000) refreshQuotes();
+  const src = e.target.closest("a[data-src]");
+  if (src) { Sig.add("src", {id:src.closest(".item")?.dataset.id, url:src.href}); return; }
+  const op = e.target.closest(".opts button");
+  if (op) {
+    const id = op.closest(".ask").dataset.ask, v = op.dataset.opt;
+    answers[id] = v; LS.set("answers", answers);
+    $$(".opts button", op.parentElement).forEach(b => b.setAttribute("aria-pressed", String(b === op)));
+    Sig.add("answer", {id, v}); toast("Gracias. El editor lo verá esta noche.");
+    return;
+  }
+  if (e.target.id === "nameplate") { S.index = null; S.threads = null; route(true); }
 });
+document.addEventListener("toggle", e => {
+  if (e.target.matches?.("details.more") && e.target.open) Sig.add("expand", {id:e.target.closest(".item")?.dataset.id});
+}, true);
+
+/* ---------- Router ---------- */
+function route(force) {
+  const h = decodeURIComponent(location.hash.slice(1)) || "hoy";
+  const [v, arg] = h.split("/");
+  const view = {hoy:"hoy", ed:"hoy", hilos:"hilos", archivo:"archivo", buzon:"buzon"}[v] || "hoy";
+  const tab = v === "ed" ? "archivo" : view;
+  if (S.view === "hoy" && view !== "hoy") Dwell.pause();
+  $$(".view").forEach(x => x.classList.toggle("on", x.id === "v-" + view));
+  $$(".tabbar a").forEach(a => a.classList.toggle("on", a.dataset.tab === tab));
+  if (S.view !== h) Sig.add("tab", {v:h});
+  S.view = view;
+  if (view === "hoy") { if (force !== false) scrollTo(0, 0); return showEdition(v === "ed" ? arg : null); }
+  if (view === "hilos") return showThreads(arg);
+  if (view === "archivo") return showArchive();
+  return showMailbox();
+}
+addEventListener("hashchange", () => route());
+
+/* ---------- Lifecycle ---------- */
+function onHide() { if (S.view === "hoy") Dwell.pause(); Sig.flush(true); }
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState === "hidden") onHide();
+  else {
+    if (Date.now() - S.loadedAt > 30 * 60 * 1000) { S.index = null; S.threads = null; S.loadedAt = Date.now(); route(false); Sig.add("open", {ed:S.ed?.date}); }
+    else if (S.view === "hoy") Dwell.observe($$("#v-hoy .item"));
+  }
+});
+addEventListener("pagehide", onHide);
+
+(async function init() {
+  S.loadedAt = Date.now();
+  await route();
+  Sig.add("open", {ed:S.ed?.date || null});
+  Sig.flush();
+})();
 </script>
 </body>
 </html>

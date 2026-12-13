@@ -1,0 +1,66 @@
+# Me (Carlos)
+
+> This file is mine. The agents read it every night. Edit it whenever you like;
+> the editor can only add to "Proposed topics" at the bottom.
+
+## Who I am
+
+- I live in Madrid and have a full-time job. El Parte is about everything *outside* it:
+  my interests, my investments, and opportunities I might act on someday.
+- I invest personally, long term: stocks and crypto.
+- I'm curious, I like ideas I can do something with, and I have little time.
+
+## What El Parte should be
+
+Simple. It saves me time. It has the thoughts that matter and connects me with the
+outside world properly. Reading it in the morning should feel like a smart friend
+telling me what I'd regret not knowing, and noticing things I'd never have found.
+It should keep getting better at this by watching what I actually read and use.
+
+**Language:** Spanish (Spain) for everything I read. (Change to English anytime.)
+**Reading time:** about 5–8 minutes on a normal day. Sundays can be longer.
+
+## Interests (starting point, roughly in order)
+
+1. **Spanish politics.** Government, parties, Congress, laws and the real-world
+   consequences: housing, taxes, immigration, business. I want the facts and both
+   sides, not one outlet's spin.
+2. **Markets.** Stocks, the stock market in general, Bitcoin and crypto, the macro
+   that moves them. Especially anything that touches my portfolio (below).
+3. **AI.** Cool real uses, new capabilities, and what they mean for businesses and
+   for jobs. Concrete beats hype.
+4. **Business.** Interesting companies and models, and ideas to start, especially
+   in Spain. Old, antiquated services ripe to be professionalised.
+5. **Geopolitics and the world.** The big moves, briefly, and why they matter.
+6. **Spain in general and general news.** What a well-informed person in Madrid
+   should know today.
+
+## A project I'm thinking about
+
+With a friend: Madrid (and Spain) lacks manual workers: plumbers (fontaneros),
+electricians, construction trades. Ideas: bring workers from Cuba / Latin America,
+or train people and make it easier to become one; or professionalise an existing,
+old-fashioned trade service. I want this followed over time: regulation, numbers,
+competitors, how others do it, real openings. (See `threads/oficios-madrid.md`.)
+
+## My portfolio (for context)
+
+Stocks: Alphabet (GOOGL), Microsoft (MSFT), Amazon (AMZN), Uber (UBER),
+Occidental (OXY), YPF, BYD (BYDDF), Novo Nordisk (NVO), Coca-Cola (KO),
+Domino's (DPZ), EchoStar (SATS), Strategy (MSTR), IAG, OHLA, Tubos Reunidos.
+Crypto: Bitcoin, Ethereum, Polkadot.
+Themes I've watched: AI power and data centres (utilities, nuclear, uranium),
+precious metals, defence, semiconductors.
+
+## Don't waste my time with
+
+- Clickbait, celebrity, sports gossip.
+- Sponsored or promoted stock picks.
+- Generic "AI will change everything" pieces with nothing concrete.
+- The same story twice without anything new.
+- Long summaries of things I could guess.
+
+## Proposed topics
+
+<!-- The editor appends suggestions here. I'll move the ones I like up into
+     "Interests" and delete the rest. -->

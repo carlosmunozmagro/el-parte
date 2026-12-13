@@ -1,0 +1,7 @@
+{
+  "threads": [
+    {"id": "oficios-madrid", "title": "Oficios en Madrid: falta de mano de obra", "status": "activo", "updated": "2026-12-13", "summary": "Traer o formar fontaneros y otros oficios, o profesionalizar un servicio anticuado."},
+    {"id": "ideas-negocio", "title": "Ideas de negocio", "status": "activo", "updated": "2026-12-13", "summary": "Cuaderno vivo de oportunidades: IA, sectores anticuados, modelos que aún no han llegado a España."},
+    {"id": "cartera", "title": "Tu cartera: qué vigilar", "status": "activo", "updated": "2026-12-13", "summary": "Tesis, novedades y riesgos de cada posición."}
+  ]
+}
