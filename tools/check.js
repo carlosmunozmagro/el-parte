@@ -147,7 +147,7 @@ if (team) {
   }
   for (const e of team.coaching || []) if (!known.has(e.from) || !known.has(e.to)) errors.push(`team.json: coaching edge ${e.from} → ${e.to} names someone not on the team`);
 }
-for (const f of ["ME.md", "SYSTEM.md", "agents/reporter.md", "agents/editor.md", "memory/reader.md", "index.html"])
+for (const f of ["ME.md", "SYSTEM.md", "RUN.md", "team.json", "agents/reporter.md", "agents/editor.md", "memory/reader.md", "index.html"])
   if (!fs.existsSync(path.join(root, f))) errors.push(`${f} is missing`);
 
 let src = opt("--src");

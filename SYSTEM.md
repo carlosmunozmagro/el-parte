@@ -15,6 +15,10 @@ Judgment, taste and priorities live in `ME.md` and `agents/*.md`, not here.
 
 `YYYY-MM-DD` is always today's date in Madrid: `TZ=Europe/Madrid date +%F`.
 
+**How a run starts:** a scheduled task wakes a small dispatcher session ("El Parte –
+Turnos", Haiku). The dispatcher starts a fresh session for the agent with this repository
+attached, so the agent can push. That session follows `RUN.md`.
+
 **Subagents:** spawn them with the Agent tool and its `model` parameter (`"sonnet"` for
 beat reading, `"opus"` for the ideas desk). Give each one a self-contained task: what
 to look for, what to skip, what to return. They don't see this conversation, and only
@@ -31,7 +35,7 @@ sees every change.
 | `agents/architect.md` | Carlos only |
 | `agents/editor.md` | Architect (logged in `CHANGELOG.md`), Carlos |
 | `agents/reporter.md`, `agents/ideas.md` | Editor (nightly coaching), architect (process), Carlos |
-| `SYSTEM.md`, `tools/`, `index.html`, `manifest.json`, icons, `team.json` | Architect (one tested app change per week; `team.json` kept true to how the team works), Carlos |
+| `SYSTEM.md`, `RUN.md`, `tools/`, `index.html`, `manifest.json`, icons, `team.json` | Architect (one tested app change per week; `team.json` kept true to how the team works), Carlos |
 | `desk/` | Reporter |
 | `editions/`, `ideas/`, `threads/`, `memory/`, `LOG.md` | Editor |
 | `reviews/`, `CHANGELOG.md` | Architect |
@@ -43,6 +47,7 @@ everything, so any change can be reverted.
 
 ```
 ME.md                    Carlos: who he is, what he cares about
+RUN.md                   how each run starts and ends (setup, push, trust rules)
 agents/*.md              the agents' instructions
 desk/YYYY-MM-DD.json     reporter's candidates for the night
 editions/YYYY-MM-DD.json the published edition (what the app shows)
