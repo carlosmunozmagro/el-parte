@@ -1,5 +1,14 @@
 # Novedades de El Parte
 
+
+## 13 Dec 2026 · Swipe = read
+
+- **Swiping marks a story as read.** Right (like) or left (less): the story folds into one line with your reaction. Tap it to open it again, tap the title to fold it back.
+- **Double-tap is now blue** ("more of this") and also marks the story as read.
+- **Sections group themselves.** A sticky row of chips under the editor's note shows each section with what's left to read; tap one to jump there. A fully read section folds into a single line (tap it to open).
+- **Hoy shows how much is left** with a number on the tab; it turns into a green ✓ when you've finished the edition.
+- **Slimmer bottom bar**, sitting closer to the edge of the screen.
+
 ## 13 Dec 2026 · Swipe, dark mode and two languages
 
 - **Swipe to react.** Swipe a story right if you like it, left for less of it. Double-tap for more of it (the reporter digs deeper). The small pill under the story shows your reaction; tap it to undo. Ideas in the edition work the same way (right = like, left = no, double-tap = love). On a computer the buttons are still there.

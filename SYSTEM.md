@@ -201,6 +201,7 @@ The app records what Carlos does and posts it as comments on a GitHub issue labe
 | `tab` | switched tab | `v` |
 | `team` | opened a node in the Redacción diagram | `id` |
 | `theme` | switched light/dark mode | `v` (`light` / `dark` / `auto`) |
+| `unfold` | reopened a story he had already swiped (folded as read) | `id` |
 
 Messages from Carlos arrive as issues labelled **`buzon`** (mailbox).
 
