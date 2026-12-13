@@ -1,0 +1,680 @@
+{
+  "date": "2026-12-13",
+  "meta": {
+    "started_at": "2026-12-13T17:19:00Z",
+    "finished_at": "2026-12-13T17:27:19Z",
+    "subagents": 6,
+    "notes": "Primera noche, lanzada a mano el domingo por la tarde. 5 beats en Sonnet (política, mercados/cartera, IA+negocios, mundo+España general, hilo oficios) y el ideas desk en Opus, en paralelo. Sin acceso a la API de GitHub en esta sesión, así que no pude leer señales ni buzón (tampoco había ediciones todavía). Muchas webs grandes (El País, El Mundo, Europa Press, Reuters, Bloomberg) dieron error a los subagentes: las fuentes están menos repartidas de lo que me gustaría. [Publicado desde la sesión de configuración: esta sesión programada no podía hacer push. `beats` y `sources` (URLs distintas citadas en la mesa) añadidos al publicar.]",
+    "beats": [
+      {
+        "name": "Política",
+        "model": "sonnet",
+        "candidates": 5
+      },
+      {
+        "name": "Mercados y cartera",
+        "model": "sonnet",
+        "candidates": 6
+      },
+      {
+        "name": "Mundo y España",
+        "model": "sonnet",
+        "candidates": 5
+      },
+      {
+        "name": "IA y negocios",
+        "model": "sonnet",
+        "candidates": 1
+      },
+      {
+        "name": "Hilo oficios",
+        "model": "sonnet",
+        "candidates": 1
+      },
+      {
+        "name": "Mesa de ideas",
+        "model": "opus",
+        "candidates": 4
+      }
+    ],
+    "sources": 63
+  },
+  "notes_for_editor": "Contexto clave que el editor debe saber: hubo generales el 29-N. PP 132, PSOE 116, Vox 52, UPN-PP 2 (escrutinio 99,99 %, verificado). PP+Vox+UPN = 186. Sánchez está en funciones; las Cortes se constituyen el 23-dic y la investidura de Feijóo será «en las próximas semanas» (fecha sin confirmar).\n\nVerificado por mí (abrí la fuente): reunión Feijóo-Sánchez del lunes 14 y las 93 peticiones (elDiario.es); escaños; la subida de la Fed al 4%-4,25% (federalreserve.gov); GPT-6.3 Astra (Fortune); el catálogo de difícil cobertura con electricistas sí y fontaneros no (Diario de Avisos; el anexo del BOE no se pudo leer); la derogación anunciada de la Ley de Memoria (Noticias NQN); las minas en Ormuz, solo como afirmación de la Guardia Revolucionaria; Crete (Reuters, jun. 2025); el convenio con Perú (Primicias citando a El Confidencial).\n\nDudas y cosas a tratar con cuidado:\n- Política: el beat solo pudo abrir elDiario.es y Que.es. Falta contraste con ABC, El Mundo y El Confidencial. La derogación de la ley de vivienda viene de infoLibre vía Que.es, sin confirmar por el PP: si va, que vaya con esa advertencia.\n- Mercados: el último cierre es el del viernes 11 (el 12 fue sábado). No hay cierre verificado de BTC del 11 ni del 12: Fortune da 48.235 $ el 10-dic, y su página del 11-dic dice 73.447 $, lo que parece un error. Para el pulse usaría S&P 7.066,17, Nasdaq 23.587,96, Ibex 19.042,4, WTI 81,58 $ y Brent 85,27 $ (cierre 11-dic). El oro (futuros, 3.722 $) cuadra mal con otros datos: mejor no usarlo. La DMA para AWS/Azure es solo el titular de Bloomberg (403). Tubos Reunidos es del 2-dic.\n- Mundo: todo de Al Jazeera, una sola fuente. Lo de Cuba (orden de aranceles al petróleo, la oferta de exilio según el NYT) y la «captura de Maduro en enero» vienen de ahí.\n- La Paz y el túnel de Castellana solo están en Libertad Digital.\n- IA/negocios fue el beat más flojo: solo GPT-6.3 tiene fecha dentro de la ventana. No encontré rondas españolas fechadas esta semana.\n- Ideas: las cuotas (15–25 €/mes por piso), el ahorro del 30–40 % con IA y las «10 colocaciones al trimestre» son hipótesis del ideas desk y así están marcadas. La línea «Oficios y mano de obra» lleva tres ideas: elige una o dos si quieres variedad.\n\nPara la pregunta del día, sugerencia: «¿Qué camino de oficios te tira más: traer gente de fuera, formar a la que ya está aquí, o montar el servicio?»",
+  "candidates": [
+    {
+      "section": "espana",
+      "importance": 5,
+      "published": "2026-12-13",
+      "id": "2026-12-13-espana-1",
+      "kind": "news",
+      "tags": [
+        "política",
+        "traspaso"
+      ],
+      "title": "Feijóo y Sánchez se reúnen el lunes para pactar el traspaso de poderes",
+      "summary": "Sánchez (en funciones) y Feijóo tienen el lunes 14 de diciembre su primera reunión tras las generales del 29N. El PP pedirá que Moncloa nombre formalmente un equipo de traspaso y ya le ha enviado 93 peticiones, entre ellas conocer de antemano el orden del día del Consejo de Ministros y un protocolo para entregar expedientes y bases de datos; algunas, sobre información clasificada, han incomodado al CNI. A petición de Sánchez, António Costa ha aplazado a finales de enero la cumbre europea sobre el presupuesto de la UE para que vaya ya Feijóo.",
+      "why": "Es el arranque práctico del cambio de Gobierno que fijará vivienda, impuestos e inmigración en 2027.",
+      "sources": [
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/feijoo-pide-sanchez-designe-equipo-negociador-traspaso-poderes_1_13732984.html"
+        },
+        {
+          "name": "Resultados 29N (escrutinio 99,99%)",
+          "url": "https://www.majorcadailybulletin.com/elecciones/2026/29n/congreso/total-estatal.html"
+        }
+      ]
+    },
+    {
+      "section": "espana",
+      "importance": 5,
+      "published": "2026-12-13",
+      "id": "2026-12-13-espana-2",
+      "kind": "news",
+      "tags": [
+        "política",
+        "PP",
+        "Vox"
+      ],
+      "title": "PP y Vox quieren cerrar el pacto de programa antes del 23 de diciembre",
+      "summary": "PP (132), Vox (52) y UPN-PP (2) suman 186 escaños de 350. Feijóo quiere el acuerdo programático antes del 23 de diciembre, cuando se constituyen las Cortes, y dejar los ministerios para después; Vox dice que la negociación avanza «de forma positiva» y aún no ha decidido si entra en el Gobierno. El choque más visible es la política exterior: Abascal la quiere y el PP lo descarta. La fecha de la investidura no está clara (antes del 6 de enero o en enero, según la fuente).",
+      "why": "De este pacto salen las reglas de vivienda, fiscalidad e inmigración de los próximos cuatro años.",
+      "sources": [
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/vox-asegura-negociaciones-pp-avanzan-forma-positiva-espera-alcanzar-acuerdo-posible_1_13733273.html"
+        },
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/control-politica-exterior-irrumpe-negociacion-pp-vox-gobierno_1_13730307.html"
+        },
+        {
+          "name": "Que.es",
+          "url": "https://www.que.es/2026/12/03/pacto-pp-vox-gobierno-29n/"
+        }
+      ]
+    },
+    {
+      "section": "espana",
+      "importance": 5,
+      "published": "2026-12-13",
+      "id": "2026-12-13-espana-3",
+      "kind": "analysis",
+      "tags": [
+        "inmigración",
+        "oficios"
+      ],
+      "title": "Inmigración, el punto delicado: «remigración» de Vox frente a la inmigración «legal y ordenada» del PP",
+      "summary": "Vox defendió el 13 de diciembre la «remigración»: no admitir más extranjeros y expulsar a quienes entraron irregularmente o delinquen. El PP no usa el término pero endurece su discurso (la expulsión «será la regla» para condenados por delitos graves) y Tellado insiste en una inmigración legal ligada a las necesidades del mercado laboral. Según infoLibre, citado por Que.es y sin confirmar por el PP, los populares habrían aceptado la «prioridad nacional» con criterios de arraigo; Vox también ha atacado a las patronales por contratar migrantes.",
+      "why": "Tu idea de traer y formar oficios depende de que el nuevo Gobierno mantenga abiertas las vías legales de contratación.",
+      "sources": [
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/vox-asegura-negociaciones-pp-avanzan-forma-positiva-espera-alcanzar-acuerdo-posible_1_13733273.html"
+        },
+        {
+          "name": "Que.es",
+          "url": "https://www.que.es/2026/12/07/feijoo-derogar-ley-vivienda/"
+        }
+      ]
+    },
+    {
+      "section": "espana",
+      "importance": 4,
+      "published": "2026-12-10",
+      "id": "2026-12-13-espana-4",
+      "kind": "news",
+      "tags": [
+        "política",
+        "nacionalidad",
+        "Cuba",
+        "oficios"
+      ],
+      "title": "El PP derogará la Ley de Memoria Democrática, y con ella la «ley de nietos»",
+      "summary": "La portavoz del PP en el Congreso, Ester Muñoz, dijo en COPE el 10 de diciembre que derogarán la Ley de Memoria Democrática (y la de Amnistía) si Feijóo gobierna, y la sustituirán por una «ley de concordia» aún sin detallar. Esa ley es la vía por la que se pidieron 876.321 nacionalidades (237.145 concedidas a sept. 2025), 107.338 desde el consulado de La Habana. No hay nada aprobado ni cambian los trámites por ahora, y quien ya es español no pierde la nacionalidad.",
+      "why": "Los cubanos con nacionalidad española eran una vía rápida para tu proyecto de oficios; los expedientes pendientes quedan en el aire.",
+      "sources": [
+        {
+          "name": "Noticias NQN",
+          "url": "https://www.noticiasnqn.com.ar/noticias/2026/12/10/364188-espana-el-pp-confirmo-que-derogara-la-ley-de-nietos-y-otras-dos-normas"
+        },
+        {
+          "name": "La Moncloa (sept. 2025)",
+          "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/politica-territorial-memoria-democratica/paginas/2025/190925-nacionalidades-descendientes-exiliados.aspx"
+        }
+      ]
+    },
+    {
+      "section": "espana",
+      "importance": 4,
+      "published": "2026-12-07",
+      "id": "2026-12-13-espana-5",
+      "kind": "news",
+      "tags": [
+        "vivienda",
+        "política"
+      ],
+      "title": "Feijóo querría derogar la ley estatal de vivienda nada más llegar (según infoLibre)",
+      "summary": "Según infoLibre, recogido por Que.es el 7 de diciembre, derogar la Ley de Vivienda sería una de las tres primeras medidas de Feijóo, junto a una auditoría de las cuentas públicas y una salida para Ceuta. El PP no lo ha confirmado. Sin esa ley caen las zonas tensionadas y los topes estatales al alquiler; las comunidades tendrían que legislar por su cuenta. En octubre el Gobierno en funciones aprobó un decreto que limita las actualizaciones de renta hasta finales de 2027.",
+      "why": "Afecta a alquileres y precios en Madrid, tanto si inviertes en ladrillo como si buscas local o vivienda para trabajadores.",
+      "sources": [
+        {
+          "name": "Que.es",
+          "url": "https://www.que.es/2026/12/07/feijoo-derogar-ley-vivienda/"
+        },
+        {
+          "name": "La Moncloa",
+          "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/vivienda-agenda-urbana/Paginas/2026/decreto-vivienda-medidas.aspx"
+        }
+      ]
+    },
+    {
+      "section": "mercados",
+      "importance": 5,
+      "published": "2026-12-09",
+      "id": "2026-12-13-mercados-1",
+      "kind": "news",
+      "tags": [
+        "Fed",
+        "tipos"
+      ],
+      "title": "La Fed sube los tipos 25 puntos, al 4%-4,25%, por unanimidad",
+      "summary": "El 9 de diciembre el FOMC subió el tipo oficial un cuarto de punto, hasta el 4%-4,25%, con voto 12-0. El comunicado dice que la actividad crece «a un ritmo fuerte» y que la inflación «sigue elevada». Algunos análisis (sin confirmar) ven otras dos o tres subidas en 2027; la próxima reunión es a finales de enero.",
+      "why": "Tipos más altos pesan sobre las valoraciones de tus tecnológicas, de MSTR y de las cripto.",
+      "sources": [
+        {
+          "name": "Federal Reserve",
+          "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+        }
+      ]
+    },
+    {
+      "section": "mercados",
+      "importance": 5,
+      "published": "2026-12-11",
+      "id": "2026-12-13-mercados-2",
+      "kind": "news",
+      "tags": [
+        "bolsa",
+        "petróleo",
+        "IAG",
+        "OXY",
+        "YPF"
+      ],
+      "title": "Semana mala en bolsa y el crudo se hunde un 8%: IAG gana, OXY y YPF pierden",
+      "summary": "El S&P 500 cerró el viernes 11 en 7.066 puntos (+0,3%) pero perdió un 3,2% en la semana, tras caer un 2,9% el jueves; el Nasdaq cedió un 2,5% semanal y el Ibex un 2,18%, hasta 19.042. El WTI cayó un 5,8% el viernes, a 81,58 $, y un 8% en la semana por la esperanza de distensión con Irán; el Brent cerró en 85,27 $. En el Ibex, IAG fue el mejor valor del viernes (+3,04%) y Repsol el peor (−4,21%).",
+      "why": "El petróleo barato ayuda a IAG y Uber y castiga a OXY e YPF; tus tres grandes tecnológicas cayeron con el mercado.",
+      "sources": [
+        {
+          "name": "La Nación (AP)",
+          "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"
+        },
+        {
+          "name": "Finviz",
+          "url": "https://finviz.com/news/432865/tech-helps-sp-500-nasdaq-finish-the-week-strong"
+        },
+        {
+          "name": "Demócrata",
+          "url": "https://www.democrata.es/en/economy/the-ibex-35-falls-2-18-over-the-week-and-maintains-the-level-of-19-000-points/"
+        }
+      ]
+    },
+    {
+      "section": "mercados",
+      "importance": 5,
+      "published": "2026-12-07",
+      "id": "2026-12-13-mercados-3",
+      "kind": "news",
+      "tags": [
+        "bitcoin",
+        "MSTR"
+      ],
+      "title": "Bitcoin se mueve por debajo de 50.000 $ y Strategy sigue comprando con pérdidas latentes",
+      "summary": "Bitcoin cayó un 22,6% en la semana hasta el 6 de diciembre y llegó a tocar menos de 41.000 $; está en torno a un 60% por debajo de su máximo de octubre de 2025. Entre el 9 y el 10 de diciembre cotizaba alrededor de 48.000 $ y volvió a perder los 50.000 $ tras la subida de la Fed. Strategy compró otros 500 BTC a una media de 48.270 $ y acumula unos 853.000; MSTR cerró el 4 de diciembre en 64,40 $ (−58% en el año).",
+      "why": "Es tu exposición directa a bitcoin y a MSTR, en el peor bache del ciclo.",
+      "sources": [
+        {
+          "name": "The Block",
+          "url": "https://theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894"
+        },
+        {
+          "name": "Fortune (precio 10 dic)",
+          "url": "https://fortune.com/article/price-of-bitcoin-12-10-2026/"
+        }
+      ]
+    },
+    {
+      "section": "mercados",
+      "importance": 4,
+      "published": "2026-12-02",
+      "id": "2026-12-13-mercados-4",
+      "kind": "news",
+      "tags": [
+        "Tubos Reunidos",
+        "cartera"
+      ],
+      "title": "Tubos Reunidos, en concurso, busca comprador para Amurrio y Trápaga",
+      "summary": "La empresa facturó 22 millones en noviembre con una cartera de 11.100 toneladas y en diciembre prioriza las nóminas y recorta pluses. El administrador concursal amplió cinco días hábiles el plazo de ofertas vinculantes por las plantas; el grupo turco Tosyali ha mostrado interés.",
+      "why": "Está en tu cartera y su valor depende ya casi solo de cómo se vendan los activos.",
+      "sources": [
+        {
+          "name": "Demócrata",
+          "url": "https://www.democrata.es/en/economy/tubos-reunidos-enters-22-million-in-november-and-fortifies-the-cash-box-to-sustain-production/"
+        }
+      ]
+    },
+    {
+      "section": "mercados",
+      "importance": 3,
+      "published": "2026-12-08",
+      "id": "2026-12-13-mercados-5",
+      "kind": "news",
+      "tags": [
+        "MSFT",
+        "AMZN",
+        "regulación"
+      ],
+      "title": "Bruselas quiere meter Azure y AWS en la Ley de Mercados Digitales",
+      "summary": "Según Bloomberg (8 de diciembre), la Comisión Europea considera que los negocios de nube de Microsoft y Amazon deben quedar bajo la DMA, con obligaciones de interoperabilidad y trato no discriminatorio. Solo hemos podido leer el titular y el extracto, no el artículo completo.",
+      "why": "Es un riesgo regulatorio para dos de tus mayores posiciones, justo en su negocio más rentable.",
+      "sources": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-08/microsoft-amazon-cloud-units-hit-by-eu-s-big-tech-rules"
+        }
+      ]
+    },
+    {
+      "section": "mercados",
+      "importance": 4,
+      "published": "2026-12-11",
+      "id": "2026-12-13-mercados-6",
+      "kind": "news",
+      "tags": [
+        "agenda"
+      ],
+      "title": "La semana que viene: Oracle, Micron, bancos centrales y el G20",
+      "summary": "Oracle presenta resultados el lunes 14 y Micron el viernes 18 tras el cierre, dos termómetros de la inversión en IA y semiconductores. Datos de EEUU: precios de producción (martes) y ventas minoristas (miércoles). El Banco de Inglaterra decide el jueves 17 (el mercado espera +25 pb); Saxo también espera subidas del BCE (depósito al 2,75%) y del Banco de Japón, aunque no hemos confirmado las fechas.",
+      "why": "Oracle y Micron mueven el tema IA/centros de datos que sigues; el BCE marca el euro y la hipoteca en España.",
+      "sources": [
+        {
+          "name": "Saxo",
+          "url": "https://www.home.saxo/en-gb/content/articles/equities/uk-week-ahead-14-18-dec-11122026"
+        }
+      ]
+    },
+    {
+      "section": "mundo",
+      "importance": 5,
+      "published": "2026-12-13",
+      "id": "2026-12-13-mundo-1",
+      "kind": "news",
+      "tags": [
+        "G20",
+        "EEUU",
+        "China",
+        "Rusia"
+      ],
+      "title": "G20 en Miami: Putin por vídeo, cena Trump-Xi y Ucrania sin invitar",
+      "summary": "Trump acoge el lunes y martes la cumbre del G20 en su club de Doral (Florida). Dice que Putin participará por videoconferencia (Moscú no lo confirma; Lavrov sí va) y cenará el martes con Xi; la Casa Blanca no espera anuncios, aunque se estudia ampliar la tregua comercial con China. Se firmaría un acuerdo comercial con Vietnam y podría haber otro con India. Ucrania no está invitada; Zelenski dice que aceptó treguas navideñas propuestas por Trump.",
+      "why": "La tregua comercial EEUU-China mueve a tus tecnológicas, a BYD y a los metales.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions"
+        }
+      ]
+    },
+    {
+      "section": "mundo",
+      "importance": 5,
+      "published": "2026-12-13",
+      "id": "2026-12-13-mundo-2",
+      "kind": "news",
+      "tags": [
+        "Irán",
+        "Ormuz",
+        "petróleo"
+      ],
+      "title": "Irán dice que cinco petroleros han chocado con minas en Ormuz desde el sábado",
+      "summary": "La Guardia Revolucionaria iraní afirma que cinco petroleros han tocado minas navales en el estrecho de Ormuz desde la noche del sábado; no hay confirmación independiente. La coalición saudí derribó además un dron hutí lanzado contra Riad. Llega justo después de una semana en la que el crudo cayó un 8% por la esperanza de distensión.",
+      "why": "Si se confirma, el lunes puede darle la vuelta al petróleo: bueno para OXY e YPF, malo para IAG.",
+      "sources": [
+        {
+          "name": "Al Jazeera (directo)",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza"
+        }
+      ]
+    },
+    {
+      "section": "mundo",
+      "importance": 4,
+      "published": "2026-12-12",
+      "id": "2026-12-13-mundo-3",
+      "kind": "analysis",
+      "tags": [
+        "Cuba",
+        "EEUU",
+        "Latinoamérica"
+      ],
+      "title": "EEUU aprieta a Cuba: aranceles a quien le venda petróleo y una supuesta oferta de exilio a la cúpula",
+      "summary": "Tras la captura de Maduro en enero, Trump firmó una orden que impone aranceles a quien suministre petróleo a Cuba, que sufre más apagones y escasez. Según el New York Times, citado por Al Jazeera, se ofreció exilio en Turquía a entre tres y seis altos cargos, incluidos Díaz-Canel y Raúl Castro; La Habana lo llama «fábulas» y Turquía no lo confirma.",
+      "why": "Más crisis en Cuba significa más emigración hacia España, justo la mano de obra en la que piensa tu proyecto de oficios.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/12/why-is-trump-ramping-up-pressure-on-cuba-and-where-does-turkiye-fit"
+        }
+      ]
+    },
+    {
+      "section": "ia",
+      "importance": 4,
+      "published": "2026-12-11",
+      "id": "2026-12-13-ia-1",
+      "kind": "news",
+      "tags": [
+        "IA",
+        "OpenAI",
+        "MSFT"
+      ],
+      "title": "OpenAI lanza GPT-6.3 Astra: un solo modelo que ve vídeo, oye audio y trabaja solo más de un día",
+      "summary": "OpenAI presentó el 11 de diciembre GPT-6.3 Astra, solo 24 días después de un 6.2 que no gustó («había cosas que a la gente no le gustaron», admitió Altman). Sustituye a los modelos especializados (Codex, Sora), entiende audio y lo que pasa en pantalla, y estrena un modo persistente que trabaja de forma autónoma durante más de 24 horas. El precio de la API no cambia (8 $ / 40 $ por millón de tokens de entrada / salida), es un 25% más rápido y triplica el uso incluido en Plus, Pro y Business.",
+      "why": "La carrera de precio por tarea entre OpenAI, Anthropic y Google decide márgenes en MSFT, GOOGL y AMZN.",
+      "sources": [
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/"
+        },
+        {
+          "name": "VentureBeat",
+          "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
+        }
+      ]
+    },
+    {
+      "section": "oficios",
+      "importance": 4,
+      "published": "2026-12-02",
+      "id": "2026-12-13-oficios-1",
+      "kind": "news",
+      "tags": [
+        "oficios",
+        "extranjería"
+      ],
+      "title": "Catálogo de difícil cobertura: los electricistas entran, los fontaneros no",
+      "summary": "El BOE del 2 de diciembre publicó el catálogo de ocupaciones de difícil cobertura del cuarto trimestre: 27 ocupaciones, 9 de ámbito nacional (incluida Madrid). Entre ellas, instaladores electricistas (de edificios y viviendas, y en general), carpinteros y montadores de aluminio, metal y PVC, y operadores de grúa. Los fontaneros no aparecen. Con una ocupación del catálogo se puede pedir el permiso de residencia y trabajo sin demostrar antes que no hay candidatos en España.",
+      "why": "Para tu proyecto, el electricista es hoy la vía legal más rápida para contratar desde fuera de la UE; el fontanero no.",
+      "sources": [
+        {
+          "name": "BOE-A-2026-25347",
+          "url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25347.pdf"
+        },
+        {
+          "name": "Diario de Avisos",
+          "url": "https://diariodeavisos.elespanol.com/2026/12/boe-profesiones-dificil-cobertura-diciembre-2026/"
+        }
+      ]
+    },
+    {
+      "section": "espana_general",
+      "importance": 3,
+      "published": "2026-12-09",
+      "id": "2026-12-13-madrid-1",
+      "kind": "news",
+      "tags": [
+        "Madrid",
+        "tráfico"
+      ],
+      "title": "El túnel de Castellana Norte abre el 17 de diciembre y el de la A-5, hacia el 23",
+      "summary": "Almeida adelanta la apertura del túnel que cruza el norte de la Castellana entre Sinesio Delgado y el Nudo Norte de la M-30, con salida junto a La Paz y enlaces con M-30, M-607, A-1 y M-11. El soterramiento de la A-5 abriría hacia el 23 de diciembre y la zona verde en superficie de Castellana, en el primer trimestre de 2027.",
+      "why": "Cambia cómo se entra y sale del norte de Madrid en plenas fiestas.",
+      "sources": [
+        {
+          "name": "Libertad Digital",
+          "url": "https://www.libertaddigital.com/madrid/2026-12-09/almeida-abrira-el-tunel-de-castellana-el-17-de-diciembre-antes-de-lo-previsto-7503375/"
+        }
+      ]
+    },
+    {
+      "section": "espana_general",
+      "importance": 2,
+      "published": "2026-12-11",
+      "id": "2026-12-13-madrid-2",
+      "kind": "news",
+      "tags": [
+        "Madrid",
+        "sanidad"
+      ],
+      "title": "La Paz trasplanta dos pulmones de recién nacido a una bebé de seis meses",
+      "summary": "El Hospital La Paz hizo un trasplante bipulmonar a Julieta, una bebé de seis meses con insuficiencia respiratoria por déficit de surfactante, con pulmones de un recién nacido donante en asistolia. El hospital dice que no hay precedentes en la literatura; la niña pasó meses con ECMO y ahora respira sola. La Paz lleva 75 trasplantes pediátricos este año.",
+      "why": "Una buena noticia de la sanidad pública madrileña, de las que no salen en portada.",
+      "sources": [
+        {
+          "name": "Libertad Digital",
+          "url": "https://www.libertaddigital.com/madrid/2026-12-11/hito-en-madrid-la-paz-trasplanta-los-dos-pulmones-mas-pequenos-del-mundo-a-julieta-una-bebe-de-seis-meses-7504345/"
+        }
+      ]
+    },
+    {
+      "section": "ideas",
+      "importance": 4,
+      "published": "2026-12-13",
+      "id": "2026-12-13-ideas-1",
+      "kind": "idea",
+      "idea": "new",
+      "mode": "build",
+      "line": "Oficios y mano de obra",
+      "parent": null,
+      "tags": [
+        "oficios",
+        "Perú",
+        "contratación en origen"
+      ],
+      "title": "Puente Lima–Madrid: oficiales de obra que llegan con contrato firmado",
+      "summary": "Una agencia pequeña que busca albañiles, encofradores, soldadores y electricistas con experiencia en Perú y los coloca en pymes constructoras de Madrid mediante contratación en origen. Según El Confidencial (citado por Primicias), el convenio de movilidad España-Perú permite saltarse el certificado del SEPE y el catálogo de difícil cobertura. Paga la constructora, con una comisión por contratación que sale bien; tu amigo lleva la operación y tú la parte comercial y los procesos con IA.",
+      "why": "Es literalmente tu proyecto con tu amigo (traer trabajadores de Latinoamérica), por la vía legal más rápida que hay hoy y con un cliente que paga: la empresa.",
+      "sources": [
+        {
+          "name": "Vozpópuli: las constructoras proponen traer trabajadores de sus filiales en Latinoamérica",
+          "url": "https://www.vozpopuli.com/economia/empleo/las-constructoras-tambien-proponen-traer-a-espana-trabajadores-de-sus-filiales-en-latinoamericana.html"
+        },
+        {
+          "name": "Primicias: reclutamiento de mecánicos peruanos para España",
+          "url": "https://www.primicias.ec/internacional/mecanicos-peru-espana-migracion-trabajo-111733/"
+        },
+        {
+          "name": "Que.es: Perú, mercado de referencia para la contratación en origen",
+          "url": "https://www.que.es/2025/04/11/peru-toma-fuerza-como-mercado-de-referencia-para-la-contratacion-en-origen/"
+        },
+        {
+          "name": "La Moncloa: Orden GECCO 2026",
+          "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Paginas/2025/301225-contratacion-extranjeros-origen.aspx"
+        },
+        {
+          "name": "BOE 02/12/2026: Catálogo de difícil cobertura 4T",
+          "url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25347.pdf"
+        },
+        {
+          "name": "Infobae: salarios de fontaneros, electricistas y obreros",
+          "url": "https://www.infobae.com/espana/2026/03/26/la-falta-de-mano-de-obra-cualificada-en-la-construccion-coloca-a-fontaneros-electricistas-y-albaniles-por-encima-de-la-media-de-salarios-en-espana/"
+        },
+        {
+          "name": "Leonar: cuánto cobran las agencias de selección",
+          "url": "https://www.leonar.app/es/blog/how-much-do-recruitment-agencies-charge/"
+        }
+      ],
+      "body": "**Quién paga y cuánto**\n- La constructora o empresa instaladora: pymes de 10 a 100 trabajadores en Madrid, sin RR. HH. en el extranjero. Las agencias de selección cobran en general entre el 15 % y el 30 % del primer salario anual ([Leonar](https://www.leonar.app/es/blog/how-much-do-recruitment-agencies-charge/)). Con un salario ofertado de unos 28.567 €/año para obra ([Infobae/InfoJobs](https://www.infobae.com/espana/2026/03/26/la-falta-de-mano-de-obra-cualificada-en-la-construccion-coloca-a-fontaneros-electricistas-y-albaniles-por-encima-de-la-media-de-salarios-en-espana/)), son unos 4.300–7.100 € por colocación. Hipótesis: diez colocaciones al trimestre sostienen un piloto.\n\n**Por qué ahora**\n- La patronal habla de unas 650.000 vacantes en construcción. Las grandes (Acciona, con UGT) ya traen peruanos, pero en cientos ([Vozpópuli](https://www.vozpopuli.com/economia/empleo/las-constructoras-tambien-proponen-traer-a-espana-trabajadores-de-sus-filiales-en-latinoamericana.html)).\n- **Atajo legal:** según El Confidencial, citado por [Primicias](https://www.primicias.ec/internacional/mecanicos-peru-espana-migracion-trabajo-111733/), los convenios con Perú y Chile evitan el certificado del SEPE y el catálogo. Para otros países manda el catálogo, que este trimestre incluye a los instaladores electricistas pero no a albañiles ni fontaneros ([BOE](https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25347.pdf)). GECCO permite tramitar grupos de 10 o más puestos ([La Moncloa](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Paginas/2025/301225-contratacion-extranjeros-origen.aspx)), aunque se usa sobre todo en el campo.\n\n**Competencia**\n- Rekluta (Perú, Chile, Ecuador; metal y construcción) ([Que.es](https://www.que.es/2025/04/11/peru-toma-fuerza-como-mercado-de-referencia-para-la-contratacion-en-origen/)). Talento Grupo Internacional y Grupo Clave suman más de 4.000 contratos, sobre todo de peruanos y mecánicos ([Primicias](https://www.primicias.ec/internacional/mecanicos-peru-espana-migracion-trabajo-111733/)).\n- **Tu hueco:** solo oficios de obra y solo pymes madrileñas, con un paquete de aterrizaje (habitación, empadronamiento, curso de PRL de 20 h para la TPC) que las grandes no dan.\n\n**IA**\n- Cribado de CV y vídeos de prueba por WhatsApp, checklist de documentación (apostillas, antecedentes), seguimiento del expediente, contratos y guías de bienvenida.\n\n**Prueba barata este mes**\n- Llamar a 20 pymes de Madrid: «¿Pagarías 5.000 € por un oficial de primera con 5 años de experiencia en 4–6 meses?». Si 3 dicen que sí con una vacante concreta, hay negocio.\n- A la vez, un anuncio en grupos de oficios de Lima para medir cuántos candidatos responden en una semana.\n\n**Riesgo principal**\n- Plazos administrativos: la pyme necesita al trabajador ya y quizá no espere 4–6 meses.\n- Riesgo reputacional (alojamiento, condiciones). Además, el nuevo Gobierno PP-Vox podría endurecer las vías de entrada.\n- Pendiente: qué trámite exige operar como agencia de colocación (en principio, declaración responsable ante el SEPE)."
+    },
+    {
+      "section": "ideas",
+      "importance": 4,
+      "published": "2026-12-13",
+      "id": "2026-12-13-ideas-2",
+      "kind": "idea",
+      "idea": "new",
+      "mode": "build",
+      "line": "Oficios y mano de obra",
+      "parent": null,
+      "tags": [
+        "oficios",
+        "formación",
+        "arraigo"
+      ],
+      "title": "Academia puente: de regularizado a oficial con TPC en 8 semanas",
+      "summary": "Un programa intensivo en Madrid para personas recién regularizadas o que van a pedir el arraigo socioformativo: curso de PRL de 20 h para la Tarjeta Profesional de la Construcción, prácticas en obra y acreditación oficial de su experiencia. Al final se les coloca en pymes, que pagan por cada contratación. No hace falta traer a nadie: solo en Madrid hubo unas 202.000 solicitudes de regularización.",
+      "why": "Es la versión «formar a gente» de tu proyecto, con la materia prima ya en Madrid y sin trámites consulares.",
+      "sources": [
+        {
+          "name": "La Moncloa: balance de la regularización extraordinaria",
+          "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Paginas/2026/020726-balance-regularizacion-extraordinaria.aspx"
+        },
+        {
+          "name": "Bloomberg Línea: requisitos del arraigo socioformativo",
+          "url": "https://www.bloomberglinea.com/mundo/arraigo-socioformativo-y-sociolaboral-2025-requisitos-para-aplicar/"
+        },
+        {
+          "name": "Comunidad de Madrid: acreditación de competencias",
+          "url": "https://www.comunidad.madrid/node/60865"
+        },
+        {
+          "name": "Emagister: cursos TPC 20 h",
+          "url": "https://www.emagister.com/tarjeta-tpc-cursos-2827583.htm"
+        },
+        {
+          "name": "IFEMA/Construtec: memoria 2025 de la Fundación Laboral",
+          "url": "https://www.ifema.es/construtec/noticias-sector/fundacion-laboral-construccion-memoria-2025"
+        },
+        {
+          "name": "Idealista: matriculaciones en FP de construcción",
+          "url": "https://www.idealista.com/news/node/913518"
+        },
+        {
+          "name": "Vozpópuli: la CNC propone vincular permisos a cursos de 60–100 h",
+          "url": "https://www.vozpopuli.com/economia/empleo/las-constructoras-tambien-proponen-traer-a-espana-trabajadores-de-sus-filiales-en-latinoamericana.html"
+        }
+      ],
+      "body": "**El público**\n- La regularización extraordinaria de 2026 recibió 1.174.978 solicitudes, 202.424 en Madrid ([La Moncloa](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Paginas/2026/020726-balance-regularizacion-extraordinaria.aspx)). Mucha de esa gente necesita un oficio con papeles.\n- El arraigo socioformativo exige 2 años de estancia y matrícula en formación reglada (FP, certificados de profesionalidad o cursos públicos de empleo) y permite trabajar unas 30 h/semana mientras se forma ([Bloomberg Línea](https://www.bloomberglinea.com/mundo/arraigo-socioformativo-y-sociolaboral-2025-requisitos-para-aplicar/)).\n\n**Quién paga y cuánto**\n1. El alumno, el curso de PRL de 20 h para la TPC: 80–160 € en el mercado ([Emagister](https://www.emagister.com/tarjeta-tpc-cursos-2827583.htm)). Sirve de gancho.\n2. La empresa, una comisión por colocación (15–25 % del salario, como en la idea del puente con Lima). Aquí está el dinero.\n3. Más adelante, formación subvencionada o bonificada.\n\n**Acreditar la experiencia**\n- Mucha gente ya trabajó de albañil o electricista en su país. Madrid tiene un procedimiento permanente para acreditar competencias adquiridas trabajando, incluida Electricidad y Electrónica ([Comunidad de Madrid](https://www.comunidad.madrid/node/60865)). Acompañar en ese trámite tiene poca competencia privada. Pendiente: confirmar que sigue abierto y si admite extranjeros residentes.\n\n**Competencia**\n- La Fundación Laboral de la Construcción forma a más de 124.000 personas al año ([IFEMA](https://www.ifema.es/construtec/noticias-sector/fundacion-laboral-construccion-memoria-2025)), pero la FP de edificación es solo el 0,7 % de la FP ([Idealista](https://www.idealista.com/news/node/913518)).\n- Academias que venden «formación para arraigo» (Femxa, Grupo 2000) no colocan en obra.\n- La patronal CNC pide cursos de 60–100 h ligados a permisos ([Vozpópuli](https://www.vozpopuli.com/economia/empleo/las-constructoras-tambien-proponen-traer-a-espana-trabajadores-de-sus-filiales-en-latinoamericana.html)): justo este formato.\n\n**IA**\n- Tutor de PRL por WhatsApp, dossier de acreditación generado, emparejamiento con vacantes.\n\n**Prueba barata este mes**\n- Aliarte con un centro ya homologado por la Fundación Laboral y llenar una edición de 15 plazas con asociaciones de migrantes de Usera o Villaverde. Antes, conseguir 3 pymes que se comprometan a entrevistar a los egresados. Métrica: contratados a los 30 días.\n\n**Riesgo principal**\n- Que las pymes no paguen por perfiles junior, y competir con formación pública gratuita.\n- Sin homologación o alianza con un centro, el curso no vale para el arraigo.\n- Que el nuevo Gobierno revise la regularización o el arraigo."
+    },
+    {
+      "section": "ideas",
+      "importance": 4,
+      "published": "2026-12-13",
+      "id": "2026-12-13-ideas-3",
+      "kind": "idea",
+      "idea": "new",
+      "mode": "build",
+      "line": "Oficios y mano de obra",
+      "parent": null,
+      "tags": [
+        "oficios",
+        "servicios",
+        "IA"
+      ],
+      "title": "El fontanero de confianza de los caseros: mantenimiento a precio cerrado",
+      "summary": "Un servicio de reparaciones en Madrid con catálogo de precios cerrados (cambiar un grifo, desatascar, cambiar el termo, un enchufe) y una cuota mensual para caseros con 1–10 pisos y para administradores de fincas. El cliente manda una foto o un vídeo por WhatsApp, la IA hace el diagnóstico y el presupuesto, y va un técnico con el precio ya cerrado. Profesionaliza lo que hoy son llamadas a urgencias y facturas sorpresa.",
+      "why": "Profesionaliza un oficio anticuado en Madrid, usa la IA donde ahorra de verdad (diagnosticar y presupuestar) y puede arrancar con un técnico y tu amigo en operaciones.",
+      "sources": [
+        {
+          "name": "Cronoshare: cuánto cuesta un fontanero en Madrid",
+          "url": "https://www.cronoshare.com/blog/cuanto-cuesta-fontanero-madrid/"
+        },
+        {
+          "name": "Infobae: cuánto cobra un fontanero por hora",
+          "url": "https://www.infobae.com/espana/2025/03/14/cuanto-cobra-un-fontanero-por-hora/"
+        },
+        {
+          "name": "OCU: reparaciones urgentes",
+          "url": "https://www.ocu.org/consumo-familia/derechos-consumidor/informe/reparaciones-urgentes-derechos"
+        },
+        {
+          "name": "Idealista: quién paga las reparaciones en un alquiler",
+          "url": "https://www.idealista.com/news/node/778905"
+        },
+        {
+          "name": "Comunidad de Madrid: administradores de fincas",
+          "url": "https://www.comunidad.madrid/press-releases/download/34087"
+        },
+        {
+          "name": "InsightDIY: IKEA Home Services en España",
+          "url": "https://www.insightdiy.co.uk/news/ikea-home-services-expands-to-five-new-regions-in-spain/16488.htm"
+        },
+        {
+          "name": "Forbes: Webel cierra una ronda de 4,3 M€",
+          "url": "https://forbes.es/economia/891299/webel-cierra-una-ronda-de-financiacion-de-43-millones-de-euros-para-impulsar-su-crecimiento/"
+        },
+        {
+          "name": "Comunidad de Madrid: empresas instaladoras habilitadas",
+          "url": "https://www.comunidad.madrid/node/73942"
+        }
+      ],
+      "body": "**Quién paga y cuánto**\n- **Caseros** con pisos alquilados en Madrid: por ley deben hacer las reparaciones necesarias para la habitabilidad ([Idealista](https://www.idealista.com/news/node/778905)). Quieren no recibir llamadas a las 22:00 ni pagar de más. Propuesta (hipótesis): 15–25 €/mes por piso con desplazamiento y diagnóstico incluidos, y mano de obra a precio de catálogo.\n- **Administradores de fincas:** unos 3.600 colegiados en Madrid gestionan más de 200.000 comunidades (cifras de 2019–2022) ([Comunidad de Madrid](https://www.comunidad.madrid/press-releases/download/34087)). Uno solo puede traer cientos de avisos al año.\n\n**Precios de referencia**\n- Fontanería en Madrid: 19–32 €/h, unos 25 €/h de media ([Cronoshare](https://www.cronoshare.com/blog/cuanto-cuesta-fontanero-madrid/)). Recargo del 50–100 % de noche o en fin de semana; una urgencia, 150–300 € ([Infobae](https://www.infobae.com/espana/2025/03/14/cuanto-cobra-un-fontanero-por-hora/)).\n- La OCU recoge quejas por facturas abusivas y centralitas que revenden avisos ([OCU](https://www.ocu.org/consumo-familia/derechos-consumidor/informe/reparaciones-urgentes-derechos)): la desconfianza es tu argumento de venta.\n\n**Competencia**\n- IKEA Home Services: más de 500.000 descargas y 21.000 servicios desde 2024 en Madrid y Barcelona, según un medio del sector ([InsightDIY](https://www.insightdiy.co.uk/news/ikea-home-services-expands-to-five-new-regions-in-spain/16488.htm)).\n- Webel: 4,3 M€ captados, centrado en limpieza y estética ([Forbes](https://forbes.es/economia/891299/webel-cierra-una-ronda-de-financiacion-de-43-millones-de-euros-para-impulsar-su-crecimiento/)).\n- Cronoshare y Habitissimo venden contactos a profesionales. Todos son marketplaces para particulares; ninguno vende una cuota de mantenimiento con precios cerrados a quien tiene pisos en alquiler.\n\n**Regulación**\n- Los trabajos eléctricos con certificado exigen una empresa instaladora habilitada en el registro de la Comunidad ([Comunidad de Madrid](https://www.comunidad.madrid/node/73942)). Al principio, pequeñas reparaciones y subcontratar lo demás.\n\n**IA**\n- Triaje por foto o vídeo en WhatsApp (avería, precio, material), rutas y agenda, parte con fotos de antes y después para el casero.\n\n**Prueba barata este mes**\n- Una landing con 12 precios cerrados y un WhatsApp. Ofrecerlo a 5 administradores de fincas y a 30 caseros (grupos de propietarios de Madrid). Hacer los 10 primeros trabajos con un fontanero autónomo pagado por trabajo y medir el margen real.\n\n**Riesgo principal**\n- Los técnicos son justo el recurso escaso: sin técnicos fiables, la marca se hunde. Los precios cerrados pueden comerse el margen en averías complicadas.\n- Sinergia: este servicio podría ser el primer empleador de las otras dos ideas."
+    },
+    {
+      "section": "ideas",
+      "importance": 3,
+      "published": "2026-12-13",
+      "id": "2026-12-13-ideas-4",
+      "kind": "idea",
+      "idea": "new",
+      "mode": "explore",
+      "line": "Comprar negocios tradicionales y modernizarlos con IA",
+      "parent": null,
+      "tags": [
+        "adquisición",
+        "gestorías",
+        "IA"
+      ],
+      "title": "Comprar una gestoría de barrio y convertirla en una gestoría con IA",
+      "summary": "En lugar de crear un negocio, comprar uno: una gestoría pequeña de Madrid cuyo dueño se jubila sin sucesor, pagando parte con la propia facturación (pago aplazado ligado a que los clientes se queden). Después, automatizar con IA el trabajo repetitivo (contabilidad, modelos trimestrales, nóminas) para subir el margen. En EE. UU., Crete, respaldada por Thrive Capital, anunció en 2025 que gastaría más de 500 M$ en hacer exactamente esto.",
+      "why": "Es un modelo distinto (comprar caja en vez de empezar de cero) que encaja con tu trabajo a tiempo completo si un gestor contratado lleva el día a día, y donde la IA mejora el margen de forma medible.",
+      "sources": [
+        {
+          "name": "Reuters vía Yahoo Finance: Crete y su roll-up de gestorías (jun. 2025)",
+          "url": "https://finance.yahoo.com/news/thrive-backed-accounting-firm-crete-130200467.html"
+        },
+        {
+          "name": "General Catalyst: Europe's AI transformation in services",
+          "url": "https://www.generalcatalyst.com/stories/europes-ai-transformation-in-services"
+        },
+        {
+          "name": "TechCrunch: the AI services transformation may be harder than VCs think",
+          "url": "https://techcrunch.com/2025/09/28/the-ai-services-transformation-may-be-harder-than-vcs-think/"
+        },
+        {
+          "name": "Cegid: cómo valorar la cartera de una asesoría",
+          "url": "https://www.cegid.com/ib/es/blog/valorar-cartera-clientes-asesoria/"
+        },
+        {
+          "name": "SuperContable: la compraventa de asesorías se dispara",
+          "url": "https://www.supercontable.com/boletin/H/articulos/Compraventa_asesorias_se_dispara.html"
+        },
+        {
+          "name": "SuperContable: calculadora de valoración",
+          "url": "https://www.supercontable.com/pag/documentos/comentarios/Calculadora_valoracion_asesorias.html"
+        },
+        {
+          "name": "Copilot Gestoría: los fondos están comprando gestorías",
+          "url": "https://copilotgestoria.com/blog/fondos-comprando-gestorias-como-competir-sin-vender-despacho-2026"
+        }
+      ],
+      "body": "**La tesis**\n- Crete (Thrive Capital, ZBS Partners, Bessemer) anunció en junio de 2025 más de 500 M$ en dos años para comprar gestorías en EE. UU. y equiparlas con herramientas de OpenAI; ya tenía más de 20 despachos y más de 300 M$ de ingresos anuales ([Reuters/Yahoo](https://finance.yahoo.com/news/thrive-backed-accounting-firm-crete-130200467.html)).\n- General Catalyst lo llama «roll-up con IA»: comprar empresas de servicios maduras, automatizarlas y usar la caja liberada para comprar más ([General Catalyst](https://www.generalcatalyst.com/stories/europes-ai-transformation-in-services)).\n- En España empieza en pequeño: hay fondos comprando gestorías ([Copilot Gestoría](https://copilotgestoria.com/blog/fondos-comprando-gestorias-como-competir-sin-vender-despacho-2026)).\n\n**Números en España**\n- Más de 11.000 despachos cerrados en tres años; la jubilación sin sucesor es uno de los grandes motivos de venta y el 65 % del sector espera más operaciones ([SuperContable](https://www.supercontable.com/boletin/H/articulos/Compraventa_asesorias_se_dispara.html)).\n- Las carteras se valoran a 0,8–1,5 veces la facturación recurrente: 120.000 €/año a 1,2x son unos 144.000 € ([Cegid](https://www.cegid.com/ib/es/blog/valorar-cartera-clientes-asesoria/)).\n\n**Cómo ganas**\n- Pagan autónomos y pymes con cuotas mensuales. Si la IA (lectura de facturas, conciliación, borradores de 303/130 y nóminas) recorta un 30–40 % de horas (hipótesis por comprobar), el margen sube sin perder clientes.\n- Para no poner todo el capital de entrada: pago aplazado y condicionado a la retención de clientes.\n\n**Prueba barata este mes**\n- Hablar con 5 dueños de gestorías de Madrid mayores de 60 años (portales de traspasos, colegios, LinkedIn): ¿a cuánto venderían y aceptarían cobrar a plazos?\n- Pedir a un gestor amigo 50 facturas anonimizadas y medir cuánto contabiliza sola una herramienta con IA.\n\n**Riesgo principal**\n- Que los clientes se vayan con el cambio de dueño: el negocio es la relación personal del gestor.\n- Hace falta alguien cualificado al frente y una inversión de seis cifras.\n- Que la IA mejore el margen en servicios no está demostrado ([TechCrunch](https://techcrunch.com/2025/09/28/the-ai-services-transformation-may-be-harder-than-vcs-think/))."
+    }
+  ],
+  "thread_research": [
+    {
+      "thread": "oficios-madrid",
+      "findings": "## 13 dic 2026 · primera pasada (reportero)\n\n**1. Vías legales para contratar fuera de la UE**\n- **Catálogo de difícil cobertura, 4T 2026** (resolución SEPE de 6-nov, [BOE 2-dic](https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25347.pdf)): 9 ocupaciones nacionales, entre ellas *instaladores electricistas* (edificios y viviendas, y en general), carpinteros/montadores de aluminio-metal-PVC y gruistas. **Fontaneros no** ([Diario de Avisos](https://diariodeavisos.elespanol.com/2026/12/boe-profesiones-dificil-cobertura-diciembre-2026/)). Pendiente leer el anexo del BOE.\n- **GECCO 2026** (Orden ISM/1547/2025, [BOE](https://www.boe.es/boe/dias/2025/12/30/pdfs/BOE-A-2025-27014.pdf)): mínimo 10 puestos por solicitud; récord de 25.767 personas en 2025 ([Moncloa](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Paginas/2025/291225-programas-gecco-migracion-circular.aspx)), casi todo campo. Sin datos de construcción.\n- **Convenios con Perú y Chile**: según El Confidencial, citado por [Primicias](https://www.primicias.ec/internacional/mecanicos-peru-espana-migracion-trabajo-111733/), evitan el certificado del SEPE y el catálogo. Talento Grupo Internacional y Grupo Clave suman más de 4.000 contratos, sobre todo de peruanos. No hay convenio equivalente con Cuba.\n- **Reglamento RD 1155/2024** (en vigor desde 20-may-2025, [BOE](https://www.boe.es/boe/dias/2024/11/20/pdfs/BOE-A-2024-24099.pdf)): visado de búsqueda de empleo de 12 meses ([ICAM](https://web.icam.es/se-aprueba-el-nuevo-reglamento-de-extranjeria-incluyendo-importantes-modificaciones-en-las-modalidades-de-arraigo-y-en-el-acceso-a-los-visados-y-autorizaciones-de-residencia/)); arraigo socioformativo con formación reglada y hasta ~30 h/semana de trabajo (sin verificar en fuente primaria).\n- **Regularización extraordinaria 2026**: hecha por real decreto, plazo 16-abr a 30-jun. Balance del 2-jul ([Moncloa](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Paginas/2026/020726-balance-regularizacion-extraordinaria.aspx)): 1.174.978 solicitudes, **202.424 en Madrid**, 159.097 altas en la Seguridad Social; Colombia 25,9 %, Marruecos 13,3 %, Venezuela 11,8 %, Perú 8,8 %. Sentencia de fondo del Supremo pendiente.\n\n**2. Cubanos y «ley de nietos»**\n- A sept. 2025: 876.321 solicitudes y 237.145 concesiones; 107.338 solicitudes desde La Habana ([Moncloa](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/politica-territorial-memoria-democratica/paginas/2025/190925-nacionalidades-descendientes-exiliados.aspx)). Plazo cerrado en oct. 2025. Sin dato oficial de concesiones a cubanos.\n- **10-dic-2026: el PP anuncia que derogará la Ley de Memoria Democrática** ([Noticias NQN](https://www.noticiasnqn.com.ar/noticias/2026/12/10/364188-espana-el-pp-confirmo-que-derogara-la-ley-de-nietos-y-otras-dos-normas)). Lo concedido no se pierde; los expedientes pendientes quedan en el aire.\n\n**3. Escasez y precios**\n- Construcción: la CNC habla de 650.000–700.000 trabajadores de déficit (visto en resultados, no abierto). [El Español](https://www.elespanol.com/sociedad/20260817/espana-necesita-trabajadores-construccion-vacantes-salarios-anuales/1003744352826_0.html) (ago. 2026): ~95.000 vacantes en carpintería, electricidad y fontanería; fontanero 22.000–29.000 € brutos/año.\n- Extranjeros: 26,7 % del empleo en construcción en 1T 2026 ([IFEMA/FLC](https://www.ifema.es/construtec/noticias-sector/fundacion-laboral-activa-plan-especifico-para-atraer-trabajadores-regulares)).\n- Tarifas orientativas ([Cronoshare](https://www.cronoshare.com/comunidad/p/sala-prensa/nacional/cronoshare-escasez-fontaneros-electricistas-espana)): fontanero 25–40 €/h, electricista 20–70 €/h, urgencias 60–250 €/h.\n\n**4. Quién lo hace ya**\n- Fundación Laboral de la Construcción: piloto (18-may-2026) de cursos de 30–60 h para regularizados, sin fontanería ni electricidad ([IFEMA](https://www.ifema.es/construtec/noticias-sector/fundacion-laboral-activa-plan-especifico-para-atraer-trabajadores-regulares)).\n- Reclutadores en origen: Rekluta, Talento Grupo Internacional, Grupo Clave (ver arriba). Plataformas: Cronoshare (pago por contacto), Habitissimo (suscripción), IKEA Home Services.\n\n**5. Habilitaciones en Madrid**\n- Baja tensión y gas exigen pertenecer a una empresa instaladora habilitada o tener carné ([Comunidad de Madrid](https://www.comunidad.madrid/industria/examenes-carnes-profesionales)). Para un título no comunitario, lo realista es la acreditación de competencias por experiencia ([sede](https://sede.comunidad.madrid/autorizaciones-licencias-permisos-carnes/acreditacion-competencias-profesionales)) o la homologación de FP. Hay que confirmar si un extranjero residente puede acceder.\n\n**Pendiente:** anexo del BOE; condiciones del permiso de regularización; salarios del convenio de Madrid; Reparalia/Homeserve/Checkatrade; tasas y plazos de visados y arraigo; qué hará el Gobierno PP-Vox con arraigo y catálogo."
+    },
+    {
+      "thread": "cartera",
+      "findings": "## 13 dic 2026 · lo visto esta semana\n- **Macro:** la Fed subió a 4%-4,25% el 9-dic ([Fed](https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm)). S&P −3,2 % y Nasdaq −2,5 % en la semana ([La Nación/AP](https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/)).\n- **BTC/MSTR:** BTC en torno a 48.000 $ (9–10 dic); Strategy con unos 853.000 BTC y MSTR −58 % en el año ([The Block](https://theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894)).\n- **OXY/YPF/IAG:** WTI −8 % en la semana; IAG +3,04 % el viernes ([Demócrata](https://www.democrata.es/en/economy/the-ibex-35-falls-2-18-over-the-week-and-maintains-the-level-of-19-000-points/)). Ojo al lunes: Irán dice que cinco petroleros han tocado minas en Ormuz.\n- **MSFT/AMZN:** Bruselas quiere aplicar la DMA a Azure y AWS (Bloomberg, solo el titular).\n- **Tubos Reunidos:** en concurso, plazo de ofertas por las plantas ampliado; interés de Tosyali ([Demócrata](https://www.democrata.es/en/economy/tubos-reunidos-enters-22-million-in-november-and-fortifies-the-cash-box-to-sustain-production/)).\n- Sin verificar (solo extractos de búsqueda): HSBC sube el precio objetivo de Novo a 300 DKK; BYD estudia una planta de baterías en Brasil. Sin noticias sustantivas de GOOGL, UBER, KO, DPZ, SATS, OHLA, ETH ni DOT."
+    }
+  ],
+  "topic_ideas": [
+    "Hilo «Gobierno Feijóo: qué cambia para ti»: vivienda, IRPF, inmigración y empresa, medida a medida, desde el pacto PP-Vox hasta los Presupuestos de 2027.",
+    "Seguir el precio del petróleo y Ormuz como termómetro de OXY, YPF e IAG a la vez.",
+    "Hilo de IA aplicada a pymes y servicios en España (casos con números), para alimentar las ideas de roll-up y oficios con IA.",
+    "Un apartado mensual «bitcoin y MSTR en el bache»: coste medio de Strategy, deuda y riesgo de ventas forzadas."
+  ]
+}
