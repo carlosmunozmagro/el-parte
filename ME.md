@@ -20,6 +20,10 @@ It should keep getting better at this by watching what I actually read and use.
 **Language:** Spanish (Spain) for everything I read. (Change to English anytime.)
 **Reading time:** about 5–8 minutes on a normal day. Sundays can be longer.
 
+**Ideas:** I want a running notebook of ideas (businesses, things to try). Keep
+building on the ones I like, deeper each time, and now and then go somewhere completely
+different. I'll rate them in the app.
+
 ## Interests (starting point, roughly in order)
 
 1. **Spanish politics.** Government, parties, Congress, laws and the real-world

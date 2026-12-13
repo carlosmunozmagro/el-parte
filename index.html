@@ -101,6 +101,30 @@ details.more[open]>summary::after{content:' ↑'}
 .react button{font:600 12.5px/1 var(--sans);color:var(--muted);background:none;border:0;padding:10px 9px;border-radius:999px;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background .15s,color .15s}
 .react button[aria-pressed="true"]{color:var(--paper);background:var(--accent)}
 
+/* ---------- Ideas ---------- */
+.rate-wrap{margin-top:12px}
+.rate{display:flex;flex-wrap:wrap;gap:5px}
+.rate button{font:600 12.5px/1 var(--sans);color:var(--ink2);background:none;border:1px solid var(--rule);padding:9px 9.5px;border-radius:999px;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background .15s,color .15s,border-color .15s}
+.rate button[aria-pressed="true"]{color:var(--paper);background:var(--accent);border-color:var(--accent)}
+.rate button.nb{border-style:dashed;color:var(--muted)}
+.note-form{display:flex;gap:8px;margin-top:10px}
+.note-form[hidden]{display:none}
+.note-form input{flex:1;min-width:0}
+.my-note{font:italic 15px/1.4 var(--serif);color:var(--ink2);margin-top:8px}
+.my-note b{font:700 10px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-style:normal;margin-right:6px}
+.idea{padding:18px 0;border-bottom:1px solid var(--rule)}
+.idea:last-child{border-bottom:0}
+.idea h3{font-size:21px;line-height:1.25;font-weight:600}
+.idea .pitch{margin-top:6px;font-size:17px}
+.idea .im{font:500 12px/1.4 var(--sans);color:var(--muted);margin-top:8px}
+.idea details{margin-top:6px}
+.idea details>summary{font:600 13px var(--sans);color:var(--accent);cursor:pointer;list-style:none;padding:6px 0;display:inline-block}
+.idea details>summary::-webkit-details-marker{display:none}
+.idea .hist{list-style:none;margin-top:4px;border-left:2px solid var(--rule);padding-left:12px}
+.idea .hist li{font-size:15.5px;line-height:1.45;color:var(--ink2);padding:4px 0}
+.idea .hist time{display:block;font:600 11px var(--sans);color:var(--muted);letter-spacing:.04em}
+.btn.small{padding:10px 14px;font-size:13.5px}
+
 /* ---------- Threads in edition / Ask ---------- */
 .tlist{list-style:none;margin-top:6px}
 .tlist li{padding:14px 0;border-bottom:1px solid var(--rule)}
@@ -188,6 +212,7 @@ input[type=password],input[type=text]{width:100%;font:15px var(--sans);color:var
 
 <main class="wrap">
   <section class="view" id="v-hoy" aria-label="Hoy"></section>
+  <section class="view" id="v-ideas" aria-label="Ideas"></section>
   <section class="view" id="v-hilos" aria-label="Hilos"></section>
   <section class="view" id="v-archivo" aria-label="Archivo"></section>
   <section class="view" id="v-buzon" aria-label="Buzón"></section>
@@ -195,6 +220,7 @@ input[type=password],input[type=text]{width:100%;font:15px var(--sans);color:var
 
 <nav class="tabbar" aria-label="Secciones"><div class="in">
   <a href="#hoy" data-tab="hoy"><svg viewBox="0 0 24 24"><rect x="4" y="3.5" width="16" height="17" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>Hoy</a>
+  <a href="#ideas" data-tab="ideas"><svg viewBox="0 0 24 24"><path d="M9.5 18h5M10.5 21h3"/><path d="M12 3a6 6 0 00-3.7 10.7c.7.6 1.2 1.4 1.2 2.3h5c0-.9.5-1.7 1.2-2.3A6 6 0 0012 3z"/></svg>Ideas</a>
   <a href="#hilos" data-tab="hilos"><svg viewBox="0 0 24 24"><path d="M12 3.5l8.5 4.5-8.5 4.5L3.5 8z"/><path d="M3.5 12.5l8.5 4.5 8.5-4.5"/><path d="M3.5 16.5l8.5 4.5 8.5-4.5" opacity=".55"/></svg>Hilos</a>
   <a href="#archivo" data-tab="archivo"><svg viewBox="0 0 24 24"><rect x="3.5" y="4" width="17" height="5" rx="1.2"/><path d="M5 9v9.5A1.5 1.5 0 006.5 20h11a1.5 1.5 0 001.5-1.5V9M10 13h4"/></svg>Archivo</a>
   <a href="#buzon" data-tab="buzon"><svg viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="M4 7l8 6 8-6"/></svg>Buzón</a>
@@ -346,9 +372,24 @@ const Dwell = {
 };
 
 /* ---------- State ---------- */
-const S = { index:null, threads:null, ed:null, edLatest:null, view:null, loadedAt:0, endSeen:new Set() };
+const S = { index:null, threads:null, ledger:null, ed:null, edLatest:null, view:null, loadedAt:0, endSeen:new Set() };
 const reactions = LS.get("react", {});
 const answers = LS.get("answers", {});
+const ratings = LS.get("ratings", {});
+const notes = LS.get("notes", {});
+const RATE = [["love","Me encanta"],["like","Me gusta"],["meh","No sé"],["no","No"]];
+function ledgerPath() { const l = new URLSearchParams(location.search).get("ledger"); return l && /^[\w./-]+\.json$/.test(l) && !l.includes("..") ? l : "ideas/ledger.json"; }
+async function loadLedger() { if (!S.ledger) { try { S.ledger = await getJSON(ledgerPath()); } catch { S.ledger = {lines:[], ideas:[]}; } } return S.ledger; }
+const lineName = l => (S.ledger?.lines || []).find(x => x.id === l)?.title || l;
+const ratingOf = id => id in ratings ? ratings[id] : ((S.ledger?.ideas || []).find(x => x.id === id)?.rating || "");
+function rateHTML(id) {
+  const r = ratingOf(id), n = notes[id];
+  return `<div class="rate-wrap" data-idea="${esc(id)}">
+    <div class="rate" role="group" aria-label="¿Qué te parece esta idea?">${RATE.map(([v, l]) => `<button data-v="${v}" aria-pressed="${r === v}">${l}</button>`).join("")}<button class="nb" data-note>+ Nota</button></div>
+    <form class="note-form" hidden><input type="text" placeholder="Un matiz para mañana…" aria-label="Nota sobre la idea" value="${esc(n || "")}"><button class="btn small" type="submit">Guardar</button></form>
+    ${n ? `<p class="my-note"><b>Tu nota</b>${esc(n)}</p>` : ""}
+  </div>`;
+}
 const KIND = {analysis:"Análisis", idea:"Idea", deep:"A fondo"};
 
 /* ---------- Hoy ---------- */
@@ -363,19 +404,19 @@ function itemHTML(it) {
   const r = reactions[it.id] || "";
   const srcs = (it.sources || []).map(s => `<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener" data-src>${esc(s.name || host(s.url))}</a>`).join("<span>·</span>");
   return `<article class="item" data-id="${esc(it.id)}">
-    ${it.kind && KIND[it.kind] ? `<div class="kind">${KIND[it.kind]}</div>` : ""}
+    ${it.kind === "idea" ? `<div class="kind">${it.mode === "explore" ? "Idea · salto" : "Idea"}${it.line ? " · " + esc(lineName(it.line)) : ""}</div>` : it.kind && KIND[it.kind] ? `<div class="kind">${KIND[it.kind]}</div>` : ""}
     <h3>${esc(it.title)}</h3>
     <p class="sum">${inline(esc(it.summary))}</p>
     ${it.why ? `<p class="why"><b>Por qué te importa</b>${inline(esc(it.why))}</p>` : ""}
     ${it.body ? `<details class="more"><summary>Leer más</summary><div class="md">${md(it.body)}</div></details>` : ""}
-    <div class="foot">
+    ${it.kind === "idea" ? `<div class="foot"><div class="srcs">${srcs}</div></div>${rateHTML(it.idea && it.idea !== "new" ? it.idea : it.id)}` : `<div class="foot">
       <div class="srcs">${srcs}</div>
       <div class="react" role="group" aria-label="Tu reacción">
         <button data-r="up" aria-pressed="${r === "up"}">Útil</button>
         <button data-r="down" aria-pressed="${r === "down"}">Menos</button>
         <button data-r="more" aria-pressed="${r === "more"}">A fondo</button>
       </div>
-    </div>
+    </div>`}
   </article>`;
 }
 function editionHTML(ed, isLatest) {
@@ -413,7 +454,8 @@ function editionHTML(ed, isLatest) {
 async function showEdition(date) {
   const v = $("#v-hoy");
   try {
-    if (!S.index) S.index = await getJSON("editions/index.json");
+    const [idx] = await Promise.all([S.index || getJSON("editions/index.json"), loadLedger()]);
+    S.index = idx;
     const params = new URLSearchParams(location.search);
     const src = params.get("src");
     const list = S.index.editions || [];
@@ -444,6 +486,32 @@ async function showEdition(date) {
     done(0);
   }
   function done(n) { document.body.dataset.items = n; document.body.dataset.ready = "1"; }
+}
+
+/* ---------- Ideas ---------- */
+async function showIdeas() {
+  const v = $("#v-ideas");
+  const L = await loadLedger();
+  const ideas = [...(L.ideas || [])].sort((a, b) => (b.updated || "").localeCompare(a.updated || ""));
+  const group = i => {
+    const r = ratingOf(i.id);
+    if (r === "no" || i.status === "descartada" || i.status === "aparcada") return "rest";
+    if (r === "love" || r === "like" || i.status === "creciendo") return "grow";
+    if (r === "meh") return "maybe";
+    return "new";
+  };
+  const G = [["new", "Nuevas · sin puntuar"], ["grow", "Creciendo"], ["maybe", "Sin decidir"], ["rest", "Aparcadas"]];
+  const card = i => `<article class="idea" data-id="${esc(i.id)}">
+      <h3>${esc(i.title)}</h3>
+      ${i.pitch ? `<p class="pitch">${inline(esc(i.pitch))}</p>` : ""}
+      <p class="im">${[i.mode === "explore" ? "Salto" : "", i.line ? esc(lineName(i.line)) : "", i.first_seen ? "desde " + esc(dShort(i.first_seen)) : "", i.log?.length > 1 ? i.log.length + " avances" : ""].filter(Boolean).join(" · ")}</p>
+      ${i.log?.length ? `<details><summary>Evolución ↓</summary><ul class="hist">${[...i.log].reverse().map(h => `<li><time>${esc(dShort(h.d))}</time>${inline(esc(h.t))}</li>`).join("")}</ul></details>` : ""}
+      ${rateHTML(i.id)}
+    </article>`;
+  const n = ideas.length, grow = ideas.filter(i => group(i) === "grow").length;
+  v.innerHTML = `<header class="page-h"><div class="kicker">El Parte</div><h1>Ideas</h1><p>${n ? `${n} ${n === 1 ? "idea" : "ideas"}${grow ? ` · ${grow} creciendo` : ""}. ` : ""}Lo que te gusta se desarrolla al día siguiente; lo que no, se aparca.</p></header>` +
+    (n ? G.map(([k, t]) => { const xs = ideas.filter(i => group(i) === k); return xs.length ? `<section class="sec"><h2 class="kicker rule">${t}</h2>${xs.map(card).join("")}</section>` : ""; }).join("")
+       : `<p class="empty">Aún no hay ideas. La mesa de ideas propone las primeras esta noche; aparecerán aquí y en la edición, y podrás puntuarlas.</p>`);
 }
 
 /* ---------- Hilos ---------- */
@@ -487,16 +555,29 @@ function showMailbox() {
     <div class="row"><button class="btn" type="submit">Enviar al editor</button><span class="hint">${t ? "Se envía directamente." : "Se abrirá GitHub para enviarlo."}</span></div>
   </form>
   <section class="block"><h2 class="kicker rule">Tus mensajes</h2><ul class="msgs" id="msgs"><li class="hint">Cargando…</li></ul></section>
+  <section class="block" id="props-wrap" hidden><h2 class="kicker rule">Propuestas para ti</h2><ul class="msgs" id="props"></ul></section>
+  <section class="block"><h2 class="kicker rule">Novedades</h2><div class="md" id="news"><p class="hint">Cargando…</p></div></section>
   <section class="block"><h2 class="kicker rule">Lo que el editor sabe de ti</h2><div class="md" id="reader"><p class="hint">Cargando…</p></div></section>
   <section class="block"><h2 class="kicker rule">Conexión</h2><div id="conn"></div></section>
   <section class="block"><h2 class="kicker rule">Cómo funciona</h2><div class="md">
-    <p>Cada noche, sobre las 2:15, <strong>el reportero</strong> lee el mundo y deja sus candidatos sobre la mesa. Sobre las 4:45 <strong>el editor</strong> los juzga: tira lo repetido, lo flojo y lo que no te aporta, y publica la edición.</p>
-    <p>El editor aprende de cómo usas El Parte: qué lees y cuánto rato, qué abres, qué marcas como <em>Útil</em>, <em>Menos</em> o <em>A fondo</em>, y lo que le escribes aquí. Con eso reescribe las instrucciones del reportero y, una vez por semana, puede mejorar la propia app.</p>
+    <p>Cada noche, sobre las 2:15, <strong>el reportero</strong> reparte la lectura entre varios ayudantes, uno por tema, dirige la mesa de ideas y deja los candidatos sobre la mesa. Sobre las 4:45 <strong>el editor</strong> los juzga: tira lo repetido, lo flojo y lo que no te aporta, y publica la edición.</p>
+    <p>El editor aprende de cómo usas El Parte: qué lees y cuánto rato, qué abres, qué marcas como <em>Útil</em>, <em>Menos</em> o <em>A fondo</em>, cómo puntúas las ideas y lo que le escribes aquí. Con eso entrena al reportero y a la mesa de ideas.</p>
+    <p>Los sábados, <strong>el arquitecto</strong> mira la semana entera y mejora la app y la forma de trabajar del equipo. Ningún agente edita sus propias instrucciones; todos los cambios aparecen en <em>Novedades</em>.</p>
     <p>Todo vive en GitHub: <a href="https://github.com/${OWNER}/${REPO}">${OWNER}/${REPO}</a>. Tus intereses están en <a href="https://github.com/${OWNER}/${REPO}/blob/main/ME.md">ME.md</a>: edítalo cuando quieras.</p>
   </div></section>`;
   renderConn();
   getText("memory/reader.md").then(t => $("#reader").innerHTML = md(t.replace(/^\s*#\s[^\n]*\n/, ""))).catch(() => $("#reader").innerHTML = `<p class="hint">No disponible.</p>`);
+  getText("CHANGELOG.md").then(t => {
+    const body = t.replace(/^\s*#\s[^\n]*\n/, "");
+    const parts = body.split(/\n(?=## )/).filter(x => x.trim()).slice(0, 2);
+    $("#news").innerHTML = md(parts.join("\n\n"));
+  }).catch(() => $("#news").innerHTML = `<p class="hint">No disponible.</p>`);
   loadMsgs();
+  GHT.api(`/issues?labels=propuesta&state=open&per_page=5`).then(list => {
+    if (!list.length) return;
+    $("#props").innerHTML = list.map(i => `<li><a href="${esc(i.html_url)}" target="_blank" rel="noopener"><div class="t">${esc(i.title)}</div><div class="s">Del arquitecto · ${esc(dRel(i.created_at))} · respóndele en GitHub</div></a></li>`).join("");
+    $("#props-wrap").hidden = false;
+  }).catch(() => {});
   $("#mail").addEventListener("submit", sendMail);
 }
 function renderConn() {
@@ -568,6 +649,18 @@ document.addEventListener("click", e => {
     if (now && n < 3) { LS.set("reactToasts", n + 1); toast(now === "more" ? "Anotado: el reportero lo investigará a fondo esta noche." : GHT.token() ? "Anotado. El editor lo tendrá en cuenta esta noche." : "Anotado en este móvil. Conecta GitHub en el Buzón para que llegue al editor."); }
     return;
   }
+  const rv = e.target.closest(".rate button[data-v]");
+  if (rv) {
+    const id = rv.closest(".rate-wrap").dataset.idea, v = rv.dataset.v;
+    const now = ratingOf(id) === v ? "" : v;
+    ratings[id] = now; LS.set("ratings", ratings);
+    $$(`.rate-wrap[data-idea="${CSS.escape(id)}"] .rate button[data-v]`).forEach(b => b.setAttribute("aria-pressed", String(b.dataset.v === now)));
+    Sig.add(now ? "rate" : "clear", now ? {id, v:now} : {id});
+    if (now) toast(now === "love" ? "Anotado: mañana la desarrollamos más." : now === "no" ? "Anotado: la aparcamos." : now === "meh" ? "Anotado: probaremos otro ángulo." : "Anotado: seguiremos por esta línea.");
+    return;
+  }
+  const nb = e.target.closest("[data-note]");
+  if (nb) { const f = $(".note-form", nb.closest(".rate-wrap")); f.hidden = !f.hidden; if (!f.hidden) $("input", f).focus(); return; }
   const src = e.target.closest("a[data-src]");
   if (src) { Sig.add("src", {id:src.closest(".item")?.dataset.id, url:src.href}); return; }
   const op = e.target.closest(".opts button");
@@ -578,7 +671,18 @@ document.addEventListener("click", e => {
     Sig.add("answer", {id, v}); toast("Gracias. El editor lo verá esta noche.");
     return;
   }
-  if (e.target.id === "nameplate") { S.index = null; S.threads = null; route(true); }
+  if (e.target.id === "nameplate") { S.index = null; S.threads = null; S.ledger = null; route(true); }
+});
+document.addEventListener("submit", e => {
+  const f = e.target.closest(".note-form"); if (!f) return;
+  e.preventDefault();
+  const wrap = f.closest(".rate-wrap"), id = wrap.dataset.idea, text = $("input", f).value.trim();
+  if (text) { notes[id] = text; Sig.add("note", {id, text}); } else { delete notes[id]; }
+  LS.set("notes", notes);
+  f.hidden = true;
+  let p = $(".my-note", wrap);
+  if (text) { if (!p) { p = document.createElement("p"); p.className = "my-note"; wrap.appendChild(p); } p.innerHTML = `<b>Tu nota</b>${esc(text)}`; } else p?.remove();
+  if (text) toast("Nota guardada para el equipo de esta noche.");
 });
 document.addEventListener("toggle", e => {
   if (e.target.matches?.("details.more") && e.target.open) Sig.add("expand", {id:e.target.closest(".item")?.dataset.id});
@@ -588,7 +692,7 @@ document.addEventListener("toggle", e => {
 function route(force) {
   const h = decodeURIComponent(location.hash.slice(1)) || "hoy";
   const [v, arg] = h.split("/");
-  const view = {hoy:"hoy", ed:"hoy", hilos:"hilos", archivo:"archivo", buzon:"buzon"}[v] || "hoy";
+  const view = {hoy:"hoy", ed:"hoy", ideas:"ideas", hilos:"hilos", archivo:"archivo", buzon:"buzon"}[v] || "hoy";
   const tab = v === "ed" ? "archivo" : view;
   if (S.view === "hoy" && view !== "hoy") Dwell.pause();
   $$(".view").forEach(x => x.classList.toggle("on", x.id === "v-" + view));
@@ -596,6 +700,7 @@ function route(force) {
   if (S.view !== h) Sig.add("tab", {v:h});
   S.view = view;
   if (view === "hoy") { if (force !== false) scrollTo(0, 0); return showEdition(v === "ed" ? arg : null); }
+  if (view === "ideas") return showIdeas();
   if (view === "hilos") return showThreads(arg);
   if (view === "archivo") return showArchive();
   return showMailbox();
@@ -607,7 +712,7 @@ function onHide() { if (S.view === "hoy") Dwell.pause(); Sig.flush(true); }
 document.addEventListener("visibilitychange", () => {
   if (document.visibilityState === "hidden") onHide();
   else {
-    if (Date.now() - S.loadedAt > 30 * 60 * 1000) { S.index = null; S.threads = null; S.loadedAt = Date.now(); route(false); Sig.add("open", {ed:S.ed?.date}); }
+    if (Date.now() - S.loadedAt > 30 * 60 * 1000) { S.index = null; S.threads = null; S.ledger = null; S.loadedAt = Date.now(); route(false); Sig.add("open", {ed:S.ed?.date}); }
     else if (S.view === "hoy") Dwell.observe($$("#v-hoy .item"));
   }
 });

@@ -4,6 +4,7 @@
  *   node tools/check.js                 validate all data + render the latest edition
  *   node tools/check.js --shot out.png  also save a full-page screenshot there
  *   node tools/check.js --src tools/fixture.json   render a specific edition file
+ *   node tools/check.js --src tools/fixture.json --ledger tools/fixture-ledger.json
  *   node tools/check.js --no-render     data checks only
  * Exit code 1 means: don't push.
  */
@@ -91,6 +92,25 @@ for (const f of fs.existsSync(deskDir) ? fs.readdirSync(deskDir).filter(f => f.e
   d.candidates.forEach((c, i) => checkItem(c, `${p} #${i + 1}`, ids));
 }
 
+const ledger = readJSON("ideas/ledger.json");
+const ideaIds = new Set();
+if (ledger) {
+  if (!Array.isArray(ledger.ideas)) errors.push(`ideas/ledger.json: needs an "ideas" array`);
+  else ledger.ideas.forEach((i, n) => {
+    if (!i.id || !i.title) errors.push(`ideas/ledger.json: idea ${n} needs id and title`);
+    if (ideaIds.has(i.id)) errors.push(`ideas/ledger.json: duplicate id ${i.id}`);
+    ideaIds.add(i.id);
+    if (i.rating && !["love", "like", "meh", "no"].includes(i.rating)) errors.push(`ideas/ledger.json: ${i.id} has an unknown rating "${i.rating}"`);
+    if (i.parent && !ledger.ideas.some(x => x.id === i.parent)) warns.push(`ideas/ledger.json: ${i.id} has parent ${i.parent}, which isn't in the ledger`);
+  });
+  if (ledger.lines !== undefined && !Array.isArray(ledger.lines)) errors.push(`ideas/ledger.json: "lines" must be an array`);
+}
+for (const f of edFiles) {
+  const ed = (() => { try { return JSON.parse(fs.readFileSync(path.join(root, "editions", f), "utf8")); } catch { return null; } })();
+  for (const s of ed?.sections || []) for (const it of s.items || [])
+    if (it.kind === "idea" && (!it.idea || !ideaIds.has(it.idea))) errors.push(`editions/${f}: idea item ${it.id} needs "idea" set to an id that exists in ideas/ledger.json`);
+}
+
 const th = readJSON("threads/index.json");
 if (th) {
   if (!Array.isArray(th.threads)) errors.push(`threads/index.json: needs a "threads" array`);
@@ -130,7 +150,10 @@ async function render() {
   page.on("console", m => { if (m.type() === "error" && local(m.location().url) && !/Failed to load resource/.test(m.text())) errors.push(`app console: ${m.text()}`); });
   page.on("response", r => { if (local(r.url()) && r.status() >= 400) errors.push(`app: ${r.status()} for ${r.url().replace(base, "")}`); });
   try {
-    await page.goto(base + (src ? `?src=${encodeURIComponent(src)}` : ""), { waitUntil: "domcontentloaded" });
+    const q = new URLSearchParams();
+    if (src) q.set("src", src);
+    if (opt("--ledger")) q.set("ledger", opt("--ledger"));
+    await page.goto(base + (q.toString() ? "?" + q : ""), { waitUntil: "domcontentloaded" });
     await page.waitForSelector("body[data-ready]", { timeout: 15000 });
     const shown = Number(await page.getAttribute("body", "data-items"));
     const expected = src || latest ? latestN : 0;
@@ -138,7 +161,7 @@ async function render() {
     await page.waitForTimeout(400);
     const shot = opt("--shot");
     if (shot) await page.screenshot({ path: shot, fullPage: true });
-    for (const h of ["#hilos", "#archivo", "#buzon"]) { await page.evaluate(x => location.hash = x, h); await page.waitForTimeout(300); }
+    for (const h of ["#ideas", "#hilos", "#archivo", "#buzon"]) { await page.evaluate(x => location.hash = x, h); await page.waitForTimeout(300); }
     if (th?.threads?.[0]) { await page.evaluate(x => location.hash = x, "#hilos/" + th.threads[0].id); await page.waitForTimeout(300); }
   } catch (e) { errors.push(`app: ${e.message.split("\n")[0]}`); }
   await browser.close(); server.close();

@@ -8,23 +8,139 @@
   ],
   "editor_note": "Ejemplo de nota del editor: aquí te contaría qué ha cambiado en El Parte y por qué, por ejemplo «he acortado Geopolítica porque casi nunca la abres».",
   "pulse": [
-    {"label": "IBEX 35", "value": "00.000", "change": "+0,0%", "asof": "Cifras de ejemplo", "source": "https://example.com/"},
-    {"label": "S&P 500", "value": "0.000", "change": "−0,0%"},
-    {"label": "Bitcoin", "value": "00.000 $", "change": "+0,0%"},
-    {"label": "EUR/USD", "value": "1,0000"}
+    {
+      "label": "IBEX 35",
+      "value": "00.000",
+      "change": "+0,0%",
+      "asof": "Cifras de ejemplo",
+      "source": "https://example.com/"
+    },
+    {
+      "label": "S&P 500",
+      "value": "0.000",
+      "change": "−0,0%"
+    },
+    {
+      "label": "Bitcoin",
+      "value": "00.000 $",
+      "change": "+0,0%"
+    },
+    {
+      "label": "EUR/USD",
+      "value": "1,0000"
+    }
   ],
   "sections": [
-    {"id": "espana", "title": "España", "items": [
-      {"id": "fixture-espana-1", "title": "Ejemplo de titular de política española, concreto y sin clickbait, de dos líneas", "summary": "Aquí iría el resumen: qué ha pasado, quién, con qué cifras y cuándo. Dos a cuatro frases, con los hechos primero y las posturas de las dos partes cuando sea política.", "why": "Una frase sobre por qué te importa a ti: tu cartera, tu proyecto, Madrid o tu curiosidad.", "sources": [{"name": "Fuente A", "url": "https://example.com/a"}, {"name": "Fuente B", "url": "https://example.com/b"}], "tags": ["ejemplo"]},
-      {"id": "fixture-espana-2", "title": "Segunda pieza de ejemplo, más corta", "summary": "Un resumen breve de ejemplo.", "sources": [{"name": "Fuente C", "url": "https://example.com/c"}]}
-    ]},
-    {"id": "mercados", "title": "Mercados y bitcoin", "items": [
-      {"id": "fixture-mercados-1", "kind": "analysis", "title": "Ejemplo de análisis con «Leer más»", "summary": "Las piezas largas muestran primero el resumen y esconden el resto detrás de «Leer más».", "why": "Así no pierdes tiempo si no te interesa, y el editor sabe qué abres.", "body": "## Ejemplo de cuerpo\n\nTexto en **Markdown** con una lista:\n\n- Primer punto con un [enlace](https://example.com/)\n- Segundo punto\n\n| Columna | Valor |\n|---|---|\n| A | 1 |\n| B | 2 |", "sources": [{"name": "Fuente D", "url": "https://example.com/d"}]}
-    ]},
-    {"id": "negocios", "title": "Negocios e ideas", "items": [
-      {"id": "fixture-negocios-1", "kind": "idea", "title": "Ejemplo de idea de negocio", "summary": "Una oportunidad concreta: qué es, por qué ahora y quién lo hace ya.", "why": "Encaja con lo que te interesa: oficios, IA, servicios anticuados.", "sources": [{"name": "Fuente E", "url": "https://example.com/e"}]}
-    ]}
+    {
+      "id": "espana",
+      "title": "España",
+      "items": [
+        {
+          "id": "fixture-espana-1",
+          "title": "Ejemplo de titular de política española, concreto y sin clickbait, de dos líneas",
+          "summary": "Aquí iría el resumen: qué ha pasado, quién, con qué cifras y cuándo. Dos a cuatro frases, con los hechos primero y las posturas de las dos partes cuando sea política.",
+          "why": "Una frase sobre por qué te importa a ti: tu cartera, tu proyecto, Madrid o tu curiosidad.",
+          "sources": [
+            {
+              "name": "Fuente A",
+              "url": "https://example.com/a"
+            },
+            {
+              "name": "Fuente B",
+              "url": "https://example.com/b"
+            }
+          ],
+          "tags": [
+            "ejemplo"
+          ]
+        },
+        {
+          "id": "fixture-espana-2",
+          "title": "Segunda pieza de ejemplo, más corta",
+          "summary": "Un resumen breve de ejemplo.",
+          "sources": [
+            {
+              "name": "Fuente C",
+              "url": "https://example.com/c"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mercados",
+      "title": "Mercados y bitcoin",
+      "items": [
+        {
+          "id": "fixture-mercados-1",
+          "kind": "analysis",
+          "title": "Ejemplo de análisis con «Leer más»",
+          "summary": "Las piezas largas muestran primero el resumen y esconden el resto detrás de «Leer más».",
+          "why": "Así no pierdes tiempo si no te interesa, y el editor sabe qué abres.",
+          "body": "## Ejemplo de cuerpo\n\nTexto en **Markdown** con una lista:\n\n- Primer punto con un [enlace](https://example.com/)\n- Segundo punto\n\n| Columna | Valor |\n|---|---|\n| A | 1 |\n| B | 2 |",
+          "sources": [
+            {
+              "name": "Fuente D",
+              "url": "https://example.com/d"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "negocios",
+      "title": "Ideas",
+      "items": [
+        {
+          "id": "fixture-ideas-1",
+          "kind": "idea",
+          "idea": "idea-0001",
+          "mode": "build",
+          "line": "oficios",
+          "title": "Ejemplo de idea que crece: siguiente paso concreto",
+          "summary": "Una idea que ya te gustó, llevada un paso más allá: números, quién lo hace ya y cómo probarla este mes.",
+          "why": "La marcaste como «Me encanta», así que hoy llega con más detalle.",
+          "body": "## Detalle de ejemplo\n\n- Quién paga y cuánto\n- Competidores\n- Primer paso barato\n- Riesgo principal",
+          "sources": [
+            {
+              "name": "Fuente E",
+              "url": "https://example.com/e"
+            }
+          ]
+        },
+        {
+          "id": "fixture-ideas-2",
+          "kind": "idea",
+          "idea": "idea-0002",
+          "mode": "explore",
+          "line": "salud",
+          "title": "Ejemplo de salto: una idea completamente distinta",
+          "summary": "De vez en cuando, algo de un sector que no has mirado nunca.",
+          "why": "Para descubrir líneas nuevas.",
+          "sources": [
+            {
+              "name": "Fuente F",
+              "url": "https://example.com/f"
+            }
+          ]
+        }
+      ]
+    }
   ],
-  "threads": [{"id": "oficios-madrid", "title": "Oficios en Madrid: falta de mano de obra", "update": "Ejemplo: aquí aparecería lo nuevo del hilo esta semana."}],
-  "ask": {"id": "fixture-q1", "q": "Ejemplo de pregunta del editor: ¿quieres más mercados o más política?", "options": ["Más mercados", "Más política", "Así está bien"]}
+  "threads": [
+    {
+      "id": "oficios-madrid",
+      "title": "Oficios en Madrid: falta de mano de obra",
+      "update": "Ejemplo: aquí aparecería lo nuevo del hilo esta semana."
+    }
+  ],
+  "ask": {
+    "id": "fixture-q1",
+    "q": "Ejemplo de pregunta del editor: ¿quieres más mercados o más política?",
+    "options": [
+      "Más mercados",
+      "Más política",
+      "Así está bien"
+    ]
+  }
 }

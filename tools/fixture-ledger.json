@@ -1,0 +1,78 @@
+{
+  "lines": [
+    {
+      "id": "oficios",
+      "title": "Oficios y mano de obra",
+      "status": "activa"
+    },
+    {
+      "id": "salud",
+      "title": "Salud y cuidados",
+      "status": "activa"
+    }
+  ],
+  "ideas": [
+    {
+      "id": "idea-0001",
+      "title": "Ejemplo: idea que va creciendo",
+      "pitch": "Ejemplo de pitch en una o dos frases: qué es y por qué ahora.",
+      "line": "oficios",
+      "mode": "build",
+      "parent": null,
+      "status": "creciendo",
+      "rating": "love",
+      "first_seen": "2026-12-10",
+      "updated": "2026-12-13",
+      "log": [
+        {
+          "d": "2026-12-10",
+          "t": "Propuesta inicial (ejemplo)."
+        },
+        {
+          "d": "2026-12-12",
+          "t": "Añadidos competidores y precios (ejemplo)."
+        },
+        {
+          "d": "2026-12-13",
+          "t": "Primer paso barato para probarla (ejemplo)."
+        }
+      ]
+    },
+    {
+      "id": "idea-0002",
+      "title": "Ejemplo: salto a otro sector",
+      "pitch": "Una idea de un sector distinto (ejemplo).",
+      "line": "salud",
+      "mode": "explore",
+      "parent": null,
+      "status": "nueva",
+      "rating": null,
+      "first_seen": "2026-12-13",
+      "updated": "2026-12-13",
+      "log": [
+        {
+          "d": "2026-12-13",
+          "t": "Propuesta (ejemplo)."
+        }
+      ]
+    },
+    {
+      "id": "idea-0003",
+      "title": "Ejemplo: idea aparcada",
+      "pitch": "Una idea que marcaste con «No» (ejemplo).",
+      "line": "oficios",
+      "mode": "build",
+      "parent": "idea-0001",
+      "status": "descartada",
+      "rating": "no",
+      "first_seen": "2026-12-11",
+      "updated": "2026-12-11",
+      "log": [
+        {
+          "d": "2026-12-11",
+          "t": "Propuesta (ejemplo)."
+        }
+      ]
+    }
+  ]
+}
