@@ -889,7 +889,7 @@ function readingWindow() {
 /* ---------- Redacción: how El Parte is made ---------- */
 const NC = {node:"#1F2536", line:"#39425A", ink:"#E8EAF0", mute:"#9AA3B8", opus:"#E0782A", sonnet:"#4F97DB"};
 const modelColor = m => /sonnet/i.test(m || "") ? NC.sonnet : NC.opus;
-const SEC_ES = {espana:"España", mercados:"Mercados", ia:"IA", negocios:"Negocios", mundo:"Mundo", actualidad:"Actualidad", ideas:"Ideas", geopolitica:"Geopolítica", cripto:"Cripto", bitcoin:"Bitcoin"};
+const SEC_ES = {espana:"España", espana_general:"España (general)", politica:"Política", mercados:"Mercados", cartera:"Cartera", ia:"IA", negocios:"Negocios", mundo:"Mundo", actualidad:"Actualidad", oficios:"Oficios", ideas:"Ideas", geopolitica:"Geopolítica", cripto:"Cripto", bitcoin:"Bitcoin"};
 const reduceMotion = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
 function qfile(k) { const l = new URLSearchParams(location.search).get(k); return l && /^[\w./-]+\.json$/.test(l) && !l.includes("..") ? l : null; }
 const edItems = ed => (ed?.sections || []).flatMap(s => s.items || []);
@@ -945,10 +945,11 @@ function nightSVG(ctx, live) {
   const beats = teamBeats(team, desk), items = edItems(ed), cands = desk?.candidates?.length;
   const sonnet = beats.filter(b => /sonnet/i.test(b.model)), other = beats.filter(b => !/sonnet/i.test(b.model));
   const rows = [];
-  for (const grp of [sonnet, other]) for (let i = 0; i < grp.length; i += 3) rows.push(grp.slice(i, i + 3));
+  const per = Math.max(0, ...beats.map(b => String(b.name).length)) > 9 ? 2 : 3;
+  for (const grp of [sonnet, other]) for (let i = 0; i < grp.length; i += per) rows.push(grp.slice(i, i + per));
   const chipW = 102, chipH = 30, gx = 8, rowH = 40, gridTop = 88, wy = 36;
   const chips = [];
-  rows.forEach((r, ri) => { const w = r.length === 1 ? 150 : chipW, tw = r.length * w + (r.length - 1) * gx, x0 = cx - tw / 2; r.forEach((b, i) => chips.push({...b, w, x:x0 + i * (w + gx), y:gridTop + ri * rowH})); });
+  rows.forEach((r, ri) => { const w = r.length === 1 ? 160 : per === 2 ? 156 : chipW, tw = r.length * w + (r.length - 1) * gx, x0 = cx - tw / 2; r.forEach((b, i) => chips.push({...b, w, x:x0 + i * (w + gx), y:gridTop + ri * rowH})); });
   const gridBot = gridTop + Math.max(1, rows.length) * rowH - (rowH - chipH);
   const yR = gridBot + 58, yD = yR + 68, yE = yD + 68, yP = yE + 68, yT = yP + 64, yA = yT + 92, H = yA + 36;
   const motion = !reduceMotion();
