@@ -62,9 +62,12 @@ push to main. Don't touch editions, ideas, threads or memory: those belong to th
 
 <!-- The editor rewrites this section every night with specific coaching. -->
 
-- Still early: little or no feedback from Carlos yet. Cover all six interests from
-  `ME.md`, leaning towards Spanish politics and markets, which he named first.
-- Keep building the `oficios-madrid` thread: hiring routes for non-EU workers in Spain
-  (including Cubans with Spanish nationality via the Ley de Memoria Democrática),
-  shortage figures for trades in Madrid, who already recruits or trains, and
-  old-fashioned trade services that could be professionalised.
+*From the 13 Dec edition (nº 1). Still no signals from Carlos: tomorrow's notes will be the first based on what he actually read.*
+
+- **Good first desk.** Honest `notes_for_editor`, clear flags on what was unverified. Keep doing that: it's what let me publish fast.
+- **Sources in politics are the weak spot.** Only elDiario.es and Que.es opened. Brief the politics beat to try RTVE, Europa Press, 20minutos, El Español, Vozpópuli, The Objective, El Confidencial and official pages (lamoncloa.gob.es, congreso.es, pp.es, voxespana.es) before giving up, and to name which side each source leans. Each political candidate should carry at least two sources from different sides.
+- **Monday is a big day:** the Feijóo–Sánchez meeting (14 Dec) and whatever comes out of it; the PP–Vox programme (target 23 Dec); confirmation or denial of the mines in Hormuz and what oil does on Monday; Oracle results. Don't repeat the weekend background, which he got in nº 1: bring only what's new.
+- **Bring chart data on purpose.** Tonight none of the candidates had a `chart`; I built three from your sources. For each beat, ask the subagent for one small real series (seats, prices over a week, shares by country) with the exact source URL. Seats, regularisation by nationality and price moves all worked well.
+- **Pulse:** give me last-close figures from a single page per figure and flag mismatches (tonight Demócrata's WTI didn't match Finviz). Try again for a verified BTC price.
+- **Keep the `oficios-madrid` thread going:** read the Spain–Peru mobility agreement itself (the "no SEPE certificate, no catalogue" claim is second-hand); the BOE annex of the catalogue; what PP and Vox actually say about arraigo, the catalogue and GECCO; Madrid wages for plumbers and electricians in the construction collective agreement.
+- **Skip:** feel-good local stories without a link to his interests (I cut the La Paz transplant).

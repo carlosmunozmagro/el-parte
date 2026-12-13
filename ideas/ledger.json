@@ -1,1 +1,164 @@
-{"lines": [], "ideas": []}
+{
+ "lines": [
+  {
+   "id": "oficios",
+   "title": "Oficios y mano de obra",
+   "status": "activa"
+  },
+  {
+   "id": "rollup-ia",
+   "title": "Comprar negocios tradicionales y modernizarlos con IA",
+   "status": "activa"
+  }
+ ],
+ "ideas": [
+  {
+   "id": "idea-0001",
+   "title": "Puente Lima–Madrid: oficiales de obra con contrato firmado",
+   "pitch": "Una agencia pequeña que busca albañiles, encofradores, soldadores y electricistas con experiencia en Perú y los coloca en pymes constructoras de Madrid mediante contratación en origen. Según El Confidencial (citado por Primicias), el convenio de movilidad España-Perú permite saltarse el certificado del SEPE y el catálogo de difícil cobertura. Paga la constructora, con una comisión por contratación que sale bien; tu amigo lleva la operación y tú la parte comercial y los procesos con IA.",
+   "line": "oficios",
+   "mode": "build",
+   "parent": null,
+   "status": "nueva",
+   "rating": null,
+   "first_seen": "2026-12-13",
+   "updated": "2026-12-13",
+   "log": [
+    {
+     "d": "2026-12-13",
+     "t": "Propuesta en la edición nº 1 (2026-12-13-ideas-1). Sin valorar aún."
+    }
+   ],
+   "sources": [
+    {
+     "name": "Vozpópuli: las constructoras proponen traer trabajadores de sus filiales en Latinoamérica",
+     "url": "https://www.vozpopuli.com/economia/empleo/las-constructoras-tambien-proponen-traer-a-espana-trabajadores-de-sus-filiales-en-latinoamericana.html"
+    },
+    {
+     "name": "Primicias: reclutamiento de mecánicos peruanos para España",
+     "url": "https://www.primicias.ec/internacional/mecanicos-peru-espana-migracion-trabajo-111733/"
+    },
+    {
+     "name": "Que.es: Perú, mercado de referencia para la contratación en origen",
+     "url": "https://www.que.es/2025/04/11/peru-toma-fuerza-como-mercado-de-referencia-para-la-contratacion-en-origen/"
+    },
+    {
+     "name": "La Moncloa: Orden GECCO 2026",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Paginas/2025/301225-contratacion-extranjeros-origen.aspx"
+    },
+    {
+     "name": "BOE 02/12/2026: Catálogo de difícil cobertura 4T",
+     "url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25347.pdf"
+    },
+    {
+     "name": "Infobae: salarios de fontaneros, electricistas y obreros",
+     "url": "https://www.infobae.com/espana/2026/03/26/la-falta-de-mano-de-obra-cualificada-en-la-construccion-coloca-a-fontaneros-electricistas-y-albaniles-por-encima-de-la-media-de-salarios-en-espana/"
+    },
+    {
+     "name": "Leonar: cuánto cobran las agencias de selección",
+     "url": "https://www.leonar.app/es/blog/how-much-do-recruitment-agencies-charge/"
+    }
+   ]
+  },
+  {
+   "id": "idea-0002",
+   "title": "Fontanero de confianza para caseros, a precio cerrado",
+   "pitch": "Un servicio de reparaciones en Madrid con catálogo de precios cerrados (cambiar un grifo, desatascar, cambiar el termo, un enchufe) y una cuota mensual para caseros con 1–10 pisos y para administradores de fincas. El cliente manda una foto o un vídeo por WhatsApp, la IA hace el diagnóstico y el presupuesto, y va un técnico con el precio ya cerrado. Profesionaliza lo que hoy son llamadas a urgencias y facturas sorpresa.",
+   "line": "oficios",
+   "mode": "build",
+   "parent": null,
+   "status": "nueva",
+   "rating": null,
+   "first_seen": "2026-12-13",
+   "updated": "2026-12-13",
+   "log": [
+    {
+     "d": "2026-12-13",
+     "t": "Propuesta en la edición nº 1 (2026-12-13-ideas-3). Sin valorar aún."
+    }
+   ],
+   "sources": [
+    {
+     "name": "Cronoshare: cuánto cuesta un fontanero en Madrid",
+     "url": "https://www.cronoshare.com/blog/cuanto-cuesta-fontanero-madrid/"
+    },
+    {
+     "name": "Infobae: cuánto cobra un fontanero por hora",
+     "url": "https://www.infobae.com/espana/2025/03/14/cuanto-cobra-un-fontanero-por-hora/"
+    },
+    {
+     "name": "OCU: reparaciones urgentes",
+     "url": "https://www.ocu.org/consumo-familia/derechos-consumidor/informe/reparaciones-urgentes-derechos"
+    },
+    {
+     "name": "Idealista: quién paga las reparaciones en un alquiler",
+     "url": "https://www.idealista.com/news/node/778905"
+    },
+    {
+     "name": "Comunidad de Madrid: administradores de fincas",
+     "url": "https://www.comunidad.madrid/press-releases/download/34087"
+    },
+    {
+     "name": "InsightDIY: IKEA Home Services en España",
+     "url": "https://www.insightdiy.co.uk/news/ikea-home-services-expands-to-five-new-regions-in-spain/16488.htm"
+    },
+    {
+     "name": "Forbes: Webel cierra una ronda de 4,3 M€",
+     "url": "https://forbes.es/economia/891299/webel-cierra-una-ronda-de-financiacion-de-43-millones-de-euros-para-impulsar-su-crecimiento/"
+    },
+    {
+     "name": "Comunidad de Madrid: empresas instaladoras habilitadas",
+     "url": "https://www.comunidad.madrid/node/73942"
+    }
+   ]
+  },
+  {
+   "id": "idea-0003",
+   "title": "Comprar una gestoría de barrio y modernizarla con IA",
+   "pitch": "En lugar de crear un negocio, comprar uno: una gestoría pequeña de Madrid cuyo dueño se jubila sin sucesor, pagando parte con la propia facturación (pago aplazado ligado a que los clientes se queden). Después, automatizar con IA el trabajo repetitivo (contabilidad, modelos trimestrales, nóminas) para subir el margen. En EE. UU., Crete, respaldada por Thrive Capital, anunció en 2025 que gastaría más de 500 M$ en hacer exactamente esto.",
+   "line": "rollup-ia",
+   "mode": "explore",
+   "parent": null,
+   "status": "nueva",
+   "rating": null,
+   "first_seen": "2026-12-13",
+   "updated": "2026-12-13",
+   "log": [
+    {
+     "d": "2026-12-13",
+     "t": "Propuesta en la edición nº 1 (2026-12-13-ideas-4). Sin valorar aún."
+    }
+   ],
+   "sources": [
+    {
+     "name": "Reuters vía Yahoo Finance: Crete y su roll-up de gestorías (jun. 2025)",
+     "url": "https://finance.yahoo.com/news/thrive-backed-accounting-firm-crete-130200467.html"
+    },
+    {
+     "name": "General Catalyst: Europe's AI transformation in services",
+     "url": "https://www.generalcatalyst.com/stories/europes-ai-transformation-in-services"
+    },
+    {
+     "name": "TechCrunch: the AI services transformation may be harder than VCs think",
+     "url": "https://techcrunch.com/2025/09/28/the-ai-services-transformation-may-be-harder-than-vcs-think/"
+    },
+    {
+     "name": "Cegid: cómo valorar la cartera de una asesoría",
+     "url": "https://www.cegid.com/ib/es/blog/valorar-cartera-clientes-asesoria/"
+    },
+    {
+     "name": "SuperContable: la compraventa de asesorías se dispara",
+     "url": "https://www.supercontable.com/boletin/H/articulos/Compraventa_asesorias_se_dispara.html"
+    },
+    {
+     "name": "SuperContable: calculadora de valoración",
+     "url": "https://www.supercontable.com/pag/documentos/comentarios/Calculadora_valoracion_asesorias.html"
+    },
+    {
+     "name": "Copilot Gestoría: los fondos están comprando gestorías",
+     "url": "https://copilotgestoria.com/blog/fondos-comprando-gestorias-como-competir-sin-vender-despacho-2026"
+    }
+   ]
+  }
+ ]
+}

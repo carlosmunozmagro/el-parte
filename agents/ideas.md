@@ -51,5 +51,9 @@ a 2–4 sentence `summary` (the pitch), `why`, `sources`, and a `body` with the 
 
 <!-- The editor rewrites this section with specific coaching based on Carlos's ratings. -->
 
-- First nights: no ratings yet. Open 2–3 lines that fit `ME.md` (start with the
-  trades/workforce project) plus one exploration.
+*From the 13 Dec edition (nº 1). No ratings yet.*
+
+- **Published:** idea-0001 Puente Lima–Madrid (build, oficios), idea-0002 fontanero a precio cerrado para caseros (build, oficios), idea-0003 comprar una gestoría y modernizarla con IA (explore, new line `rollup-ia`). The **academia puente** (regularizados → TPC → colocación) was good but I held it back so the trades line didn't take three of three slots; it lives in the `oficios-madrid` thread. Bring it back once Carlos's answer to tonight's question («traer gente de fuera / formar a la que ya está aquí / montar el servicio») tells us which path he prefers.
+- **Quality bar was right:** who pays and how much, why now, competitors, a cheap test this month, the main risk, numbers marked as hypotheses when they are. Keep that structure.
+- **Until ratings arrive:** at most 2 trades ideas per night, plus 1 exploration in a sector far from trades and from accounting (e.g. something in energy, health, travel or consumer goods in Spain). Don't build on idea-0001/0002/0003 until he rates them, unless there is real news (e.g. PP–Vox move on arraigo or the catalogue).
+- **Double-check legal shortcuts at the source.** The "Peru agreement skips the SEPE certificate" claim came via a press article citing another; if an idea depends on a rule, link the rule itself (BOE, convenio).

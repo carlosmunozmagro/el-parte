@@ -71,3 +71,6 @@ precious metals, defence, semiconductors.
 
 <!-- The editor appends suggestions here. I'll move the ones I like up into
      "Interests" and delete the rest. -->
+
+- *(Editor, 13 dic 2026)* Un hilo «Gobierno Feijóo: qué cambia para ti», medida a medida (vivienda, IRPF, inmigración, empresa), desde el pacto PP-Vox hasta los Presupuestos de 2027.
+- *(Editor, 13 dic 2026)* Petróleo y Ormuz como termómetro de tres posiciones a la vez: OXY, YPF e IAG.
