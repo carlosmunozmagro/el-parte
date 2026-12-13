@@ -1,0 +1,39 @@
+{
+  "tz": "Europe/Madrid",
+  "agents": [
+    {
+      "id": "reporter", "name": "Reportero", "model": "Opus",
+      "when": {"days": "daily", "time": "02:17"},
+      "role": "Planifica la noche, reparte la lectura entre sus ayudantes, comprueba lo dudoso y deja los mejores candidatos sobre la mesa.",
+      "file": "agents/reporter.md",
+      "helpers": [
+        {"id": "espana", "name": "España", "model": "Sonnet"},
+        {"id": "mercados", "name": "Mercados", "model": "Sonnet"},
+        {"id": "ia", "name": "IA", "model": "Sonnet"},
+        {"id": "negocios", "name": "Negocios", "model": "Sonnet"},
+        {"id": "mundo", "name": "Mundo", "model": "Sonnet"},
+        {"id": "actualidad", "name": "Actualidad", "model": "Sonnet"},
+        {"id": "ideas", "name": "Mesa de ideas", "model": "Opus", "file": "agents/ideas.md",
+         "role": "Propone ideas de negocio: casi siempre construye sobre las que te gustan y, a veces, da un salto a algo completamente distinto."}
+      ]
+    },
+    {
+      "id": "editor", "name": "Editor", "model": "Opus",
+      "when": {"days": "daily", "time": "04:43"},
+      "role": "Aprende de cómo lees, decide qué merece tu tiempo, escribe la edición, lleva el cuaderno de ideas y entrena al reportero y a la mesa de ideas.",
+      "file": "agents/editor.md"
+    },
+    {
+      "id": "architect", "name": "Arquitecto", "model": "Opus",
+      "when": {"days": "fri", "time": "13:41"},
+      "role": "Mira la semana entera y mejora la app y la forma de trabajar del equipo. Trabaja el viernes justo antes de que se renueve tu uso semanal (17:00).",
+      "file": "agents/architect.md"
+    }
+  ],
+  "coaching": [
+    {"from": "you", "to": "architect", "file": "agents/architect.md", "how": "cuando quieras"},
+    {"from": "architect", "to": "editor", "file": "agents/editor.md", "how": "cada viernes"},
+    {"from": "editor", "to": "reporter", "file": "agents/reporter.md", "how": "cada noche"},
+    {"from": "editor", "to": "ideas", "file": "agents/ideas.md", "how": "cada noche"}
+  ]
+}

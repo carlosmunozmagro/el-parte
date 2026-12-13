@@ -10,7 +10,7 @@ Judgment, taste and priorities live in `ME.md` and `agents/*.md`, not here.
 |---|---|---|---|
 | Nightly ~02:15 | **Reporter** (`agents/reporter.md`) | Opus, leading Sonnet subagents | Plans the night, sends one Sonnet subagent per beat to read the world, runs the ideas desk (`agents/ideas.md`) with an Opus subagent, verifies and writes `desk/YYYY-MM-DD.json` |
 | Nightly ~04:45 | **Editor** (`agents/editor.md`) | Opus | Learns from Carlos's signals, judges the desk, publishes `editions/YYYY-MM-DD.json`, keeps the ideas ledger and threads, coaches the reporter and ideas desk |
-| Saturday ~22:40 | **Architect** (`agents/architect.md`) | Opus | Looks at the whole week, improves the app and how the agents work together, writes `CHANGELOG.md` |
+| Friday ~13:40 | **Architect** (`agents/architect.md`) | Opus | Looks at the whole week, improves the app and how the agents work together, writes `CHANGELOG.md`. Runs before Carlos's weekly usage resets (Friday 17:00) |
 | Morning | **Carlos** | | Reads on his iPhone, reacts, rates ideas, writes to the editor |
 
 `YYYY-MM-DD` is always today's date in Madrid: `TZ=Europe/Madrid date +%F`.
@@ -31,7 +31,7 @@ sees every change.
 | `agents/architect.md` | Carlos only |
 | `agents/editor.md` | Architect (logged in `CHANGELOG.md`), Carlos |
 | `agents/reporter.md`, `agents/ideas.md` | Editor (nightly coaching), architect (process), Carlos |
-| `SYSTEM.md`, `tools/`, `index.html`, `manifest.json`, icons | Architect (one tested change per week), Carlos |
+| `SYSTEM.md`, `tools/`, `index.html`, `manifest.json`, icons, `team.json` | Architect (one tested app change per week; `team.json` kept true to how the team works), Carlos |
 | `desk/` | Reporter |
 | `editions/`, `ideas/`, `threads/`, `memory/`, `LOG.md` | Editor |
 | `reviews/`, `CHANGELOG.md` | Architect |
@@ -55,6 +55,7 @@ memory/state.json        bookkeeping (e.g. up to when signals were processed)
 LOG.md                   editor's nightly log, newest first
 reviews/YYYY-MM-DD.md    architect's weekly review
 CHANGELOG.md             what changed in El Parte and why (shown in the app)
+team.json                who's on the team, models, schedules, who coaches whom (drawn in the app's Redacción tab)
 tools/check.js           validator + headless render test. Run before every push.
 ```
 
@@ -71,11 +72,27 @@ tools/check.js           validator + headless render test. Run before every push
   "sources": [{"name": "El País", "url": "https://..."}],
   "tags": ["política"],
   "kind": "news",
-  "body": "Optional longer Markdown, shown behind 'Leer más'. For deep dives."
+  "body": "Optional longer Markdown, shown behind 'Leer más'. For deep dives.",
+  "chart": {
+    "type": "bar",
+    "title": "Paro registrado en Madrid (miles)",
+    "unit": "",
+    "data": [["2022", 365], ["2023", 341], ["2024", 330]],
+    "highlight": "2024",
+    "source": {"name": "SEPE", "url": "https://..."}
+  }
 }
 ```
 
-- `id` is unique forever: `<date>-<section>-<n>`.
+- `chart` (optional): Carlos loves visuals, so use one whenever a few numbers tell the
+  story better than words. `type` is `bar` (columns: years, months, a few categories),
+  `line` (a series over time, 4+ points) or `hbar` (ranking or comparing named things).
+  One series only, 2–12 points, numbers only, real data from the cited `source`
+  (never estimated or invented). `highlight` (optional) is the label the story is about.
+  `unit` is shown after values (e.g. "%", " €", " M€").
+
+- `id` is unique forever: `<date>-<section>-<n>`. When the editor publishes a desk
+  candidate it keeps its `id`, so the app can trace it from desk to edition.
 - `sources`: at least one real URL you actually opened or saw in search results.
   Never invent URLs, quotes, numbers or dates.
 - `kind`: `news` | `analysis` | `deep` | `idea`.
@@ -89,7 +106,9 @@ tools/check.js           validator + headless render test. Run before every push
 ```json
 {
   "date": "2026-12-14",
-  "meta": {"started_at": "ISO", "finished_at": "ISO", "subagents": 7, "notes": "how the run went"},
+  "meta": {"started_at": "ISO", "finished_at": "ISO", "subagents": 7,
+           "beats": [{"name": "España", "model": "sonnet", "candidates": 6}],
+           "sources": 48, "notes": "how the run went"},
   "notes_for_editor": "What you saw, what you doubted, what you couldn't verify.",
   "candidates": [ { "section": "espana", "importance": 4, "published": "2026-12-13", "...item fields...": "" } ],
   "thread_research": [ { "thread": "oficios-madrid", "findings": "Markdown with sources" } ],
@@ -171,6 +190,7 @@ The app records what Carlos does and posts it as comments on a GitHub issue labe
 | `end` | scrolled to the end of the edition | `ed` |
 | `archive` | opened a past edition | `ed` |
 | `tab` | switched tab | `v` |
+| `team` | opened a node in the Redacción diagram | `id` |
 
 Messages from Carlos arrive as issues labelled **`buzon`** (mailbox).
 

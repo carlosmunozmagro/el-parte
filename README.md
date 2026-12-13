@@ -6,8 +6,11 @@ Mi diario personal. Lo escribe un pequeño equipo de agentes (Claude):
   subagentes Sonnet, uno por tema, dirige la mesa de ideas y deja candidatos en `desk/`.
 - **El editor** (cada noche, ~4:45, Opus): aprende de cómo uso la app, decide qué merece
   mi tiempo, publica la edición en `editions/`, lleva el cuaderno de ideas y entrena al reportero.
-- **El arquitecto** (sábados, ~22:40, Opus): mira la semana entera y mejora la app y la
-  forma de trabajar del equipo. Cuenta los cambios en `CHANGELOG.md`.
+- **El arquitecto** (viernes, ~13:40, Opus, antes de que se renueve el uso semanal a las
+  17:00): mira la semana entera y mejora la app y la forma de trabajar del equipo.
+  Cuenta los cambios en `CHANGELOG.md`.
+
+La pestaña **Redacción** de la app lo dibuja todo: quién trabaja, cuándo y qué hizo anoche.
 
 Léelo en el iPhone: https://carlosmunozmagro.github.io/el-parte/ (Compartir → Añadir a pantalla de inicio).
 

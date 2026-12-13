@@ -1,0 +1,392 @@
+{
+  "date": "2026-12-13",
+  "meta": {
+    "started_at": "2026-12-13T01:17:00Z",
+    "finished_at": "2026-12-13T02:31:00Z",
+    "subagents": 7,
+    "sources": 64,
+    "beats": [
+      {
+        "name": "España",
+        "model": "sonnet",
+        "candidates": 6
+      },
+      {
+        "name": "Mercados",
+        "model": "sonnet",
+        "candidates": 5
+      },
+      {
+        "name": "IA",
+        "model": "sonnet",
+        "candidates": 4
+      },
+      {
+        "name": "Negocios",
+        "model": "sonnet",
+        "candidates": 3
+      },
+      {
+        "name": "Mundo",
+        "model": "sonnet",
+        "candidates": 4
+      },
+      {
+        "name": "Actualidad",
+        "model": "sonnet",
+        "candidates": 2
+      },
+      {
+        "name": "Mesa de ideas",
+        "model": "opus",
+        "candidates": 4
+      }
+    ],
+    "notes": "Mesa de ejemplo para probar la pestaña Redacción."
+  },
+  "notes_for_editor": "Ejemplo.",
+  "candidates": [
+    {
+      "id": "fixture-espana-1",
+      "section": "espana",
+      "title": "Candidato 1 de espana",
+      "summary": "Candidato de ejemplo.",
+      "sources": [
+        {
+          "name": "Ejemplo",
+          "url": "https://example.com/"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "fixture-espana-2",
+      "section": "espana",
+      "title": "Candidato 2 de espana",
+      "summary": "Candidato de ejemplo.",
+      "sources": [
+        {
+          "name": "Ejemplo",
+          "url": "https://example.com/"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "fixture-desk-espana-3",
+      "section": "espana",
+      "title": "Candidato 3 de espana",
+      "summary": "Candidato de ejemplo.",
+      "sources": [
+        {
+          "name": "Ejemplo",
+          "url": "https://example.com/"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "fixture-desk-espana-4",
+      "section": "espana",
+      "title": "Candidato 4 de espana",
+      "summary": "Candidato de ejemplo.",
+      "sources": [
+        {
+          "name": "Ejemplo",
+          "url": "https://example.com/"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "fixture-desk-espana-5",
+      "section": "espana",
+      "title": "Candidato 5 de espana",
+      "summary": "Candidato de ejemplo.",
+      "sources": [
+        {
+          "name": "Ejemplo",
+          "url": "https://example.com/"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "fixture-desk-espana-6",
+      "section": "espana",
+      "title": "Candidato 6 de espana",
+      "summary": "Candidato de ejemplo.",
+      "sources": [
+        {
+          "name": "Ejemplo",
+          "url": "https://example.com/"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "fixture-mercados-1",
+      "section": "mercados",
+      "title": "Candidato 1 de mercados",
+      "summary": "Candidato de ejemplo.",
+      "sources": [
+        {
+          "name": "Ejemplo",
+          "url": "https://example.com/"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "fixture-desk-mercados-2",
+      "section": "mercados",
+      "title": "Candidato 2 de mercados",
+      "summary": "Candidato de ejemplo.",
+      "sources": [
+        {
+          "name": "Ejemplo",
+          "url": "https://example.com/"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "fixture-desk-mercados-3",
+      "section": "mercados",
+      "title": "Candidato 3 de mercados",
+      "summary": "Candidato de ejemplo.",
+      "sources": [
+        {
+          "name": "Ejemplo",
+          "url": "https://example.com/"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "fixture-desk-mercados-4",
+      "section": "mercados",
+      "title": "Candidato 4 de mercados",
+      "summary": "Candidato de ejemplo.",
+      "sources": [
+        {
+          "name": "Ejemplo",
+          "url": "https://example.com/"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "fixture-desk-mercados-5",
+      "section": "mercados",
+      "title": "Candidato 5 de mercados",
+      "summary": "Candidato de ejemplo.",
+      "sources": [
+        {
+          "name": "Ejemplo",
+          "url": "https://example.com/"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "fixture-desk-ia-1",
+      "section": "ia",
+      "title": "Candidato 1 de ia",
+      "summary": "Candidato de ejemplo.",
+      "sources": [
+        {
+          "name": "Ejemplo",
+          "url": "https://example.com/"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "fixture-desk-ia-2",
+      "section": "ia",
+      "title": "Candidato 2 de ia",
+      "summary": "Candidato de ejemplo.",
+      "sources": [
+        {
+          "name": "Ejemplo",
+          "url": "https://example.com/"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "fixture-desk-ia-3",
+      "section": "ia",
+      "title": "Candidato 3 de ia",
+      "summary": "Candidato de ejemplo.",
+      "sources": [
+        {
+          "name": "Ejemplo",
+          "url": "https://example.com/"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "fixture-desk-ia-4",
+      "section": "ia",
+      "title": "Candidato 4 de ia",
+      "summary": "Candidato de ejemplo.",
+      "sources": [
+        {
+          "name": "Ejemplo",
+          "url": "https://example.com/"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "fixture-desk-negocios-3",
+      "section": "negocios",
+      "title": "Candidato 3 de negocios",
+      "summary": "Candidato de ejemplo.",
+      "sources": [
+        {
+          "name": "Ejemplo",
+          "url": "https://example.com/"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "fixture-desk-mundo-1",
+      "section": "mundo",
+      "title": "Candidato 1 de mundo",
+      "summary": "Candidato de ejemplo.",
+      "sources": [
+        {
+          "name": "Ejemplo",
+          "url": "https://example.com/"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "fixture-desk-mundo-2",
+      "section": "mundo",
+      "title": "Candidato 2 de mundo",
+      "summary": "Candidato de ejemplo.",
+      "sources": [
+        {
+          "name": "Ejemplo",
+          "url": "https://example.com/"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "fixture-desk-mundo-3",
+      "section": "mundo",
+      "title": "Candidato 3 de mundo",
+      "summary": "Candidato de ejemplo.",
+      "sources": [
+        {
+          "name": "Ejemplo",
+          "url": "https://example.com/"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "fixture-desk-mundo-4",
+      "section": "mundo",
+      "title": "Candidato 4 de mundo",
+      "summary": "Candidato de ejemplo.",
+      "sources": [
+        {
+          "name": "Ejemplo",
+          "url": "https://example.com/"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "fixture-desk-actualidad-1",
+      "section": "actualidad",
+      "title": "Candidato 1 de actualidad",
+      "summary": "Candidato de ejemplo.",
+      "sources": [
+        {
+          "name": "Ejemplo",
+          "url": "https://example.com/"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "fixture-desk-actualidad-2",
+      "section": "actualidad",
+      "title": "Candidato 2 de actualidad",
+      "summary": "Candidato de ejemplo.",
+      "sources": [
+        {
+          "name": "Ejemplo",
+          "url": "https://example.com/"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "fixture-ideas-1",
+      "section": "ideas",
+      "title": "Candidato 1 de ideas",
+      "summary": "Candidato de ejemplo.",
+      "sources": [
+        {
+          "name": "Ejemplo",
+          "url": "https://example.com/"
+        }
+      ],
+      "importance": 3,
+      "kind": "idea"
+    },
+    {
+      "id": "fixture-ideas-2",
+      "section": "ideas",
+      "title": "Candidato 2 de ideas",
+      "summary": "Candidato de ejemplo.",
+      "sources": [
+        {
+          "name": "Ejemplo",
+          "url": "https://example.com/"
+        }
+      ],
+      "importance": 3,
+      "kind": "idea"
+    },
+    {
+      "id": "fixture-desk-ideas-3",
+      "section": "ideas",
+      "title": "Candidato 3 de ideas",
+      "summary": "Candidato de ejemplo.",
+      "sources": [
+        {
+          "name": "Ejemplo",
+          "url": "https://example.com/"
+        }
+      ],
+      "importance": 3,
+      "kind": "idea"
+    },
+    {
+      "id": "fixture-desk-ideas-4",
+      "section": "ideas",
+      "title": "Candidato 4 de ideas",
+      "summary": "Candidato de ejemplo.",
+      "sources": [
+        {
+          "name": "Ejemplo",
+          "url": "https://example.com/"
+        }
+      ],
+      "importance": 3,
+      "kind": "idea"
+    }
+  ]
+}

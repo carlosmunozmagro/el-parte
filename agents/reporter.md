@@ -25,8 +25,10 @@ Reading the web is bulk work; judgment is yours. So:
    Merge or split beats as the news warrants. Brief each one like a good editor: the
    beat, the time window, what Carlos already saw, what he likes and skips, and the
    return format (candidates with title, 2–4 sentence summary, why it matters to
-   Carlos, sources with URLs, publication date, importance 1–5). Ask for 4–8
-   candidates each and for honesty about anything unverified.
+   Carlos, sources with URLs, publication date, importance 1–5, and, when a few
+   real numbers would tell the story, the data for a small `chart` with its source:
+   Carlos loves visuals). Ask for 4–8 candidates each and for honesty about
+   anything unverified.
 3. **Run the ideas desk** with one Opus subagent (`model: "opus"`), briefed with
    `agents/ideas.md`, the ideas ledger and Carlos's idea ratings and notes.
 4. **Verify and choose.** Check the claims you doubt (open the source), drop
@@ -52,7 +54,8 @@ properly tonight. Bring a `deep` candidate with a `body`.
 ## Output
 
 Write `desk/YYYY-MM-DD.json` as described in `SYSTEM.md` (fill `meta` honestly: start,
-finish, how many subagents, how the run went), run `node tools/check.js`, commit and
+finish, how many subagents, each beat with its model and candidate count, how many
+sources you read, how the run went: the app draws it), run `node tools/check.js`, commit and
 push to main. Don't touch editions, ideas, threads or memory: those belong to the editor.
 
 ## Editor's notes for tonight

@@ -4,7 +4,8 @@
  *   node tools/check.js                 validate all data + render the latest edition
  *   node tools/check.js --shot out.png  also save a full-page screenshot there
  *   node tools/check.js --src tools/fixture.json   render a specific edition file
- *   node tools/check.js --src tools/fixture.json --ledger tools/fixture-ledger.json
+ *   node tools/check.js --src tools/fixture.json --ledger tools/fixture-ledger.json --desk tools/fixture-desk.json
+ *   node tools/check.js --shot-team t.png  screenshot the Redacción tab too
  *   node tools/check.js --no-render     data checks only
  * Exit code 1 means: don't push.
  */
@@ -29,6 +30,16 @@ function checkItem(it, where, ids) {
   if (!Array.isArray(it.sources) || !it.sources.length) errors.push(`${where} (${it.id}): needs at least one source`);
   else it.sources.forEach((s, i) => { if (!s || !isUrl(s.url)) errors.push(`${where} (${it.id}): source ${i} has no valid url`); });
   if (it.summary && it.summary.length > 900) warns.push(`${where} (${it.id}): summary is long (${it.summary.length} chars)`);
+  if (it.chart !== undefined) checkChart(it.chart, `${where} (${it.id}) chart`);
+}
+function checkChart(c, where) {
+  if (!c || typeof c !== "object") return errors.push(`${where}: must be an object`);
+  if (!["bar", "line", "hbar"].includes(c.type)) errors.push(`${where}: "type" must be bar, line or hbar`);
+  if (!Array.isArray(c.data) || c.data.length < 2 || c.data.length > 12) errors.push(`${where}: "data" needs 2–12 [label, number] pairs`);
+  else c.data.forEach((d, i) => { if (!Array.isArray(d) || d.length !== 2 || typeof d[1] !== "number" || !isFinite(d[1])) errors.push(`${where}: data ${i} must be [label, number]`); });
+  if (c.type === "line" && Array.isArray(c.data) && c.data.length < 4) warns.push(`${where}: a line wants 4+ points (use bar for fewer)`);
+  if (!c.source || !isUrl(c.source.url)) errors.push(`${where}: needs "source" with a real url`);
+  if (c.highlight != null && Array.isArray(c.data) && !c.data.some(d => Array.isArray(d) && String(d[0]) === String(c.highlight))) errors.push(`${where}: "highlight" ${c.highlight} isn't one of the labels`);
 }
 
 function checkEdition(p, allIds) {
@@ -88,6 +99,7 @@ for (const f of fs.existsSync(deskDir) ? fs.readdirSync(deskDir).filter(f => f.e
   const p = "desk/" + f, d = readJSON(p); if (!d) continue;
   if (d.date && d.date !== f.slice(0, 10)) errors.push(`${p}: date doesn't match the file name`);
   if (!Array.isArray(d.candidates)) { errors.push(`${p}: needs a "candidates" array`); continue; }
+  if (d.meta?.beats !== undefined && (!Array.isArray(d.meta.beats) || d.meta.beats.some(b => !b || !b.name))) errors.push(`${p}: meta.beats must be [{name, model, candidates}]`);
   const ids = new Set();
   d.candidates.forEach((c, i) => checkItem(c, `${p} #${i + 1}`, ids));
 }
@@ -120,6 +132,21 @@ if (th) {
   });
 }
 readJSON("memory/state.json");
+const team = readJSON("team.json");
+if (team) {
+  if (!Array.isArray(team.agents) || !team.agents.length) errors.push(`team.json: needs an "agents" array`);
+  const known = new Set(["you"]);
+  for (const a of team.agents || []) {
+    if (!a.id || !a.name || !a.model) errors.push(`team.json: every agent needs id, name and model`);
+    if (!/^\d{2}:\d{2}$/.test(a.when?.time || "")) errors.push(`team.json: ${a.id} needs when.time as HH:MM (Madrid)`);
+    const days = a.when?.days || "daily";
+    if (days !== "daily" && !days.split(",").every(d => ["mon", "tue", "wed", "thu", "fri", "sat", "sun"].includes(d.trim()))) errors.push(`team.json: ${a.id} when.days must be "daily" or e.g. "fri" / "mon,thu"`);
+    if (a.file && !fs.existsSync(path.join(root, a.file))) errors.push(`team.json: ${a.id} points to ${a.file}, which doesn't exist`);
+    known.add(a.id);
+    for (const h of a.helpers || []) { if (!h.name || !h.model) errors.push(`team.json: helpers of ${a.id} need name and model`); if (h.id) known.add(h.id); if (h.file && !fs.existsSync(path.join(root, h.file))) errors.push(`team.json: helper ${h.name} points to ${h.file}, which doesn't exist`); }
+  }
+  for (const e of team.coaching || []) if (!known.has(e.from) || !known.has(e.to)) errors.push(`team.json: coaching edge ${e.from} → ${e.to} names someone not on the team`);
+}
 for (const f of ["ME.md", "SYSTEM.md", "agents/reporter.md", "agents/editor.md", "memory/reader.md", "index.html"])
   if (!fs.existsSync(path.join(root, f))) errors.push(`${f} is missing`);
 
@@ -153,6 +180,7 @@ async function render() {
     const q = new URLSearchParams();
     if (src) q.set("src", src);
     if (opt("--ledger")) q.set("ledger", opt("--ledger"));
+    if (opt("--desk")) q.set("desk", opt("--desk"));
     await page.goto(base + (q.toString() ? "?" + q : ""), { waitUntil: "domcontentloaded" });
     await page.waitForSelector("body[data-ready]", { timeout: 15000 });
     const shown = Number(await page.getAttribute("body", "data-items"));
@@ -162,6 +190,11 @@ async function render() {
     const shot = opt("--shot");
     if (shot) await page.screenshot({ path: shot, fullPage: true });
     for (const h of ["#ideas", "#hilos", "#archivo", "#buzon"]) { await page.evaluate(x => location.hash = x, h); await page.waitForTimeout(300); }
+    await page.evaluate(() => location.hash = "#redaccion");
+    await page.waitForSelector("#v-redaccion[data-ready]", { state: "attached", timeout: 15000 });
+    if (!(await page.$("#v-redaccion svg.flow"))) errors.push("app: the Redacción diagram didn't render");
+    const shotTeam = opt("--shot-team");
+    if (shotTeam) { await page.waitForTimeout(600); await page.screenshot({ path: shotTeam, fullPage: true }); }
     if (th?.threads?.[0]) { await page.evaluate(x => location.hash = x, "#hilos/" + th.threads[0].id); await page.waitForTimeout(300); }
   } catch (e) { errors.push(`app: ${e.message.split("\n")[0]}`); }
   await browser.close(); server.close();

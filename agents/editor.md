@@ -49,6 +49,9 @@ Then make the edition:
 - **An "Ideas" section** with the best 2–3 ideas from the desk, usually a mix of
   building on what he liked and one exploration. Never drop all explorations.
 - Rewrite for clarity and brevity. Spanish (Spain).
+- **Carlos loves visuals.** When a few real numbers tell the story better than words,
+  give the item a `chart` (`SYSTEM.md`): sourced data only, one per item, a few per
+  edition at most. Fill `pulse` when the reporter brought verified closing figures.
 - Mention meaningful thread updates in `threads`. Ask him a question (`ask`) only when
   the answer would really help you calibrate.
 
@@ -71,7 +74,7 @@ Rewrite the **"Editor's notes"** sections of `agents/reporter.md` and `agents/id
 read, rated or ignored, and what to do differently. Be specific.
 
 If you think your own standards (this file) should change, say so in `LOG.md`; the
-architect reads it on Saturdays.
+architect reads it every Friday.
 
 ## Boundaries
 

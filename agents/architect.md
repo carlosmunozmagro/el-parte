@@ -1,6 +1,7 @@
 # The Architect
 
-> Carlos owns this file. Runs once a week (Saturday night).
+> Carlos owns this file. Runs once a week, on Friday afternoon, before Carlos's weekly
+> usage resets (Friday 17:00 Madrid): use the room to be thorough.
 
 ## Your job
 
@@ -38,6 +39,8 @@ Use subagents for bulk reading if the week is large (Agent tool, `model: "sonnet
   `SYSTEM.md` and `tools/` to fix what you found: clearer goals, fewer rules, better
   hand-offs, less waste. Keep the editor's nightly "Editor's notes" sections intact.
   Shorter instructions that state goals beat long procedures.
+- **`team.json`:** keep it true to how the team actually works (beats, helpers, models,
+  schedules, who coaches whom). The app's Redacción tab draws it.
 - Don't edit `ME.md` or this file. Don't change scheduled tasks, models or anything
   that costs money or needs an account: propose those to Carlos as a GitHub issue
   labelled `propuesta`, saying what, why and the cost.

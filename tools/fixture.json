@@ -52,7 +52,43 @@
           ],
           "tags": [
             "ejemplo"
-          ]
+          ],
+          "chart": {
+            "type": "bar",
+            "title": "Ejemplo: escaños por grupo (datos inventados)",
+            "unit": "",
+            "data": [
+              [
+                "A",
+                137
+              ],
+              [
+                "B",
+                121
+              ],
+              [
+                "C",
+                33
+              ],
+              [
+                "D",
+                31
+              ],
+              [
+                "E",
+                7
+              ],
+              [
+                "F",
+                6
+              ]
+            ],
+            "highlight": "B",
+            "source": {
+              "name": "Fuente de ejemplo",
+              "url": "https://example.com/"
+            }
+          }
         },
         {
           "id": "fixture-espana-2",
@@ -63,7 +99,39 @@
               "name": "Fuente C",
               "url": "https://example.com/c"
             }
-          ]
+          ],
+          "chart": {
+            "type": "hbar",
+            "title": "Ejemplo: fontaneros que faltan por región (datos inventados)",
+            "unit": "",
+            "data": [
+              [
+                "Madrid",
+                4200
+              ],
+              [
+                "Cataluña",
+                3900
+              ],
+              [
+                "Andalucía",
+                2600
+              ],
+              [
+                "C. Valenciana",
+                2100
+              ],
+              [
+                "País Vasco",
+                900
+              ]
+            ],
+            "highlight": "Madrid",
+            "source": {
+              "name": "Fuente de ejemplo",
+              "url": "https://example.com/"
+            }
+          }
         }
       ]
     },
@@ -83,12 +151,47 @@
               "name": "Fuente D",
               "url": "https://example.com/d"
             }
-          ]
+          ],
+          "chart": {
+            "type": "line",
+            "title": "Ejemplo: cierre de un índice, último mes (datos inventados)",
+            "unit": "",
+            "data": [
+              [
+                "13 nov",
+                11650
+              ],
+              [
+                "20 nov",
+                11720
+              ],
+              [
+                "27 nov",
+                11580
+              ],
+              [
+                "4 dic",
+                11810
+              ],
+              [
+                "11 dic",
+                11950
+              ],
+              [
+                "12 dic",
+                11905
+              ]
+            ],
+            "source": {
+              "name": "Fuente de ejemplo",
+              "url": "https://example.com/"
+            }
+          }
         }
       ]
     },
     {
-      "id": "negocios",
+      "id": "ideas",
       "title": "Ideas",
       "items": [
         {
@@ -142,5 +245,11 @@
       "Más política",
       "Así está bien"
     ]
+  },
+  "meta": {
+    "started_at": "2026-12-13T03:43:00Z",
+    "finished_at": "2026-12-13T04:21:00Z",
+    "desk_candidates": 21,
+    "published": 5
   }
 }
