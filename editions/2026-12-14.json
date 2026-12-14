@@ -1,0 +1,940 @@
+{
+ "date": "2026-12-14",
+ "number": 2,
+ "meta": {
+  "started_at": "2026-12-14T03:40:00Z",
+  "finished_at": "2026-12-14T03:48:00Z",
+  "desk_candidates": 26,
+  "published": 14
+ },
+ "essential": [
+  "Hoy a las 10:00, Feijóo y Sánchez en Moncloa para el traspaso; PP y Vox apuntan a una investidura entre el 4 y el 11 de enero.",
+  "Bitcoin ronda 47.500 $ tras nueve semanas de caídas y Strategy gasta ya más en sus preferentes que en bitcoin; esta noche, resultados de Oracle.",
+  "Para tu proyecto: el BOE abre la puerta a electricistas, no a fontaneros, y el atajo peruano que te contamos no tiene base oficial."
+ ],
+ "editor_note": "Gracias por las señales y los cuatro mensajes. Hoy: bitcoin siempre arriba y tus mayores movimientos en la tira; más a fondo en lo que pediste (inmigración, BTC, el BOE, Astra); y estrena la sección Herramientas. Corrijo tres cosas de ayer: PP+Vox son 184 (186 con UPN), el WTI cerró en 77,20 $ y el convenio con Perú no está acreditado.",
+ "pulse": [
+  {
+   "label": "Bitcoin",
+   "value": "47.518 $",
+   "change": "−0,7 % 24 h",
+   "asof": "lun 14 dic, 02:19",
+   "source": "https://finance.yahoo.com/quote/BTC-USD/"
+  },
+  {
+   "label": "Ethereum",
+   "value": "1.471 $",
+   "change": "+0,3 % 24 h",
+   "asof": "lun 14 dic, 02:18",
+   "source": "https://finance.yahoo.com/quote/ETH-USD/"
+  },
+  {
+   "label": "IBEX 35",
+   "value": "19.042,4",
+   "change": "−1,04 %",
+   "asof": "cierre 11 dic",
+   "source": "https://finance.yahoo.com/quote/%5EIBEX/"
+  },
+  {
+   "label": "S&P 500",
+   "value": "7.066,17",
+   "change": "+0,28 %",
+   "asof": "cierre 11 dic",
+   "source": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+  },
+  {
+   "label": "Nasdaq",
+   "value": "23.587,96",
+   "change": "+1,09 %",
+   "asof": "cierre 11 dic",
+   "source": "https://finance.yahoo.com/quote/%5EIXIC/history/"
+  },
+  {
+   "label": "Brent",
+   "value": "84,77 $",
+   "change": "−6,0 %",
+   "asof": "cierre 11 dic",
+   "source": "https://finance.yahoo.com/quote/BZ%3DF/history/"
+  },
+  {
+   "label": "WTI",
+   "value": "77,20 $",
+   "change": "−5,75 %",
+   "asof": "cierre 11 dic",
+   "source": "https://finance.yahoo.com/quote/CL%3DF/history/"
+  },
+  {
+   "label": "Oro",
+   "value": "3.743,7 $",
+   "change": "−0,06 %",
+   "asof": "cierre 11 dic",
+   "source": "https://finance.yahoo.com/quote/GC%3DF/history/"
+  },
+  {
+   "label": "EUR/USD",
+   "value": "1,0762",
+   "change": "−1,19 %",
+   "asof": "cierre 11 dic",
+   "source": "https://finance.yahoo.com/quote/EURUSD%3DX/history/"
+  },
+  {
+   "label": "MSTR",
+   "value": "60,16 $",
+   "change": "−6,48 %",
+   "asof": "cierre 11 dic",
+   "source": "https://finviz.com/screener.ashx?v=111&t=GOOGL,MSFT,AMZN,UBER,OXY,YPF,BYDDF,NVO,KO,DPZ,SATS,MSTR,KSPI,HHH,ORCL,EEM,IAG"
+  },
+  {
+   "label": "OXY",
+   "value": "50,11 $",
+   "change": "−4,70 %",
+   "asof": "cierre 11 dic",
+   "source": "https://finviz.com/screener.ashx?v=111&t=GOOGL,MSFT,AMZN,UBER,OXY,YPF,BYDDF,NVO,KO,DPZ,SATS,MSTR,KSPI,HHH,ORCL,EEM,IAG"
+  },
+  {
+   "label": "SpaceX",
+   "value": "144,76 $",
+   "change": "+3,98 %",
+   "asof": "cierre 11 dic",
+   "source": "https://finviz.com/screener.ashx?v=111&t=SPCX,SATS,NVO,BYDDF,EEM,IEMG"
+  }
+ ],
+ "sections": [
+  {
+   "id": "espana",
+   "title": "España",
+   "items": [
+    {
+     "title": "Feijóo y Sánchez, hoy a las 10:00 en Moncloa; PP y Vox fijan investidura entre el 4 y el 11 de enero",
+     "summary": "Primer cara a cara desde el 29N para el traspaso. El PP llega con 93 peticiones: información del Consejo de Ministros y del CNI, que el Gobierno en funciones no ate al sucesor (compras en la SEPI) y que no indulte al ex fiscal general García Ortiz; Moncloa responde que actuará dentro de la ley y no está obligada a aceptarlo todo. En paralelo, PP y Vox negocian «primero el programa, después el Gobierno»: Cortes el 23 de diciembre, consultas del Rey del 28 al 31 e investidura entre el 4 y el 11 de enero. Corrección: PP (132) y Vox (52) suman 184; los 186 que dimos ayer incluyen a los dos de UPN.",
+     "why": "Marca qué puede cerrar el Gobierno saliente y cuándo empiezan a llegar los cambios en vivienda, impuestos e inmigración.",
+     "lang": "es",
+     "sources": [
+      {
+       "name": "Vozpópuli (centro-derecha)",
+       "url": "https://www.vozpopuli.com/espana/politica/feijoo-y-sanchez-se-reuniran-en-moncloa-el-lunes-14-de-diciembre-para-iniciar-el-traspaso-de-poderes.html"
+      },
+      {
+       "name": "Vozpópuli: las 93 condiciones del PP",
+       "url": "https://www.vozpopuli.com/espana/politica/ni-indulto-al-ex-fiscal-general-ni-compras-en-la-sepi-las-93-condiciones-del-pp-para-evitar-un-traspaso-de-poderes-hipotecado.html"
+      },
+      {
+       "name": "Artículo14 (progresista)",
+       "url": "https://www.articulo14.es/politica/feijoo-pide-expresamente-al-gobierno-en-funciones-que-no-indulte-a-garcia-ortiz-20261206.html"
+      },
+      {
+       "name": "Vozpópuli (centro-derecha)",
+       "url": "https://www.vozpopuli.com/espana/politica/pp-y-vox-negocian-para-acelerar-un-acuerdo-de-investidura-entre-el-4-y-el-11-de-enero.html"
+      },
+      {
+       "name": "Vozpópuli: optimismo en Vox",
+       "url": "https://www.vozpopuli.com/espana/optimismo-en-vox-por-alcanzar-acuerdo-rapido-con-feijoo-para-formar-gobierno-no-partimos-de-cero.html"
+      },
+      {
+       "name": "Artículo14 (progresista): las negociaciones avanzan lentas",
+       "url": "https://www.articulo14.es/politica/vox-ya-se-ve-dentro-del-gobierno-y-las-negociaciones-avanzan-lentas-lejos-del-50-20261210.html"
+      }
+     ],
+     "tags": [
+      "política"
+     ],
+     "kind": "news",
+     "id": "2026-12-14-espana-1"
+    },
+    {
+     "title": "Qué cambiaría un Gobierno PP-Vox en inmigración: lo que dice cada programa y dónde chocan",
+     "summary": "Los dos prometen prohibir las regularizaciones masivas, pero difieren en lo importante: el PP limitaría el arraigo a una vía excepcional y Vox lo eliminaría; Vox pide «remigración» y «prioridad nacional» por nacionalidad, mientras el PP habla de inmigración «legal y ordenada» y de cupos anuales de trabajadores. Lo que se aplique saldrá del pacto de programa, y antes hace falta la investidura. Mientras, sigue vigente la regularización extraordinaria (1.174.978 solicitudes).",
+     "why": "Pediste más de esto: decide quién puede trabajar en España, incluidos los oficios de tu proyecto.",
+     "lang": "es",
+     "sources": [
+      {
+       "name": "N+ (resumen de los programas de PP y Vox)",
+       "url": "https://www.nmas.com.mx/internacional/partido-popular-y-vox-que-cambiara-para-los-migrantes-en-espana-con-el-nuevo-gobierno/"
+      },
+      {
+       "name": "Vozpópuli (centro-derecha)",
+       "url": "https://www.vozpopuli.com/espana/optimismo-en-vox-por-alcanzar-acuerdo-rapido-con-feijoo-para-formar-gobierno-no-partimos-de-cero.html"
+      },
+      {
+       "name": "elDiario.es (izquierda), jun. 2026",
+       "url": "https://www.eldiario.es/politica/feijoo-rompe-ano-promesa-no-gobernar-vox_1_13318736.amp.html"
+      },
+      {
+       "name": "La Moncloa: balance de la regularización",
+       "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Paginas/2026/020726-balance-regularizacion-extraordinaria.aspx"
+      }
+     ],
+     "tags": [
+      "inmigración",
+      "arraigo"
+     ],
+     "kind": "deep",
+     "body": "## Qué hay sobre la mesa\nNada de esto es ley todavía: primero hace falta la investidura de Feijóo (prevista entre el 4 y el 11 de enero) y después aprobar reformas en el Congreso. Mientras, sigue vigente el marco actual, incluida la regularización extraordinaria del Gobierno saliente.\n\n## El PP (programa «Reconstrucción Nacional», según N+)\n- Identificar en 7 días a quien entre de forma irregular.\n- Cupos anuales de trabajadores extranjeros.\n- Prohibir las regularizaciones masivas y limitar el arraigo a una vía excepcional.\n- Compromisos de integración (aprender español) para renovar algunos permisos.\n- Expulsiones más duras por delitos sexuales, de sangre o multirreincidencia.\n- Prioridad en ayudas para quien tenga vínculos reales con España, no solo por nacionalidad.\n\n## Vox («Es Sentido Común», según N+)\n- Eliminar el arraigo como vía de residencia.\n- Prohibir las regularizaciones masivas y que quien entre ilegalmente obtenga después residencia.\n- «Remigración»: favorecer el retorno de extranjeros que no contribuyan o vivan de subsidios.\n- Devolver a los menores no acompañados a su país de origen.\n- «Prioridad nacional» en vivienda pública, ayudas al alquiler, prestaciones y guarderías.\n- Excluir a los irregulares de la sanidad salvo urgencias graves.\n\n## Dónde chocan\n- **Arraigo:** limitarlo (PP) o eliminarlo (Vox).\n- **Prioridad nacional:** Vox la plantea por nacionalidad; el PP, en sus pactos autonómicos, la liga al arraigo.\n- **Remigración:** prioritaria para Vox; el PP habla de inmigración legal y ordenada.\n- **Coinciden** en rechazar la regularización extraordinaria. Vox la ha recurrido ante el Supremo.\n\n## La regularización en curso\nEl plazo cerró el 30 de junio con 1.174.978 solicitudes (79,6 % por arraigo extraordinario, 20,4 % por protección internacional), 202.424 en Madrid. Frenarla o revertirla sería el punto de más fricción práctica.\n\n## La lectura desde la izquierda\nelDiario.es presenta el giro del PP hacia la prioridad nacional como una cesión a Vox y un concepto sin forma legal concreta. Es la opinión de ese medio.\n\n## Para tu proyecto\nLos cupos anuales del PP encajan con la contratación en origen; la eliminación del arraigo que pide Vox cerraría la vía de quien ya está aquí sin papeles. Es lo que más conviene vigilar en el pacto.",
+     "chart": {
+      "type": "hbar",
+      "title": "Solicitudes de regularización por nacionalidad (% del total)",
+      "unit": " %",
+      "data": [
+       [
+        "Colombia",
+        25.9
+       ],
+       [
+        "Marruecos",
+        13.3
+       ],
+       [
+        "Venezuela",
+        11.8
+       ],
+       [
+        "Perú",
+        8.8
+       ],
+       [
+        "Honduras",
+        4.9
+       ]
+      ],
+      "highlight": "Colombia",
+      "source": {
+       "name": "La Moncloa, balance del 2 de julio de 2026",
+       "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Paginas/2026/020726-balance-regularizacion-extraordinaria.aspx"
+      }
+     },
+     "id": "2026-12-14-espana-3"
+    }
+   ]
+  },
+  {
+   "id": "mercados",
+   "title": "Mercados y tu cartera",
+   "items": [
+    {
+     "title": "Bitcoin at ~$47.5k after nine straight weekly falls, and Strategy now spends 12x more on its preferreds than on bitcoin",
+     "summary": "BTC trades near $47,500 (Yahoo, Monday 01:19 UTC), about 62% below its October 2025 peak of ~$126k, after crashing from $59.6k on 1 Dec to a $43,018 close on 5 Dec. Strategy holds 853,000 BTC at an average cost of $75,409, an unrealised loss of roughly $24bn. Since 1 October it has spent $2.02bn buying back its STRC preferreds and only $378m on bitcoin; last week 92% of the $320m it raised from selling shares went to STRC. Saylor posted 'Dots don't panic' on Sunday, which usually precedes a purchase disclosed on Monday.",
+     "why": "BTC and MSTR are both in your portfolio; MSTR closed Friday at $60.16 (−6.5%), and the question is whether the structure can break.",
+     "lang": "en",
+     "sources": [
+      {
+       "name": "The Block, 13 Dec",
+       "url": "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068"
+      },
+      {
+       "name": "The Block, 7 Dec",
+       "url": "https://theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894"
+      },
+      {
+       "name": "TIKR",
+       "url": "https://www.tikr.com/blog/strategy-sinks-6-as-bitcoin-extends-slide-after-hawkish-fed-saylor-says-worry-about-everything-else"
+      },
+      {
+       "name": "mnav.com: Strategy dashboard",
+       "url": "https://www.mnav.com/mnav/strategy"
+      },
+      {
+       "name": "Live Bitcoin News",
+       "url": "https://www.livebitcoinnews.com/strategy-strc-covered-bitcoin-12309-buybacks/"
+      },
+      {
+       "name": "Yahoo Finance: BTC-USD history",
+       "url": "https://finance.yahoo.com/quote/BTC-USD/history/"
+      }
+     ],
+     "tags": [
+      "bitcoin",
+      "MSTR"
+     ],
+     "kind": "deep",
+     "body": "## Where bitcoin is\n- **$47,518** on Yahoo at 01:19 UTC Monday (daily closes: $46,930 Friday, $47,602 Saturday).\n- The crash week: $59.6k (1 Dec) → $52.8k (3 Dec) → $45.4k (4 Dec) → **$43.0k (5 Dec)**. The Block reports a brief dip below $41k and more than $4.3bn of derivatives liquidated. Since then it has held a $46.9k–50.4k range.\n- Ninth straight weekly decline. US spot ETFs took in **+$571m** last week, ending six weeks of outflows (The Block).\n\n## What drove it\n- **Macro:** the Fed hiked to 4–4.25% on 9 Dec and, per TIKR, signalled two more hikes in 2027; worries about AI debt financing hit risk assets (S&P −2.9% on Thursday).\n- **Quantum/AI scare:** The Block attributes the early-December crash to fears that AI or quantum computing could break Bitcoin's cryptography, eased by a joint Anthropic–OpenAI statement of 'no immediate threat'. One outlet only for that causal story.\n\n## Strategy (MSTR)\n- **853,000 BTC** at an average **$75,409**: bitcoin needs to rise ~58% just for Strategy to break even.\n- Last week it sold 4.37m MSTR shares for $319.7m: **$292.7m went to STRC buybacks and $24.1m to 500 BTC**. Ten straight weeks spending more on STRC than on bitcoin.\n- **The premium is gone.** Sources disagree on mNAV (mnav.com shows 0.99x; other snapshots 1.08–1.10x). Counting only the equity, market cap of ~$27.4bn against ~$40.6bn of bitcoin is about 0.67x, because ~$18.7bn of debt and preferreds sit ahead of shareholders (convertibles $6.7bn, STRC $7.0bn, STRD, STRF and STRK ~$1.3–1.4bn each).\n- **STRC** (a 12%+ variable-rate perpetual preferred) closed Friday at **$91.96** against $100 par. Only **$600.6m** of buyback authorisation was left on 6 Dec, about two weeks at the current pace.\n\n## Could it be forced to sell?\n- Strategy says its reserves cover STRC and senior claims unless BTC falls 74%, to **$12,309**. It calls this an 'illustrative floor', not a guarantee.\n- The debt isn't margin-called against the bitcoin price, so a sale isn't triggered mechanically. The real pressure is funding: issuing new shares at a discount to buy back preferreds dilutes bitcoin per share. The likelier risk is slow dilution and a stressed preferred, not a fire sale (the reporter's reading, not a sourced claim).\n\n## What to watch this week\n1. Monday's 8-K: a seventh straight weekly BTC purchase?\n2. STRC against $100, and the remaining $600m of buyback room.\n3. Whether ETF inflows continue.\n4. Equity sell-offs like Thursday's, which bitcoin has been following.",
+     "chart": {
+      "type": "line",
+      "title": "Bitcoin daily close, 3–12 Dec (USD)",
+      "unit": " $",
+      "data": [
+       [
+        "3 Dec",
+        52761
+       ],
+       [
+        "4 Dec",
+        45358
+       ],
+       [
+        "5 Dec",
+        43018
+       ],
+       [
+        "6 Dec",
+        46409
+       ],
+       [
+        "7 Dec",
+        47403
+       ],
+       [
+        "8 Dec",
+        47298
+       ],
+       [
+        "9 Dec",
+        50420
+       ],
+       [
+        "10 Dec",
+        46877
+       ],
+       [
+        "11 Dec",
+        46930
+       ],
+       [
+        "12 Dec",
+        47602
+       ]
+      ],
+      "highlight": "5 Dec",
+      "source": {
+       "name": "Yahoo Finance: BTC-USD history",
+       "url": "https://finance.yahoo.com/quote/BTC-USD/history/"
+      }
+     },
+     "id": "2026-12-14-mercados-1"
+    },
+    {
+     "title": "Your stocks on Friday: Strategy −6.5%, Occidental −4.7%, SpaceX +4%; Oracle reports tonight",
+     "summary": "Friday 11 Dec closes on Finviz: SpaceX (SPCX) $144.76 +3.98%, Kaspi $85.52 +1.12%, Amazon $252.39 +1.00%, Domino's $368.70 +0.73%, Novo $40.67 +0.25%, Uber $60.37 −0.30%, Microsoft $439.91 −0.38%, Coca-Cola $94.18 −1.05%, YPF $32.97 −1.14%, Alphabet $268.85 −1.15%, Howard Hughes $71.67 −2.62%, Occidental $50.11 −4.70% and Strategy $60.16 −6.48%. OXY's fall tracks the 6% drop in oil; MSTR follows bitcoin. Not checked tonight: IAG, BYD, EchoStar, OHLA, Tubos Reunidos and the EM ETF. Today after the US close Oracle reports fiscal Q2 (consensus EPS $1.89, shares near a 52-week low at $97.18): the read-through for the AI data-centre spend behind Microsoft, Amazon and Alphabet.",
+     "why": "You asked to see your top movers every day: this is the board.",
+     "lang": "en",
+     "sources": [
+      {
+       "name": "Finviz screener (his holdings)",
+       "url": "https://finviz.com/screener.ashx?v=111&t=GOOGL,MSFT,AMZN,UBER,OXY,YPF,BYDDF,NVO,KO,DPZ,SATS,MSTR,KSPI,HHH,ORCL,EEM,IAG"
+      },
+      {
+       "name": "Finviz screener (SPCX)",
+       "url": "https://finviz.com/screener.ashx?v=111&t=SPCX,SATS,NVO,BYDDF,EEM,IEMG"
+      },
+      {
+       "name": "Finviz: ORCL",
+       "url": "https://finviz.com/quote.ashx?t=ORCL"
+      },
+      {
+       "name": "Morningstar preview",
+       "url": "https://www.morningstar.com/stocks/what-watch-oracle-earnings-amid-ai-financing-worries"
+      }
+     ],
+     "tags": [
+      "cartera"
+     ],
+     "kind": "news",
+     "chart": {
+      "type": "hbar",
+      "title": "Your stocks, Friday 11 Dec (% change)",
+      "unit": " %",
+      "data": [
+       [
+        "SpaceX",
+        3.98
+       ],
+       [
+        "Kaspi",
+        1.12
+       ],
+       [
+        "Amazon",
+        1.0
+       ],
+       [
+        "Domino's",
+        0.73
+       ],
+       [
+        "Novo",
+        0.25
+       ],
+       [
+        "Uber",
+        -0.3
+       ],
+       [
+        "Microsoft",
+        -0.38
+       ],
+       [
+        "Coca-Cola",
+        -1.05
+       ],
+       [
+        "YPF",
+        -1.14
+       ],
+       [
+        "Alphabet",
+        -1.15
+       ],
+       [
+        "Howard Hughes",
+        -2.62
+       ],
+       [
+        "Occidental",
+        -4.7
+       ]
+      ],
+      "highlight": "Occidental",
+      "source": {
+       "name": "Finviz screener",
+       "url": "https://finviz.com/screener.ashx?v=111&t=GOOGL,MSFT,AMZN,UBER,OXY,YPF,BYDDF,NVO,KO,DPZ,SATS,MSTR,KSPI,HHH,ORCL,EEM,IAG"
+      }
+     },
+     "id": "2026-12-14-mercados-2"
+    }
+   ]
+  },
+  {
+   "id": "oficios",
+   "title": "Tu proyecto: oficios",
+   "items": [
+    {
+     "title": "El anexo del BOE, leído entero: en Madrid valen 7 oficios del catálogo, y ninguno es fontanero",
+     "summary": "El catálogo de difícil cobertura del cuarto trimestre (BOE del 2 de diciembre) tiene 27 líneas que se aplican en Madrid, pero solo 7 son oficios de la construcción, y son las mismas en toda España: carpinteros y montadores de aluminio, metal y PVC, instaladores electricistas (de edificios y viviendas, y en general) y operadores de grúa en camión, fija y móvil. Las otras 20 son 18 de marina mercante (Madrid entra por un criterio técnico) y 2 de deporte. No hay fontaneros, ni albañiles ni pintores. Estar en la lista permite, en palabras del BOE, «tramitar la autorización inicial de residencia temporal y trabajo por cuenta ajena».",
+     "why": "Pediste más de esto: si el negocio pasa por traer gente de fuera, la electricidad tiene la puerta abierta y la fontanería no.",
+     "lang": "es",
+     "sources": [
+      {
+       "name": "BOE-A-2026-25347, resolución del SEPE (fuente primaria)",
+       "url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25347.pdf"
+      },
+      {
+       "name": "Diario de Avisos",
+       "url": "https://diariodeavisos.elespanol.com/2026/12/boe-profesiones-dificil-cobertura-diciembre-2026/"
+      }
+     ],
+     "tags": [
+      "oficios",
+      "catálogo"
+     ],
+     "kind": "deep",
+     "body": "## Qué dice el anexo\nUna sola página con tres bloques; no hay columnas por provincia, cada bloque dice dónde se aplica.\n\n### Oficios de la construcción, para todas las provincias (7 códigos)\n| Código | Ocupación |\n|---|---|\n| 7132.101.3 | Carpinteros de aluminio, metálico y PVC |\n| 7132.102.4 | Montadores de carpintería metálica, aluminio y PVC |\n| 7510.101.5 | Instaladores electricistas de edificios y viviendas |\n| 7510.103.3 | Instaladores electricistas, en general |\n| 8332.105.2 | Conductores-operadores de grúa en camión |\n| 8332.106.3 | Conductores-operadores de grúa fija |\n| 8332.107.4 | Conductores-operadores de grúa móvil |\n\n### Marina mercante: provincias costeras más Lleida y Madrid (18 códigos)\nPilotos, maquinistas, mecánicos navales, marineros… No sirven al negocio.\n\n### Deporte: todas las provincias (2 códigos)\nDeportistas profesionales y entrenadores.\n\n## Fontaneros\nNo aparecen en ningún bloque: ni fontanero, ni instalador de tuberías, ni gas. Tampoco albañiles, pintores o yeseros.\n\n## Qué permite estar en la lista\nTexto literal: «La calificación de una ocupación como de difícil cobertura implica la posibilidad de tramitar la autorización inicial de residencia temporal y trabajo por cuenta ajena dirigida al extranjero». Fuera del catálogo, lo normal es tener que acreditar que no hay candidatos aquí (la «situación nacional de empleo»); eso es una inferencia del reportero, pendiente de leer el reglamento.\n\n## Cuánto dura\nEs trimestral: vale hasta final de 2026, y el del primer trimestre de 2027 llegará en pocas semanas, ya con el Gobierno en transición.\n\n## Para tu proyecto\nSi el camino es traer gente, empezar por **electricistas** tiene base legal hoy. Para fontanería haría falta otra vía: arraigo, regularizados que ya están aquí o formación.",
+     "chart": {
+      "type": "hbar",
+      "title": "Líneas del catálogo que valen en Madrid",
+      "unit": "",
+      "data": [
+       [
+        "Marina mercante",
+        18
+       ],
+       [
+        "Oficios de obra",
+        7
+       ],
+       [
+        "Deporte",
+        2
+       ],
+       [
+        "Fontaneros",
+        0
+       ]
+      ],
+      "highlight": "Oficios de obra",
+      "source": {
+       "name": "BOE-A-2026-25347, anexo (recuento propio)",
+       "url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25347.pdf"
+      }
+     },
+     "id": "2026-12-14-oficios-1"
+    },
+    {
+     "title": "Corrección: el «atajo peruano» no aparece en el BOE, y ni Cuba ni Perú están en la lista GECCO 2026",
+     "summary": "El supuesto convenio con Perú que se saltaría el certificado del SEPE y el catálogo no aparece en ningún texto oficial: lo que existe es un acuerdo de cooperación migratoria de 2004, sin cláusulas laborales, y el convenio de doble nacionalidad de 1959, que solo cubre a quien adquiere la otra nacionalidad. El reglamento de extranjería no menciona a Perú ni a Chile. Además, la orden GECCO 2026 da preferencia a Colombia, Ecuador, Marruecos, Mauritania, Ucrania, Honduras, República Dominicana y Guatemala (y, en segundo plano, México, El Salvador, Paraguay, Argentina, entre otros): ni Cuba ni Perú.",
+     "why": "Para la línea latinoamericana que querías juntar con Cuba, hoy la vía con base legal pasa por Colombia, Ecuador u Honduras, no por Cuba o Perú.",
+     "lang": "es",
+     "sources": [
+      {
+       "name": "BOE: Orden ISM/1547/2025, GECCO 2026",
+       "url": "https://www.boe.es/boe/dias/2025/12/30/pdfs/BOE-A-2025-27014.pdf"
+      },
+      {
+       "name": "BOE: Convenio de doble nacionalidad España-Perú, 1959",
+       "url": "https://boe.es/buscar/act.php?id=BOE-A-1960-5625"
+      },
+      {
+       "name": "Iustel: acuerdo España-Perú de cooperación en inmigración, 2004",
+       "url": "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1005927"
+      },
+      {
+       "name": "Primicias, citando a El Confidencial (la afirmación original)",
+       "url": "https://www.primicias.ec/internacional/mecanicos-peru-espana-migracion-trabajo-111733/"
+      }
+     ],
+     "tags": [
+      "oficios",
+      "Cuba",
+      "Latinoamérica"
+     ],
+     "kind": "analysis",
+     "body": "## Perú\n- **Acuerdo de cooperación en inmigración (2004):** cooperación entre autoridades, intercambio de información sobre flujos y trata. Ninguna cláusula sobre trabajo (según el resumen de Iustel).\n- **Convenio de doble nacionalidad (1959):** solo para quien adquiere la otra nacionalidad; no es una exención general para peruanos.\n- **Reglamento de extranjería** (RD 557/2011 consolidado y RD 1155/2024): cero menciones a Perú o Chile.\n\nConclusión: no hay un texto oficial que acredite el atajo. Puede existir una práctica administrativa no publicada, pero no se puede citar.\n\n## GECCO 2026\nPaíses preferentes con acuerdo de flujos: Colombia, Ecuador, Marruecos, Mauritania, Ucrania, Honduras, República Dominicana y Guatemala. Con instrumentos de colaboración: Gambia, Guinea, Guinea-Bisáu, Cabo Verde, Senegal, Malí, Níger, México, El Salvador, Filipinas, Paraguay y Argentina.\n\n## Cuba\nLa vía realista sigue siendo la nacionalidad por la «ley de nietos» (plazo cerrado el 22 de octubre de 2025, y el PP anunció su derogación el 10 de diciembre) o el arraigo para quien ya está aquí. No hay dato oficial de cuántos cubanos la han obtenido.\n\n## Qué cambia con PP-Vox\nEl programa del PP habla de cupos anuales por sector y de contratación en origen solo con países que cooperen en retornos (según Qué!); Vox quiere eliminar el arraigo. Nada concreto sobre el catálogo o el GECCO todavía.",
+     "id": "2026-12-14-oficios-3"
+    }
+   ]
+  },
+  {
+   "id": "mundo",
+   "title": "Mundo",
+   "items": [
+    {
+     "title": "Ormuz: Irán dice que cinco petroleros chocaron con minas; EE. UU. lo niega y el Brent no se mueve",
+     "summary": "La Armada de la Guardia Revolucionaria (IRGC) afirmó el domingo 13 que cinco petroleros chocaron con minas navales y se incendiaron en el estrecho, pese a la escolta aérea de EE. UU. No dio nombres, banderas ni armadores, y Reuters no pudo verificarlo. El CENTCOM lo calificó de falso: dice que limpió las rutas internacionales a principios de 2026 y que siguen libres (la negativa no cubre las rutas que Irán considera «no autorizadas»). Aparte, el 11 de diciembre el petrolero Captain Leon fue alcanzado por un proyectil a unas 15 millas de Khasab (Omán), según UKMTO, sin heridos. El Brent cerró el viernes en 84,77 $ (−6 %), mínimo de cuatro meses, y el domingo por la noche cotizaba sin sobresaltos: el mercado, de momento, no se lo cree.",
+     "why": "Es el termómetro de tres posiciones tuyas a la vez: OXY (−4,7 % el viernes) e YPF ganan con un crudo caro; IAG, al revés.",
+     "lang": "es",
+     "sources": [
+      {
+       "name": "gCaptain / Reuters",
+       "url": "https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/"
+      },
+      {
+       "name": "The Factum (cita CENTCOM, UKMTO, JMIC)",
+       "url": "https://thefactum.ai/articles/57794e22-833f-4495-8b70-e3cd66d23ca8"
+      },
+      {
+       "name": "Trading Economics (Brent)",
+       "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+      },
+      {
+       "name": "Yahoo Finance: Brent (BZ=F), histórico",
+       "url": "https://finance.yahoo.com/quote/BZ%3DF/history/"
+      },
+      {
+       "name": "investingLive",
+       "url": "https://investinglive.com/commodities/iran-claims-five-tankers-hit-hormuz-mines-us-denies-it-two-stories-for-oil-traders/"
+      }
+     ],
+     "tags": [
+      "Ormuz",
+      "Irán",
+      "petróleo"
+     ],
+     "kind": "news",
+     "chart": {
+      "type": "line",
+      "title": "Brent al cierre ($/barril)",
+      "unit": " $",
+      "data": [
+       [
+        "3 dic",
+        92.94
+       ],
+       [
+        "4 dic",
+        91.63
+       ],
+       [
+        "7 dic",
+        89.89
+       ],
+       [
+        "8 dic",
+        90.75
+       ],
+       [
+        "9 dic",
+        89.7
+       ],
+       [
+        "10 dic",
+        90.18
+       ],
+       [
+        "11 dic",
+        84.77
+       ]
+      ],
+      "highlight": "11 dic",
+      "source": {
+       "name": "Yahoo Finance: BZ=F",
+       "url": "https://finance.yahoo.com/quote/BZ%3DF/history/"
+      }
+     },
+     "id": "2026-12-14-mundo-1"
+    },
+    {
+     "title": "Trump's G20 at Doral: Putin on Zoom, no Zelensky, and a China trade truce that runs out on 10 January",
+     "summary": "The two-day summit runs Monday and Tuesday at Trump's Doral golf club in Miami, with the traditional dinner on Monday at Mar-a-Lago. Trump said Putin will attend 'by Zoom' and that Zelensky, not a G20 member, wasn't invited; Xi and Macron attend in person. The White House expects no announcements from Tuesday's Trump–Xi dinner (their fourth meeting this year), though it could smooth an extension of the US–China tariff truce. A trade deal with Vietnam is due to be signed and one with India is likely; Saudi Crown Prince Mohammed bin Salman cancelled after Houthi attacks.",
+     "why": "An extension of the US–China tariff truce, or any move on chips, directly moves the tech and semiconductor names in his portfolio.",
+     "lang": "en",
+     "sources": [
+      {
+       "name": "France24 (AFP)",
+       "url": "https://www.france24.com/en/americas/20261213-trump-s-g20-to-feature-putin-on-zoom-dinner-with-xi-%E2%80%93-and-no-zelensky"
+      },
+      {
+       "name": "SCMP",
+       "url": "https://www.scmp.com/news/us/diplomacy/article/3377852/no-announcements-expected-trump-xi-miami-meeting-g20-white-house-says"
+      }
+     ],
+     "tags": [
+      "G20",
+      "China",
+      "aranceles"
+     ],
+     "kind": "news",
+     "id": "2026-12-14-mundo-2"
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "title": "IA",
+   "items": [
+    {
+     "title": "GPT-6.3 Astra, a fondo: qué hace, cuánto cuesta y cómo queda frente a Claude y Gemini",
+     "summary": "OpenAI lanzó GPT-6.3 Astra el 11 de diciembre, 24 días después de GPT-6.2, en ChatGPT (Plus, Pro, Business, Edu, Enterprise), Codex y la API. Entiende audio y vídeo de forma nativa y tiene un «modo persistente» (Codex y Responses API) para trabajar horas, a veces más de 24 h, en una sola petición. Precio sin cambios: 8 $ por millón de tokens de entrada y 40 $ de salida, un 25 % más rápido. Ojo: casi todas las cifras de comparación son de la propia OpenAI.",
+     "why": "Es la historia en la que más tiempo pasaste el domingo: aquí van los números, el coste real frente a Anthropic y Google y qué trabajo profesional (finanzas, legal, código) toca.",
+     "lang": "es",
+     "sources": [
+      {
+       "name": "OpenAI (oficial)",
+       "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+      },
+      {
+       "name": "VentureBeat",
+       "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
+      },
+      {
+       "name": "Simon Willison (pruebas propias)",
+       "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+      }
+     ],
+     "tags": [
+      "IA",
+      "OpenAI"
+     ],
+     "kind": "deep",
+     "body": "## Qué es\nGPT-6.3 Astra es el nuevo modelo insignia de OpenAI, lanzado el 11 de diciembre de 2026 y disponible en ChatGPT, Codex y la API (`gpt-6.3-astra`). Sustituye a GPT-6.2 Astra (17 de noviembre), que recibió críticas de desarrolladores.\n\n## Qué puede hacer\n- **Audio y vídeo nativos:** puede «hacer zoom» en segundos clave de un vídeo o volver a escuchar un fragmento. En LVBench (preguntas sobre vídeos de una hora) saca un 90,6 % a unos 0,26 $ por respuesta, frente al 89,5 % a 5,11 $ de la versión 6.2 (cifras de OpenAI).\n- **Modo persistente** (Codex y Responses API): con 24 h por problema, en problemas de investigación matemática pasa del 67,3 % al 78,5 %.\n- **Trabajo profesional:** planos técnicos, diseño de placas, banca de inversión y modelos financieros; OpenAI anuncia «Astra for Law».\n\n## Precio\n8 $ por millón de tokens de entrada, 0,40 $ en caché y 40 $ de salida (igual que la 6.2). Un 25 % más rápido en la API y el triple de uso incluido en Plus, Pro y Business.\n\n## Comparativa (tabla de OpenAI; coste por tarea entre paréntesis)\n| Prueba | Astra | Opus 5.5 | Fable 5.2 | Gemini 4 Neon |\n|---|---|---|---|---|\n| Vals Index v2.3 (trabajo profesional) | 71,7 % (15,94 $) | 68,6 % | 70,4 % (17,93 $) | 69,8 % (7,36 $) |\n| AA Intelligence Index | 64,0 (6,13 $) | 59,1 | 64,8 (26,54 $) | 61,5 |\n| Terminal-Bench 4.1 (código) | 67,3 % (4,40 $) | 65,8 % | 65,8 % (49,98 $) | 61,2 % |\n\nAstra lidera 7 de las 9 pruebas que publica OpenAI; Claude Fable 5.2 le gana por poco en el AA Intelligence Index. Lo llamativo es el coste por tarea: con el mismo precio de lista, Fable gasta muchos más tokens de razonamiento y sale entre 4 y más de 11 veces más caro por tarea. Gemini 4 Neon es más barato, con peores resultados.\n\n## Pruebas independientes\nSimon Willison le hizo escribir un motor de animación propio en C++ (unas 1.635 líneas) para generar un vídeo de 30 s, y mejorar un juego de estrategia; un vídeo 3D realista en Blender le salió con fallos.\n\n## Salvedades\nCasi todas las cifras son de OpenAI. La propia OpenAI admite que en algunas pruebas el modelo tiende a seguir adelante pese a avisos o a hacer más de lo pedido, y lo clasifica como riesgo «Crítico» en ciberseguridad. El modo persistente gasta mucho cómputo.\n\n## Qué significa para empleos y empresas\nLos avances más medibles caen en finanzas, legal y migración de código: tareas de varias horas que antes hacía un analista junior. El salto en coste por tarea importa más que la nota.",
+     "chart": {
+      "type": "hbar",
+      "title": "Vals Index v2.3, trabajo profesional (según OpenAI)",
+      "unit": " %",
+      "data": [
+       [
+        "GPT-6.3 Astra",
+        71.7
+       ],
+       [
+        "Claude Fable 5.2",
+        70.4
+       ],
+       [
+        "Gemini 4 Neon",
+        69.8
+       ],
+       [
+        "Claude Opus 5.5",
+        68.6
+       ]
+      ],
+      "highlight": "GPT-6.3 Astra",
+      "source": {
+       "name": "OpenAI, tabla de benchmarks",
+       "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+      }
+     },
+     "id": "2026-12-14-ia-1"
+    }
+   ]
+  },
+  {
+   "id": "herramientas",
+   "title": "Herramientas",
+   "items": [
+    {
+     "title": "T3 Code: una sola app para manejar Claude Code, Codex y otros agentes desde el ordenador o el móvil",
+     "summary": "Proyecto de código abierto (licencia MIT) que ejecuta los agentes de programación en tu máquina con una única interfaz: escritorio, web y apps para iOS y Android; cada conversación puede trabajar en su propia copia del repositorio. Tiene 99.300 estrellas y 16.800 forks en GitHub. Se prueba sin instalar con `npx t3@latest`, teniendo ya Claude Code o Codex con sesión iniciada.",
+     "why": "Es la forma más sencilla de probar agentes que programan por ti, incluso desde el móvil.",
+     "lang": "es",
+     "sources": [
+      {
+       "name": "GitHub: pingdotgg/t3code",
+       "url": "https://github.com/pingdotgg/t3code"
+      },
+      {
+       "name": "Trendshift, semana 47",
+       "url": "https://trendshift.io/weekly/2026/47"
+      }
+     ],
+     "tags": [
+      "herramientas",
+      "IA"
+     ],
+     "kind": "news",
+     "id": "2026-12-14-herramientas-1"
+    },
+    {
+     "title": "last30days: una «skill» que resume qué dice la gente de cualquier tema en los últimos 30 días",
+     "summary": "Complemento para agentes (Claude Code, Codex, Cursor, Gemini CLI…) que busca un tema en Reddit, X, YouTube, TikTok, Hacker News, Polymarket y más de 15 fuentes, puntúa por interacción y escribe un informe. Reddit, Hacker News, Polymarket y GitHub funcionan sin configurar nada. 84.100 estrellas en GitHub; necesita Python 3.12 o superior.",
+     "why": "Te sirve para tomar el pulso a una acción, una cripto o una tecnología con lo que dicen la gente y los mercados de predicción, no los editores.",
+     "lang": "es",
+     "sources": [
+      {
+       "name": "GitHub: mvanhorn/last30days-skill",
+       "url": "https://github.com/mvanhorn/last30days-skill"
+      }
+     ],
+     "tags": [
+      "herramientas",
+      "IA"
+     ],
+     "kind": "news",
+     "id": "2026-12-14-herramientas-2"
+    }
+   ]
+  },
+  {
+   "id": "ideas",
+   "title": "Ideas",
+   "items": [
+    {
+     "id": "2026-12-14-ideas-1",
+     "kind": "idea",
+     "lang": "es",
+     "idea": "idea-0002",
+     "mode": "build",
+     "line": "Oficios y mano de obra",
+     "title": "El fontanero a precio cerrado, vendido a las agencias que gestionan alquileres y no a los caseros uno a uno",
+     "summary": "Nuevo ángulo para la idea-0002: en vez de buscar caseros de uno en uno, ser el brazo de reparaciones de las agencias de barrio y gestoras pequeñas de Madrid que llevan pisos de alquiler. Gestoras como Vivara cobran al casero entre el 5 % y el 8 % de la renta e incluyen la «gestión de incidencias», pero no tienen técnicos propios. Tú les das un catálogo de precios cerrados, la clasificación por foto o vídeo con IA y un parte con fotos del antes y el después, con la factura a nombre del propietario. Un solo cliente te trae 50–300 pisos de golpe.",
+     "why": "Te gustó la idea-0002; este ángulo resuelve su punto más débil (conseguir clientes de uno en uno) y se puede probar este mes con dos o tres agencias.",
+     "tags": [
+      "oficios",
+      "vivienda",
+      "IA"
+     ],
+     "sources": [
+      {
+       "name": "Ministerio de Consumo (DSCA), 23-abr-2026: el 61 % del alquiler, en manos de multiarrendadores y personas jurídicas",
+       "url": "https://www.dsca.gob.es/es/comunicacion/notas-prensa/61-mercado-alquiler-esta-manos-multiarrendadores-particulares-personas"
+      },
+      {
+       "name": "BOE: Ley de Arrendamientos Urbanos, art. 21",
+       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-26003"
+      },
+      {
+       "name": "Vivara: gestión integral del alquiler en Madrid",
+       "url": "https://www.vivara.io/gestion-integral-alquiler-madrid"
+      },
+      {
+       "name": "OCU: delegar la gestión del alquiler",
+       "url": "https://www.ocu.org/fincas-y-casas/gestion/alquiler/analisis/2023/09/delegar-la-gestion-del-alquiler"
+      },
+      {
+       "name": "Housfy: gestión de alquileres en Madrid",
+       "url": "https://housfy.com/blog/gestion-de-alquileres-en-madrid-todo-lo-que-debes-saber-si-alquilas-en-la-capital/"
+      },
+      {
+       "name": "Fixflo: precios (Reino Unido)",
+       "url": "https://www.fixflo.com/pricing/lettings"
+      },
+      {
+       "name": "Cronoshare: tarifas de fontaneros y electricistas",
+       "url": "https://www.cronoshare.com/comunidad/p/sala-prensa/nacional/cronoshare-escasez-fontaneros-electricistas-espana"
+      },
+      {
+       "name": "Comunidad de Madrid: empresas instaladoras habilitadas",
+       "url": "https://www.comunidad.madrid/node/73942"
+      }
+     ],
+     "chart": {
+      "type": "bar",
+      "title": "Viviendas alquiladas por particulares en España (millones)",
+      "unit": " M",
+      "data": [
+       [
+        "2016",
+        1.9
+       ],
+       [
+        "2023",
+        2.57
+       ]
+      ],
+      "highlight": "2023",
+      "source": {
+       "name": "Ministerio de Consumo (DSCA), con datos IEF-AEAT",
+       "url": "https://www.dsca.gob.es/es/comunicacion/notas-prensa/61-mercado-alquiler-esta-manos-multiarrendadores-particulares-personas"
+      }
+     },
+     "body": "**El cambio respecto a la idea-0002.** Antes el cliente era el casero con 1–10 pisos y una cuota mensual. Ahora es quien ya gestiona muchos pisos: agencias de barrio con cartera de gestión, gestoras pequeñas y administradores. El casero suelto queda como canal secundario.\n\n**Por qué este cliente.**\n- La obligación es del casero: el art. 21 de la LAU le obliga a hacer las reparaciones necesarias para conservar la vivienda ([BOE](https://www.boe.es/buscar/act.php?id=BOE-A-1994-26003)). Cuando un piso lo lleva una gestora, la llamada a las 22:00 por una fuga le llega a la gestora.\n- Las gestoras ya cobran por coordinar incidencias: Vivara lo incluye en su plan del 5 % + IVA de la renta, y el plan con seguro de impago es del 8 % ([Vivara](https://www.vivara.io/gestion-integral-alquiler-madrid)); la OCU cita comisiones del 4,6–5 %. Ninguna tiene red propia de técnicos.\n- Cada vez más pisos en esas manos: las viviendas alquiladas por particulares pasaron de 1,90 a 2,57 millones entre 2016 y 2023, y en Madrid el 56,4 % pertenece a caseros con dos o más pisos ([DSCA](https://www.dsca.gob.es/es/comunicacion/notas-prensa/61-mercado-alquiler-esta-manos-multiarrendadores-particulares-personas)).\n\n**El producto.**\n1. Un enlace de WhatsApp por piso. El inquilino manda foto o vídeo, la IA clasifica la incidencia (fontanería, electricidad, electrodoméstico, «no es del casero») y propone un precio del catálogo.\n2. La gestora aprueba con un clic, va el técnico y se cierra el parte con fotos. La factura sale a nombre del propietario.\n3. Cada mes, un informe por piso que la gestora enseña al casero como valor añadido.\n\n**Números (todo hipótesis hasta probarlo).**\n- Mercado: fontanero 25–40 €/h y urgencias 60–250 €/h ([Cronoshare](https://www.cronoshare.com/comunidad/p/sala-prensa/nacional/cronoshare-escasez-fontaneros-electricistas-espana)).\n- Catálogo: intervención de hasta 1 h a 79 € + materiales; cambio de termo de 80 l, 390 € instalado; desatasco, 95 €.\n- Coste: técnico autónomo a 30–35 €/h más desplazamiento; margen bruto del 35–45 %.\n- Volumen: 1–2 avisos por piso y año. Una gestora con 200 pisos daría 200–400 avisos; con un ticket medio de 120 €, 24.000–48.000 € de facturación y 9.000–20.000 € de margen por cliente. Con 3–4 gestoras ya vive tu amigo.\n- Referencia: Fixflo cobra en el Reino Unido desde 0,30 £ por piso y mes solo por el portal ([Fixflo](https://www.fixflo.com/pricing/lettings)). Aquí el software va gratis y se cobra la reparación.\n\n**Competencia, escasa en este punto exacto.** Cronoshare y Habitissimo venden contactos, no responsabilidad. Webel e IKEA Home Services van al consumidor. Reparalia y HomeServe trabajan para aseguradoras y solo siniestros cubiertos. Housfy podría montarlo; las cientos de agencias de barrio, no.\n\n**Regulación.** Para baja tensión y gas hay que ser o subcontratar una empresa instaladora habilitada ([Comunidad de Madrid](https://www.comunidad.madrid/node/73942)). La fontanería sin gas no exige carné.\n\n**Prueba barata este mes (menos de 300 €).**\n1. Una página con 15 precios y un WhatsApp Business.\n2. Visitar 15 agencias de un mismo distrito (Chamberí o Retiro): «30 días de coordinación gratis; solo pagáis las reparaciones a precio de catálogo».\n3. Cerrar tarifa fija por intervención con un fontanero autónomo y un electricista habilitado.\n4. Medir: cuántas agencias dicen que sí, avisos por cada 100 pisos y tiempo hasta la primera visita. Objetivo: 2 agencias y 20 avisos en 30 días.\n\n**Riesgo principal.** La capacidad, no la demanda: si el técnico falla una urgencia, la gestora te deja. Hacen falta 2–3 autónomos fiables antes de crecer, y esa es justo la escasez de la que nace este hilo."
+    },
+    {
+     "id": "2026-12-14-ideas-2",
+     "kind": "idea",
+     "lang": "es",
+     "idea": "idea-0004",
+     "mode": "build",
+     "line": "Oficios y mano de obra",
+     "title": "Academia puente: de regularizado a oficial con contrato, antes de que caduque su primer permiso",
+     "summary": "La regularización extraordinaria dejó 202.424 solicitudes en Madrid, la mayoría de latinoamericanos que ya viven aquí. Su permiso dura un año y después tendrán que pasar a las figuras ordinarias, donde un empleo estable pesa mucho. La idea: una agencia de colocación pequeña que hace una prueba práctica del oficio, organiza la formación obligatoria de prevención y coloca en subcontratas de obra. Paga la empresa: por ley, al trabajador no se le puede cobrar.",
+     "why": "Es la línea latinoamericana que querías juntar con Cuba, pero sin visados ni convenios: la gente ya está en Madrid y puede trabajar desde hoy. Y cubre a la vez «traer gente» y «formar gente».",
+     "tags": [
+      "oficios",
+      "inmigración",
+      "empleo"
+     ],
+     "sources": [
+      {
+       "name": "La Moncloa: balance de la regularización (2-jul-2026)",
+       "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Paginas/2026/020726-balance-regularizacion-extraordinaria.aspx"
+      },
+      {
+       "name": "La Moncloa: plazos y requisitos de la regularización",
+       "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Paginas/2026/proceso-regularizacion-migratoria.aspx"
+      },
+      {
+       "name": "BOE: Real Decreto 316/2026",
+       "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-8284"
+      },
+      {
+       "name": "BOE: Ley 3/2023 de Empleo (arts. 42.4 y 43)",
+       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-5365"
+      },
+      {
+       "name": "BOE: modificación del art. 141 del VII Convenio de la construcción (formación)",
+       "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-2663"
+      },
+      {
+       "name": "IFEMA/Construtec: plan de la Fundación Laboral para regularizados",
+       "url": "https://www.ifema.es/construtec/noticias-sector/fundacion-laboral-activa-plan-especifico-para-atraer-trabajadores-regulares"
+      },
+      {
+       "name": "Comunidad de Madrid: agencias de colocación",
+       "url": "https://www.comunidad.madrid/empleo/agencias-colocacion"
+      },
+      {
+       "name": "Educaweb: curso TPC homologado (precio de ejemplo)",
+       "url": "https://www.educaweb.com/curso/obtencion-tarjeta-profesional-construccion-valencia-116058/"
+      },
+      {
+       "name": "El Español: vacantes y salarios en la construcción",
+       "url": "https://www.elespanol.com/sociedad/20260817/espana-necesita-trabajadores-construccion-vacantes-salarios-anuales/1003744352826_0.html"
+      }
+     ],
+     "body": "**Por qué une Cuba y Latinoamérica en una sola línea.** Colombia, Venezuela, Perú y Honduras suman el 51,4 % de las 1.174.978 solicitudes; en Madrid hubo 202.424 ([Moncloa](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Paginas/2026/020726-balance-regularizacion-extraordinaria.aspx)). No hace falta convenio, visado ni catálogo: la regularización ya «permite trabajar en todo el territorio nacional y en cualquier sector de actividad» ([Moncloa](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Paginas/2026/proceso-regularizacion-migratoria.aspx); [RD 316/2026](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-8284)). Los cubanos con nacionalidad por la «ley de nietos» entran por la misma puerta. Y, según el reportero de esta noche, el «atajo peruano» no aparece en el BOE: esta vía no depende de él.\n\n**Por qué ahora.** El permiso tiene una vigencia inicial de un año; las primeras renovaciones llegan en la primavera y el verano de 2027. *Hipótesis:* un contrato y cotizaciones serán lo que más pese en ese paso. El Gobierno PP-Vox puede endurecer las renovaciones: vigílalo en el hilo.\n\n**Cómo funciona.**\n1. Captación gratuita para el trabajador (asociaciones de colombianos, venezolanos y peruanos, parroquias, grupos de WhatsApp). La IA hace la primera entrevista, comprueba la documentación y pide un vídeo de una tarea real.\n2. Prueba práctica de medio día en un taller alquilado (alicatado, pladur, fontanería básica). Es lo que la separa de una bolsa de currículums.\n3. Formación obligatoria de prevención que exige el convenio de la construcción ([art. 141](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-2663)), en centros homologados, gratuita para desempleados o por unos 75–280 €.\n4. Colocación en subcontratas de reformas y acabados.\n\n**Ojo con la TPC.** Según fuentes secundarias, la Tarjeta Profesional de la Construcción exige haber cotizado unos 30 días en el sector. No se vende «la TPC» antes del primer empleo: se vende formación hecha + primer contrato, y después la tarjeta. Ese hueco es el negocio.\n\n**Quién paga y cuánto.** La empresa: la Ley de Empleo obliga a las agencias a garantizar la gratuidad para el trabajador ([BOE](https://www.boe.es/buscar/act.php?id=BOE-A-2023-5365)). Darse de alta como agencia es una declaración responsable ([Comunidad de Madrid](https://www.comunidad.madrid/empleo/agencias-colocacion)). *Hipótesis:* 600–1.200 € por colocación que siga a los 60 días; con 10 al mes, 6.000–12.000 €.\n\n**Competencia.** La Fundación Laboral forma a regularizados con cursos cortos, sin fontanería ni electricidad, pero no selecciona ni coloca ([IFEMA](https://www.ifema.es/construtec/noticias-sector/fundacion-laboral-activa-plan-especifico-para-atraer-trabajadores-regulares)). Las ETT grandes no hacen pruebas de oficio. Los reclutadores en origen miran fuera.\n\n**Prueba barata este mes.**\n1. Presentar la declaración responsable de agencia de colocación (gratis).\n2. Llamar a 20 subcontratas de reformas: «¿Pagaríais 800 € por un oficial de alicatado o pladur ya probado, con la prevención hecha y garantía de 60 días?».\n3. Juntar 30 candidatos con una publicación en grupos de colombianos y venezolanos de Madrid.\n4. Objetivo: 3 empresas que digan «mándame dos» y 1 colocación antes del 15 de enero.\n\n**Riesgo principal.** Las constructoras pequeñas contratan por el boca a boca y no están acostumbradas a pagar por seleccionar. Y el riesgo político: que el nuevo Gobierno complique las renovaciones de 2027."
+    },
+    {
+     "id": "2026-12-14-ideas-3",
+     "kind": "idea",
+     "lang": "es",
+     "idea": "idea-0005",
+     "mode": "explore",
+     "line": "Cuidados y envejecimiento",
+     "title": "El «gestor de la dependencia» que pagan las empresas a los empleados con padres mayores",
+     "summary": "Conseguir la ayuda de la dependencia en España tarda de media 341 días, casi el doble del máximo legal de 180. La idea: un servicio que lleva el expediente del padre o la madre de un empleado (lo presenta, lo sigue, recurre el grado si sale bajo y organiza la ayuda a domicilio), vendido a recursos humanos como beneficio para la plantilla, como Wellthy en EE. UU., o a las familias a precio cerrado. La IA prepara escritos y vigila plazos; un trabajador social pone la parte humana.",
+     "why": "Un sector lejos de los oficios y de la contabilidad, con poca competencia como beneficio de empresa en España, con dinero público que crece y que se puede montar a tiempo parcial con un amigo.",
+     "tags": [
+      "cuidados",
+      "envejecimiento",
+      "IA"
+     ],
+     "sources": [
+      {
+       "name": "SID-INICO / Servimedia: 342 días de espera y 286.861 personas en lista (30-jun-2025)",
+       "url": "https://sid-inico.usal.es/?p=331186"
+      },
+      {
+       "name": "XXVI Dictamen del Observatorio de la Dependencia (2026)",
+       "url": "https://blogs.uned.es/catedraunedfuenlabrada/wp-content/uploads/sites/313/2026/07/XXVI-DICTAMEN-OBSERVATORIO-DE-LA-DEPENDENCIA.pdf"
+      },
+      {
+       "name": "El Salto: más de 32.000 personas murieron en 2025 esperando",
+       "url": "https://www.elsaltodiario.com/dependencia/de-32-mil-personas-murieron-2025-esperando-atencion-dependencia"
+      },
+      {
+       "name": "Ministerio de Derechos Sociales: 6.200 M€ para refundar la dependencia",
+       "url": "https://www.dsca.gob.es/va/comunicacion/notas-prensa/gobierno-invierte-6200-millones-euros-refundar-sistema-dependencia"
+      },
+      {
+       "name": "BOE 24-nov-2026: convenio IMSERSO–Comunidad de Madrid",
+       "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24695"
+      },
+      {
+       "name": "BOE: Ley 39/2006 de Dependencia",
+       "url": "https://www.boe.es/eli/es/l/2006/12/14/39/con"
+      },
+      {
+       "name": "Comunidad de Madrid: nuevo decreto de dependencia",
+       "url": "https://www.comunidad.madrid/notas-prensa/2025/10/22/comunidad-madrid-inicia-tramitacion-nuevo-decreto-dependencia-reducir-tramites-aumentar-prestaciones-personalizar-atencion"
+      },
+      {
+       "name": "TechCrunch: Wellthy levanta 25 M$",
+       "url": "https://techcrunch.com/2023/05/11/wellthy-lands-25m-to-grow-its-tech-enabled-care-concierge-business/"
+      },
+      {
+       "name": "Wellthy: planes para empresas",
+       "url": "https://www.wellthy.com/employers/purchase-plan"
+      },
+      {
+       "name": "Tododisca: Cuideo y el asesoramiento en dependencia",
+       "url": "https://www.tododisca.com/ley-dependencia-ayuda-recibir-mas-millon-personas-espana"
+      }
+     ],
+     "chart": {
+      "type": "hbar",
+      "title": "Días de tramitación de la dependencia (30-jun-2025)",
+      "unit": " días",
+      "data": [
+       [
+        "Castilla y León",
+        113
+       ],
+       [
+        "Plazo legal",
+        180
+       ],
+       [
+        "Media de España",
+        342
+       ],
+       [
+        "Canarias",
+        521
+       ],
+       [
+        "Andalucía",
+        574
+       ]
+      ],
+      "highlight": "Media de España",
+      "source": {
+       "name": "Observatorio de la Dependencia, vía Servimedia/SID-INICO",
+       "url": "https://sid-inico.usal.es/?p=331186"
+      }
+     },
+     "body": "**El problema.** A 30 de junio de 2025 había 286.861 personas en lista de espera y la tramitación tardaba de media 342 días, frente a un máximo legal de 180 ([SID-INICO](https://sid-inico.usal.es/?p=331186)). Al cierre de 2025 eran 341 días, y 32.704 personas murieron esperando ([El Salto](https://www.elsaltodiario.com/dependencia/de-32-mil-personas-murieron-2025-esperando-atencion-dependencia)). En Madrid la lista subió un 32,8 % en el primer semestre de 2025. Quien lo sufre es el hijo o la hija de 45–60 años con trabajo a tiempo completo.\n\n**Por qué ahora.**\n- Más dinero: desde el 1 de julio de 2026 el Estado duplica lo que paga por cada dependiente de grado II y III (el III pasa de 290 a 660 € al mes) ([Ministerio](https://www.dsca.gob.es/va/comunicacion/notas-prensa/gobierno-invierte-6200-millones-euros-refundar-sistema-dependencia)).\n- Madrid firmó con el IMSERSO un convenio de 112,8 M€ para reducir la lista de espera ([BOE](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24695)) y prepara un decreto nuevo. Cuando cambian las reglas, crece la demanda de quien las explique.\n\n**El servicio.**\n- **Expediente completo:** solicitud, informe de salud, preparación de la visita de valoración, seguimiento del plan de atención (PIA), revisión de grado y recurso.\n- **Coordinación:** comparar ayuda a domicilio, centro de día, residencia o cuidadora, y qué cubre lo público.\n- **IA como palanca:** rellena formularios a partir de los informes médicos, vigila plazos, redacta borradores de recurso. Un trabajador social a media jornada revisa y acompaña (*hipótesis*).\n- Representar a alguien ante la Administración no exige ser gestor ni abogado (Ley 39/2015). *Confirmarlo con un abogado antes de anunciar recursos.*\n\n**Quién paga y cuánto (hipótesis).**\n- **Familias:** 290 € por expediente completo; 190 € por revisión de grado o recurso.\n- **Empresas, el modelo bueno:** 3–5 € por empleado y mes, o 450 € por caso. Wellthy levantó 25 M$ con este modelo en EE. UU. ([TechCrunch](https://techcrunch.com/2023/05/11/wellthy-lands-25m-to-grow-its-tech-enabled-care-concierge-business/)). Para 500 empleados, 18.000–30.000 € al año. El argumento: menos permisos y reducciones de jornada por cuidado de familiares.\n\n**Competencia.** Escasa y de lado: Cuideo asesora sobre dependencia como gancho para vender cuidadoras; los servicios sociales lo tramitan gratis, pero están saturados. No aparece ningún servicio vendido como beneficio para la plantilla (comprobar contra Cobee y Pluxee).\n\n**Prueba barata este mes.**\n1. Una página: «Te llevamos el expediente de dependencia de tu padre: 290 €, precio cerrado», y 150 € en Google para «solicitar dependencia Madrid».\n2. Ofrecerlo gratis a 5 compañeros a cambio de su opinión, y preguntar a recursos humanos si lo pagaría.\n3. Objetivo: 3 familias que paguen y una conversación con RR. HH. que llegue a hablar de precio.\n\n**Riesgo principal.** Las esperas las causa la falta de valoradores y presupuesto, no los formularios: el gestor no acorta la cola, solo evita errores y meses perdidos. Si las familias no notan la diferencia, no pagan. Y vender a empresas en España es lento (3–6 meses)."
+    }
+   ]
+  }
+ ],
+ "threads": [
+  {
+   "id": "oficios-madrid",
+   "title": "Oficios en Madrid: falta de mano de obra",
+   "update": "Anexo del BOE leído entero, convenio de la construcción de Madrid (oficial de 1ª: 25.103 €/año en 2026), el atajo peruano pasa a «sin confirmar» y primer mapa de competidores (HomeServe, Webel, Cronoshare)."
+  },
+  {
+   "id": "cartera",
+   "title": "Tu cartera: qué vigilar",
+   "update": "Cierres del viernes de 13 posiciones, BTC/Strategy al día y Oracle esta noche."
+  }
+ ],
+ "ask": {
+  "id": "2026-12-14-q1",
+  "q": "La tira de arriba, con bitcoin y tus tres mayores movimientos: ¿te vale así?",
+  "options": [
+   "Sí, así",
+   "Quiero ver todas mis acciones",
+   "Menos cifras"
+  ]
+ }
+}

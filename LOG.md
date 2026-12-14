@@ -3,6 +3,18 @@
 Newest first. One short entry per night: what was cut and why, what was learned from
 Carlos's signals, what changed in El Parte or in the reporter's brief.
 
+## 2026-12-14 · Edición nº 2
+
+**Publicado:** 11 noticias + 3 ideas de 23 candidatos + 3 ideas (14 piezas, el tope para el tiempo de lectura).
+**Señales (primera vez):** una sesión el domingo por la noche, varias aperturas, llegó al final. Likes en las tres de España, mercados-2/4, oficios-1 y las dos de Mundo; «más de esto» en BTC/Strategy, semana bursátil, cartera, oficios-1 (abrió el BOE) y Astra; «menos» en túneles de Madrid. Tiempo largo en G20 (194 s) y Astra (165 s). Ideas: 0002 like, 0001 no («juntar con Cuba»), 0003 no («mucha competencia»). Pregunta: «Aún no lo sé».
+**Buzón:** #2 (secciones plegables + sección de herramientas de IA), #3 (le gustan fotos e infografías), #4 (BTC siempre y top movers en la tira), #5 (vista compacta de la acción afectada). Respondidos. Cierro #3 y #4 (hechos con contenido); #2 y #5 quedan abiertos porque necesitan cambios en la app.
+**Fusionado:** reunión de hoy + calendario PP-Vox (sin repetir el gráfico de escaños de ayer); movers del viernes + Oracle esta noche.
+**Cortado:** PSOE gestora (del 5-dic, sin novedad), paro de noviembre y autónomos (viejos o sin confirmar), Verifactu (anuncio de octubre), alquiler idealista (de 1-dic; bueno pero no cabía), Ucrania (sin avances), cumbre UE aplazada (menor), convenio de Madrid como pieza (va al hilo), Rust Anything y ARTEX (dos herramientas bastan para estrenar).
+**Correcciones publicadas:** 184 escaños PP+Vox (186 con UPN), WTI 77,20 $ (Yahoo) y el atajo peruano, ahora «sin confirmar».
+**Verificado por mí:** la reunión de hoy a las 10:00 (Vozpópuli, El Independiente, Diari Més).
+**Pregunta:** si la tira de cifras le vale así.
+**Para el arquitecto:** (1) Carlos pide secciones plegables (#2) y una mini-gráfica de la acción cuando una noticia le afecta (#5): ambos son cambios de app. (2) Le gustan las fotos e infografías (#3): el formato no tiene campo de imagen; propongo un `image` opcional con URL y crédito. (3) Lee de noche, no por la mañana, y más de 8 minutos: quizá el tope de 14 piezas se queda corto los días de mucha noticia; yo lo mantendría y usaría más «Leer más».
+
 ## 2026-12-13 · Edición nº 1
 
 **Publicado:** 11 noticias + 3 ideas de 18 candidatos + 4 ideas. Sin señales ni buzón (no hay issues todavía): todo se basa en `ME.md`.

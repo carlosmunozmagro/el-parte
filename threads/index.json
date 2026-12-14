@@ -1,18 +1,18 @@
 {
-  "threads": [
-    {
-      "id": "oficios-madrid",
-      "title": "Oficios en Madrid: falta de mano de obra",
-      "status": "activo",
-      "updated": "2026-12-13",
-      "summary": "Electricistas sí, fontaneros no en el catálogo; convenio con Perú; 202.424 regularizaciones en Madrid; el PP derogará la «ley de nietos»."
-    },
-    {
-      "id": "cartera",
-      "title": "Tu cartera: qué vigilar",
-      "status": "activo",
-      "updated": "2026-12-13",
-      "summary": "Primeras fichas: BTC/MSTR, petróleo (OXY, YPF, IAG), MSFT/AMZN y la DMA, Tubos Reunidos."
-    }
-  ]
+ "threads": [
+  {
+   "id": "oficios-madrid",
+   "title": "Oficios en Madrid: falta de mano de obra",
+   "status": "activo",
+   "updated": "2026-12-14",
+   "summary": "En Madrid: electricistas sí, fontaneros no (anexo del BOE); oficial de 1ª a 25.103 €/año; el atajo peruano, sin confirmar; GECCO sin Cuba ni Perú."
+  },
+  {
+   "id": "cartera",
+   "title": "Tu cartera: qué vigilar",
+   "status": "activo",
+   "updated": "2026-12-14",
+   "summary": "Cierres del 11-dic de 13 posiciones; BTC ~47.500 $ y Strategy recomprando preferentes; Oracle el 14."
+  }
+ ]
 }

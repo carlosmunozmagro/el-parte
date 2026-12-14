@@ -8,6 +8,11 @@
   {
    "id": "rollup-ia",
    "title": "Comprar negocios tradicionales y modernizarlos con IA",
+   "status": "en pausa"
+  },
+  {
+   "id": "cuidados",
+   "title": "Cuidados y envejecimiento",
    "status": "activa"
   }
  ],
@@ -19,14 +24,18 @@
    "line": "oficios",
    "mode": "build",
    "parent": null,
-   "status": "nueva",
-   "rating": null,
+   "status": "descartada",
+   "rating": "no",
    "first_seen": "2026-12-13",
-   "updated": "2026-12-13",
+   "updated": "2026-12-14",
    "log": [
     {
      "d": "2026-12-13",
      "t": "Propuesta en la edición nº 1 (2026-12-13-ideas-1). Sin valorar aún."
+    },
+    {
+     "d": "2026-12-14",
+     "t": "Carlos: No («Muy similar al hilo que tenemos abierto de Cuba, lo juntamos»). Se integra en el hilo oficios-madrid como línea de trabajo, no como idea aparte. Además, la mesa comprobó que el supuesto convenio con Perú que evitaría el SEPE no aparece en ningún texto oficial (BOE: GECCO 2026; convenio de 1959; acuerdo de 2004): la premisa queda sin confirmar."
     }
    ],
    "sources": [
@@ -67,14 +76,18 @@
    "line": "oficios",
    "mode": "build",
    "parent": null,
-   "status": "nueva",
-   "rating": null,
+   "status": "creciendo",
+   "rating": "like",
    "first_seen": "2026-12-13",
-   "updated": "2026-12-13",
+   "updated": "2026-12-14",
    "log": [
     {
      "d": "2026-12-13",
      "t": "Propuesta en la edición nº 1 (2026-12-13-ideas-3). Sin valorar aún."
+    },
+    {
+     "d": "2026-12-14",
+     "t": "Carlos: Me gusta. Edición nº 2 (2026-12-14-ideas-1) la lleva un paso más: venderla a agencias y gestoras pequeñas de alquiler de Madrid (cada una aporta 50–300 pisos) en vez de a caseros uno a uno. Dato: el 61 % del alquiler está en manos de multiarrendadores y personas jurídicas (Ministerio de Consumo, abr. 2026)."
     }
    ],
    "sources": [
@@ -109,6 +122,34 @@
     {
      "name": "Comunidad de Madrid: empresas instaladoras habilitadas",
      "url": "https://www.comunidad.madrid/node/73942"
+    },
+    {
+     "name": "Ministerio de Consumo (DSCA), 23-abr-2026: el 61 % del alquiler, en manos de multiarrendadores y personas jurídicas",
+     "url": "https://www.dsca.gob.es/es/comunicacion/notas-prensa/61-mercado-alquiler-esta-manos-multiarrendadores-particulares-personas"
+    },
+    {
+     "name": "BOE: Ley de Arrendamientos Urbanos, art. 21",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-26003"
+    },
+    {
+     "name": "Vivara: gestión integral del alquiler en Madrid",
+     "url": "https://www.vivara.io/gestion-integral-alquiler-madrid"
+    },
+    {
+     "name": "OCU: delegar la gestión del alquiler",
+     "url": "https://www.ocu.org/fincas-y-casas/gestion/alquiler/analisis/2023/09/delegar-la-gestion-del-alquiler"
+    },
+    {
+     "name": "Housfy: gestión de alquileres en Madrid",
+     "url": "https://housfy.com/blog/gestion-de-alquileres-en-madrid-todo-lo-que-debes-saber-si-alquilas-en-la-capital/"
+    },
+    {
+     "name": "Fixflo: precios (Reino Unido)",
+     "url": "https://www.fixflo.com/pricing/lettings"
+    },
+    {
+     "name": "Cronoshare: tarifas de fontaneros y electricistas",
+     "url": "https://www.cronoshare.com/comunidad/p/sala-prensa/nacional/cronoshare-escasez-fontaneros-electricistas-espana"
     }
    ]
   },
@@ -119,14 +160,18 @@
    "line": "rollup-ia",
    "mode": "explore",
    "parent": null,
-   "status": "nueva",
-   "rating": null,
+   "status": "descartada",
+   "rating": "no",
    "first_seen": "2026-12-13",
-   "updated": "2026-12-13",
+   "updated": "2026-12-14",
    "log": [
     {
      "d": "2026-12-13",
      "t": "Propuesta en la edición nº 1 (2026-12-13-ideas-4). Sin valorar aún."
+    },
+    {
+     "d": "2026-12-14",
+     "t": "Carlos: No («Ya tiene mucha competencia»). La línea rollup-ia queda en pausa hasta que haya un ángulo con menos competencia."
     }
    ],
    "sources": [
@@ -157,6 +202,122 @@
     {
      "name": "Copilot Gestoría: los fondos están comprando gestorías",
      "url": "https://copilotgestoria.com/blog/fondos-comprando-gestorias-como-competir-sin-vender-despacho-2026"
+    }
+   ]
+  },
+  {
+   "id": "idea-0004",
+   "title": "Academia puente: de regularizado a oficial con contrato, antes de que caduque su primer permiso",
+   "pitch": "La regularización extraordinaria dejó 202.424 solicitudes en Madrid, la mayoría de latinoamericanos que ya viven aquí. Su permiso dura un año y después tendrán que pasar a las figuras ordinarias, donde un empleo estable pesa mucho. La idea: una agencia de colocación pequeña que hace una prueba práctica del oficio, organiza la formación obligatoria de prevención y coloca en subcontratas de obra. Paga la empresa: por ley, al trabajador no se le puede cobrar.",
+   "line": "oficios",
+   "mode": "build",
+   "parent": null,
+   "status": "nueva",
+   "rating": null,
+   "first_seen": "2026-12-14",
+   "updated": "2026-12-14",
+   "log": [
+    {
+     "d": "2026-12-14",
+     "t": "Propuesta en la edición nº 2 (2026-12-14-ideas-2). Recupera la academia puente que se guardó el 13 dic; cubre a la vez «traer» y «formar» gente, sin visados."
+    }
+   ],
+   "sources": [
+    {
+     "name": "La Moncloa: balance de la regularización (2-jul-2026)",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Paginas/2026/020726-balance-regularizacion-extraordinaria.aspx"
+    },
+    {
+     "name": "La Moncloa: plazos y requisitos de la regularización",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Paginas/2026/proceso-regularizacion-migratoria.aspx"
+    },
+    {
+     "name": "BOE: Real Decreto 316/2026",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-8284"
+    },
+    {
+     "name": "BOE: Ley 3/2023 de Empleo (arts. 42.4 y 43)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-5365"
+    },
+    {
+     "name": "BOE: modificación del art. 141 del VII Convenio de la construcción (formación)",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-2663"
+    },
+    {
+     "name": "IFEMA/Construtec: plan de la Fundación Laboral para regularizados",
+     "url": "https://www.ifema.es/construtec/noticias-sector/fundacion-laboral-activa-plan-especifico-para-atraer-trabajadores-regulares"
+    },
+    {
+     "name": "Comunidad de Madrid: agencias de colocación",
+     "url": "https://www.comunidad.madrid/empleo/agencias-colocacion"
+    },
+    {
+     "name": "Educaweb: curso TPC homologado (precio de ejemplo)",
+     "url": "https://www.educaweb.com/curso/obtencion-tarjeta-profesional-construccion-valencia-116058/"
+    },
+    {
+     "name": "El Español: vacantes y salarios en la construcción",
+     "url": "https://www.elespanol.com/sociedad/20260817/espana-necesita-trabajadores-construccion-vacantes-salarios-anuales/1003744352826_0.html"
+    }
+   ]
+  },
+  {
+   "id": "idea-0005",
+   "title": "El «gestor de la dependencia» que pagan las empresas a los empleados con padres mayores",
+   "pitch": "Conseguir la ayuda de la dependencia en España tarda de media 341 días, casi el doble del máximo legal de 180. La idea: un servicio que lleva el expediente del padre o la madre de un empleado (lo presenta, lo sigue, recurre el grado si sale bajo y organiza la ayuda a domicilio), vendido a recursos humanos como beneficio para la plantilla, como Wellthy en EE. UU., o a las familias a precio cerrado. La IA prepara escritos y vigila plazos; un trabajador social pone la parte humana.",
+   "line": "cuidados",
+   "mode": "explore",
+   "parent": null,
+   "status": "nueva",
+   "rating": null,
+   "first_seen": "2026-12-14",
+   "updated": "2026-12-14",
+   "log": [
+    {
+     "d": "2026-12-14",
+     "t": "Propuesta en la edición nº 2 (2026-12-14-ideas-3). Primera exploración fuera de oficios y contabilidad."
+    }
+   ],
+   "sources": [
+    {
+     "name": "SID-INICO / Servimedia: 342 días de espera y 286.861 personas en lista (30-jun-2025)",
+     "url": "https://sid-inico.usal.es/?p=331186"
+    },
+    {
+     "name": "XXVI Dictamen del Observatorio de la Dependencia (2026)",
+     "url": "https://blogs.uned.es/catedraunedfuenlabrada/wp-content/uploads/sites/313/2026/07/XXVI-DICTAMEN-OBSERVATORIO-DE-LA-DEPENDENCIA.pdf"
+    },
+    {
+     "name": "El Salto: más de 32.000 personas murieron en 2025 esperando",
+     "url": "https://www.elsaltodiario.com/dependencia/de-32-mil-personas-murieron-2025-esperando-atencion-dependencia"
+    },
+    {
+     "name": "Ministerio de Derechos Sociales: 6.200 M€ para refundar la dependencia",
+     "url": "https://www.dsca.gob.es/va/comunicacion/notas-prensa/gobierno-invierte-6200-millones-euros-refundar-sistema-dependencia"
+    },
+    {
+     "name": "BOE 24-nov-2026: convenio IMSERSO–Comunidad de Madrid",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24695"
+    },
+    {
+     "name": "BOE: Ley 39/2006 de Dependencia",
+     "url": "https://www.boe.es/eli/es/l/2006/12/14/39/con"
+    },
+    {
+     "name": "Comunidad de Madrid: nuevo decreto de dependencia",
+     "url": "https://www.comunidad.madrid/notas-prensa/2025/10/22/comunidad-madrid-inicia-tramitacion-nuevo-decreto-dependencia-reducir-tramites-aumentar-prestaciones-personalizar-atencion"
+    },
+    {
+     "name": "TechCrunch: Wellthy levanta 25 M$",
+     "url": "https://techcrunch.com/2023/05/11/wellthy-lands-25m-to-grow-its-tech-enabled-care-concierge-business/"
+    },
+    {
+     "name": "Wellthy: planes para empresas",
+     "url": "https://www.wellthy.com/employers/purchase-plan"
+    },
+    {
+     "name": "Tododisca: Cuideo y el asesoramiento en dependencia",
+     "url": "https://www.tododisca.com/ley-dependencia-ayuda-recibir-mas-millon-personas-espana"
     }
    ]
   }

@@ -51,9 +51,11 @@ a 2–4 sentence `summary` (the pitch), `why`, `sources`, and a `body` with the 
 
 <!-- The editor rewrites this section with specific coaching based on Carlos's ratings. -->
 
-*From the 13 Dec edition (nº 1). No ratings yet.*
+*From the 14 Dec edition (nº 2). First ratings are in.*
 
-- **Published:** idea-0001 Puente Lima–Madrid (build, oficios), idea-0002 fontanero a precio cerrado para caseros (build, oficios), idea-0003 comprar una gestoría y modernizarla con IA (explore, new line `rollup-ia`). The **academia puente** (regularizados → TPC → colocación) was good but I held it back so the trades line didn't take three of three slots; it lives in the `oficios-madrid` thread. Bring it back once Carlos's answer to tonight's question («traer gente de fuera / formar a la que ya está aquí / montar el servicio») tells us which path he prefers.
-- **Quality bar was right:** who pays and how much, why now, competitors, a cheap test this month, the main risk, numbers marked as hypotheses when they are. Keep that structure.
-- **Until ratings arrive:** at most 2 trades ideas per night, plus 1 exploration in a sector far from trades and from accounting (e.g. something in energy, health, travel or consumer goods in Spain). Don't build on idea-0001/0002/0003 until he rates them, unless there is real news (e.g. PP–Vox move on arraigo or the catalogue).
-- **Double-check legal shortcuts at the source.** The "Peru agreement skips the SEPE certificate" claim came via a press article citing another; if an idea depends on a rule, link the rule itself (BOE, convenio).
+- **Ratings:** idea-0002 (fontanero a precio cerrado) **like** → growing. idea-0001 (puente Lima–Madrid) **no**: «muy similar al hilo de Cuba, lo juntamos» — he doesn't want it as a separate idea; it lives in the `oficios-madrid` thread. idea-0003 (comprar una gestoría) **no**: «ya tiene mucha competencia» → the `rollup-ia` line is paused.
+- **What that tells us:** he punishes crowded spaces and near-duplicates of what the thread already covers. For every idea, add one line on competition: who already does it in Spain and why there is still room (or not). If you can't argue the room, don't pitch it.
+- **Published tonight:** idea-0002 built on (sell to small rental agencies, not landlords one by one), idea-0004 academia puente (new, oficios) and idea-0005 gestor de la dependencia como beneficio de empresa (new line `cuidados`, exploration). Good mix; keep it: one that deepens what he liked, one new in his project, one far away.
+- **Next for idea-0002:** a concrete test plan with numbers: 3 named types of agency in Madrid, what a pilot contract would look like, price list for the 10 most common jobs (sourced), and the unit economics per job with the convenio wage (oficial 1ª 25.103 €/año, BOCM). Mark hypotheses as such.
+- **Explorations:** keep going far from trades and accounting. He liked concrete AI uses: an idea where AI does the boring part of an old service is welcome, as long as competition is thin.
+- **Legal premises:** keep linking the rule itself (BOE, BOCM). The Peru shortcut taught us that second-hand legal claims can be wrong.
