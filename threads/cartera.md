@@ -30,3 +30,13 @@ riesgos). No son recomendaciones de compra o venta.
 - **No encontrado en Finviz:** IAG (allí es Iamgold), EchoStar (SATS ahora es otra cosa), BYD, OHLA, Tubos Reunidos, ETF de emergentes.
 
 *Editor:* los tres mayores movimientos y bitcoin van ahora fijos en la tira de arriba (lo pediste en el buzón). Pendiente encontrar una fuente fiable de cierre para IAG, BYD, EchoStar, OHLA, Tubos Reunidos y el ETF de emergentes.
+
+## 15 dic 2026 · reportero
+
+- **Cierres del lunes 14-dic (Yahoo):** BYD (1211.HK) 59,40 HKD +5,79 %; YPF 34,21 $ +3,76 %; SPCX 146,95 $ +1,51 %; OHLA 0,4142 € +0,53 %; AMZN 253,28 $ +0,35 %; UBER 60,23 −0,23 %; ECHO 93,71 −0,46 %; IAG 5,60 € −0,53 %; KSPI 84,97 −0,64 %; DPZ 366,10 −0,71 %; KO 93,43 −0,80 %; GOOGL 266,59 −0,84 %; EEM 56,46 −1,47 %; HHH 70,52 −1,60 %; MSTR 59,05 −1,85 %; OXY 49,13 −1,96 %; MSFT 428,19 −2,66 %; NVO 39,51 −2,85 % ([Yahoo Finance](https://finance.yahoo.com/quote/1211.HK/history/)).
+- **EchoStar cotiza como ECHO** desde el 24-jun-2026 ([EchoStar IR](https://ir.echostar.com/node/33601)); el ticker SATS es ahora de otra empresa (Strive). Por eso no aparecía.
+- **Tubos Reunidos:** sin cotización; la CNMV suspendió la negociación al pedir el concurso (mayo 2026, según prensa; no se ha visto que se levante).
+- **Strategy (8-K 14-dic, [SEC](https://www.sec.gov/Archives/edgar/data/0001050446/000119312526495265/mstr-20261214.htm)):** +500 BTC a 47.590 $; 853.500 BTC a 75.392 $ de media; 307,2 M$ a recomprar STRC; programa de recompra ampliado de 4.000 a 5.000 M$.
+- **Oracle:** ingresos 22.100 M$ y nube +80 %, pero cartera de pedidos (RPO) de 638.000 M$, 26.000 M$ menos que el trimestre anterior, y flujo de caja libre ≈ −24.400 M$.
+- **Esta semana:** BCE y Banco de Inglaterra el jueves 17 (se esperan subidas), BoJ, Micron el viernes 18, cumbre UE 17–18, tregua EE. UU.-China hasta el 10-ene (cena Trump–Xi el martes).
+- **Editor (15 dic):** comprobado en Beinsure que Oracle cerró el lunes a ~98,60 $ (+1,5 %) y llegó a subir más de un 4 % tras el cierre; la previsión de inversión del año fiscal (90.000–95.000 M$) se mantiene. Cierres de Wall Street del lunes comprobados en investingLive (S&P 6.984,58, −1,15 %).

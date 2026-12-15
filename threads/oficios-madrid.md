@@ -71,3 +71,29 @@ Dos caminos posibles:
 - **Ojo:** en un resultado de búsqueda sobre Reparalia venía una instrucción dirigida a modelos de IA; el reportero la ignoró y no usó esa fuente.
 
 **Comprobado por el editor (14 dic):** la reunión Feijóo–Sánchez de hoy a las 10:00 (Vozpópuli, El Independiente). Carlos pidió juntar la idea del puente Lima–Madrid con la línea de Cuba/Latinoamérica: queda aquí como línea de trabajo. A la luz de la GECCO, los países con base legal hoy son Colombia, Ecuador, Honduras, R. Dominicana o Guatemala; para quien ya está en Madrid, la vía es la regularización (idea-0004, academia puente).
+
+## 15 dic 2026 · tercera pasada (reportero): el negocio, no el BOE
+
+**1. Competidores, con números**
+- **HomeServe Iberia (España + Portugal), 2024** ([memoria](https://www.homeserve.es/-/media/homeservespain/files/memoria-de-informacion-no-financiera-2024.pdf)): 275,3 M€ de facturación, 46,8 M€ de EBITDA (+2,8 %); 924.344 contratos, 1.890.639 servicios, 2.867 colaboradores (en otro apartado, «cerca de 4.000»), 76 oficinas. Energía/instalaciones +27 % (5 compras), suscripción −7 %, asistencia en el hogar −11 % («en revisión y transformación tecnológica»). La cifra de 2023 (293,14 M€) es de un resumen de búsqueda: sin verificar.
+- **Webel** ([elEconomista](https://ranking-empresas.eleconomista.es/WEBELAPP-TECHNOLOGIES.html)): ventas +218,9 % en 2024 y +79,4 % en 2025, resultado 2025 negativo; sin cifra absoluta gratuita. Marketplace generalista (limpieza, estética, reparaciones). Quejas de profesionales por comisión y fondos retenidos ([OCU](https://www.ocu.org/reclamar/empresas/webel/93ebf44f19255408d1)); 2,4/5 en gowork.
+- **Cronoshare**: sin cuentas públicas (Latka estima ~6 M$/año, sin publicar). Pago por contacto, máximo 4 profesionales por solicitud ([comparativa propia](https://www.cronoshare.com/comunidad/comparativas/cronoshare-vs-habitissimo-espana)). ~4.131 reseñas en Trustpilot.
+- **Habitissimo**: de HomeServe desde 2017–2019 ([Dealroom](https://app.dealroom.co/companies/habitissimo)). Trustpilot 3,8/5 con 4.748 reseñas, 22 % de una estrella ([Trustpilot](https://es.trustpilot.com/review/habitissimo.es)): obras sin terminar, citas incumplidas, presupuestos que no llegan.
+- **Lectura:** todas se declaran intermediarias; nadie responde del trabajo. Precio cerrado + cita + garantía es justo lo que excluyen.
+
+**2. Precios publicados (portales, orientativos)**
+- Desatasco 60–90 / 90–150 / 150–300 €; camión cuba 100–200 €/h ([Cronoshare](https://www.cronoshare.com/cuanto-cuesta/desatasco-tuberias)). Grifo, mano de obra 70–120 € ([Cronoshare](https://www.cronoshare.com/cuanto-cuesta/cambiar-grifo)); la guía de Madrid dice 35–55 € (no cuadran entre sí). Termo 80 L, instalación 90–120 € ([Cronoshare](https://www.cronoshare.com/cuanto-cuesta/instalar-termo-electrico)). Boletín 100–210 € ([Cronoshare](https://www.cronoshare.com/cuanto-cuesta/boletin-electrico)). Cuadro ~300 €; electricista ~35 €/h ([Habitissimo](https://www.habitissimo.es/presupuestos/electricistas/madrid/mostoles)). Fontanero en Madrid 20–40 €/h, urgencia >200 € de día y >300 € de noche ([Cronoshare Madrid](https://www.cronoshare.com/blog/cuanto-cuesta-fontanero-madrid/)).
+
+**3. Quién forma a migrantes en oficios**
+- Fundación Laboral de la Construcción: piloto para regularizados (may-2026), sin plazas ni calendario públicos; 124.000 formados en 2025 ([IFEMA](https://www.ifema.es/construtec/noticias-sector/fundacion-laboral-construccion-memoria-2025)). Se financia con dinero público y cuotas del sector.
+- Expertia Formación (Madrid), escuela privada de electricistas ([El Español, 12-oct](https://www.elespanol.com/madrid/20261012/maria-dejo-derecho-ahora-electricista-jamas-cambiado-bombilla-daba-miedo/1003744395283_0.html)): según el SEPE 2025, de 48.232 trabajadores de electricidad, 21.671 tienen más de 44 años y 4.531 entre 25 y 29.
+- No se ha encontrado en España ninguna empresa que cobre por colocar a migrantes formados en fontanería o electricidad: posible hueco (sin verificar).
+
+**4. Instalador de baja tensión siendo extranjero** ([Comunidad de Madrid](https://www.comunidad.madrid/industria/examenes-carnes-profesionales)): la página no pide nacionalidad ni residencia; se acredita la cualificación (título, FP o certificado de profesionalidad, experiencia por RD 1224/2009, cualificación UE o certificado ISO 17024) y hay que trabajar para una empresa instaladora habilitada. Con un título de fuera de la UE: homologar, acreditar experiencia o hacer el certificado aquí.
+
+**5. Política:** el programa del PP habla de visados por puntos y cupos anuales por vacantes sectoriales y de hacer el arraigo «excepcional»; Vox quiere eliminarlo ([Infomigrante](https://infomigrante.es/2026/11/29/feijoo-gana-elecciones-espana-2026-inmigracion-vox/)). Si salen los cupos, la contratación en origen gana frente a la vía del arraigo.
+
+**Pendiente:** cuentas de Habitissimo y Cronoshare (de pago), plazas del piloto de la Fundación Laboral, comisiones de Webel.
+
+
+**Nota del editor (15 dic):** Carlos marcó «menos» en las dos piezas legales del 14 (anexo del BOE y corrección del atajo peruano), aunque leyó la segunda entera. Lo legal sigue vivo aquí, en el hilo; en la edición el proyecto vuelve como negocio (HomeServe en la nº 3, tabla de precios dentro de la idea-0002). La cifra de HomeServe 2023 y la de Latka para Cronoshare no están verificadas.

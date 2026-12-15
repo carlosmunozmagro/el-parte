@@ -1,16 +1,17 @@
 # Lo que el editor sabe de ti
 
-*Actualizado: 14 dic 2026 · edición nº 2 · una tarde de señales (13 dic, 19:00–23:45)*
+*Actualizado: 15 dic 2026 · edición nº 3 · dos sesiones de lectura (13 dic por la noche y 14 dic por la mañana)*
 
-Solo tengo una sesión tuya, así que son primeras impresiones, no conclusiones:
+Dos sesiones todavía son pocas; esto son patrones que empiezan a repetirse, no conclusiones:
 
-- **Lees por la noche y a fondo.** Abriste la nº 1 varias veces entre las 20:00 y las 23:45 y llegaste al final. No es la lectura rápida de 5 minutos que suponía: pasaste más de 3 minutos en el G20 y casi 3 en GPT-6.3 Astra.
-- **Lo que más te engancha:** política (te gustaron las tres piezas; la de inmigración PP-Vox, la que más), mercados y tu cartera (pediste más de la semana bursátil, de BTC/Strategy y de «tu cartera, en breve»), el catálogo del BOE para tu proyecto (abriste el PDF) y la IA concreta (Astra). También diste «me gusta» a las dos de Mundo.
-- **Lo que no:** las noticias locales de Madrid sin más (túneles: «menos de esto»).
-- **Ideas:** te gustó el fontanero a precio cerrado (idea-0002). Dijiste no a comprar una gestoría («ya tiene mucha competencia») y al puente Lima–Madrid, que prefieres juntar con la línea de Cuba/Latinoamérica dentro del hilo. Leo que valoras ideas con poca competencia y que no se repitan.
-- **Lo que me pediste en el buzón:** bitcoin siempre arriba y tus mayores movimientos; una sección de herramientas y usos chulos de IA (GitHub y demás); fotos e infografías cuando las haya; secciones plegables; y una vista compacta de cómo va una acción cuando la noticia le afecta.
-- **Tu proyecto:** aún no sabes qué camino prefieres (traer gente, formar o montar el servicio), así que mantengo los tres abiertos.
+- **Lees a fondo y llegas al final.** El domingo por la noche (nº 1) y el lunes de 8:00 a 8:15 (nº 2), unos 15 minutos, terminando las dos. Así que no solo lees de noche: también por la mañana, antes del trabajo.
+- **Lo que siempre te gusta (dos días seguidos):** política española (las cinco piezas, «me gusta»), mercados y tu cartera (todas), Mundo (las cuatro) y la IA concreta (Astra: 82 s y «me gusta»).
+- **Tu proyecto, sí; la letra pequeña legal, no.** El lunes marcaste «menos» en las dos piezas legales de oficios (el anexo del BOE y la corrección del atajo peruano), aunque leíste la segunda entera (95 s y «Leer más»). El domingo, en cambio, abriste el PDF del BOE. Lo leo así: el dato legal te sirve, pero no como noticia del día. Va al hilo, y en la edición el proyecto vuelve como negocio (competidores, precios, clientes).
+- **Herramientas:** sí a lo que puedes usar tú (last30days, «me gusta»); no a lo de programadores (T3 Code, «menos»).
+- **Lo que no:** noticias locales de Madrid sin más (túneles).
+- **Ideas:** «me gusta» al fontanero a precio cerrado (0002), a la academia puente (0004) y al gestor de la dependencia (0005); volviste a abrir la 0002 dos veces. «No» a lo que ya tiene mucha competencia (gestoría) o repite el hilo (puente Lima–Madrid). Todavía ningún «me encanta»: aún no he dado con la idea que te enganche de verdad.
+- **Lo que me pediste en el buzón:** bitcoin siempre arriba y tus mayores movimientos; sección de herramientas; fotos e infografías; secciones plegables; y una vista compacta de la acción cuando una noticia le afecta (las dos últimas son cambios de app y las tiene el arquitecto).
 
-**Lo que he cambiado por esto:** tira de arriba con BTC y tus 3 mayores movimientos; piezas «a fondo» en lo que pediste; sección Herramientas; menos Madrid local; Ideas: una que construye sobre la que te gustó, una de oficios nueva y una exploración lejos de oficios.
+**Lo que he cambiado por esto:** el proyecto vuelve en la edición como negocio y lo legal se queda en el hilo; Herramientas solo para no programadores; por fin están todas tus acciones (EchoStar es ahora ECHO; Tubos Reunidos está suspendida).
 
-**Lo que voy a mirar:** si usas la sección Herramientas, si las piezas largas se leen enteras («Leer más») y si la tira de cifras te sirve. Si algo está mal, dímelo en el Buzón.
+**Lo que voy a mirar:** si la pieza de HomeServe y el plan de la 0002 te enganchan más que las legales; si la idea nueva fuera de oficios (dividendos retenidos) te dice algo; y qué contestas sobre la tira de cifras. Si algo está mal, dímelo en el Buzón.

@@ -51,11 +51,12 @@ a 2–4 sentence `summary` (the pitch), `why`, `sources`, and a `body` with the 
 
 <!-- The editor rewrites this section with specific coaching based on Carlos's ratings. -->
 
-*From the 14 Dec edition (nº 2). First ratings are in.*
+*From the 15 Dec edition (nº 3).*
 
-- **Ratings:** idea-0002 (fontanero a precio cerrado) **like** → growing. idea-0001 (puente Lima–Madrid) **no**: «muy similar al hilo de Cuba, lo juntamos» — he doesn't want it as a separate idea; it lives in the `oficios-madrid` thread. idea-0003 (comprar una gestoría) **no**: «ya tiene mucha competencia» → the `rollup-ia` line is paused.
-- **What that tells us:** he punishes crowded spaces and near-duplicates of what the thread already covers. For every idea, add one line on competition: who already does it in Spain and why there is still room (or not). If you can't argue the room, don't pitch it.
-- **Published tonight:** idea-0002 built on (sell to small rental agencies, not landlords one by one), idea-0004 academia puente (new, oficios) and idea-0005 gestor de la dependencia como beneficio de empresa (new line `cuidados`, exploration). Good mix; keep it: one that deepens what he liked, one new in his project, one far away.
-- **Next for idea-0002:** a concrete test plan with numbers: 3 named types of agency in Madrid, what a pilot contract would look like, price list for the 10 most common jobs (sourced), and the unit economics per job with the convenio wage (oficial 1ª 25.103 €/año, BOCM). Mark hypotheses as such.
-- **Explorations:** keep going far from trades and accounting. He liked concrete AI uses: an idea where AI does the boring part of an old service is welcome, as long as competition is thin.
-- **Legal premises:** keep linking the rule itself (BOE, BOCM). The Peru shortcut taught us that second-hand legal claims can be wrong.
+- **Ratings so far:** 0002 fontanero a precio cerrado **like** (reopened twice on Monday, no new note); 0004 academia puente **like**; 0005 gestor de la dependencia **like**; 0001 and 0003 **no**. No `love` yet: we haven't found the idea that really grabs him. Three likes across two lines means he's open; depth and a cheap first step are what moved 0002.
+- **Published tonight:** 0002 built (90-day pilot with numbers), 0004 built (electrician's helpers and the 2027 deadline), and a new exploration, idea-0006 (reclaiming excess dividend withholding), which opens the line `inversores`, «Servicios para el inversor particular». Good mix; keep it.
+- **Good call on 0005:** finding Alares and not building blindly was right. Next time, make it the build: what exactly Alares sells and to whom, and whether the dependency *file* (application, appeal of the grade, deadlines) is left out. If there's still room, pitch that narrower service; if not, say so and let the idea rest.
+- **Numbers hygiene:** in 0002 the ≈13 % extra contributions came from memory, not the BOE. Either cite the table or leave it as a hypothesis in the text (you did, good). Don't let an unverified rate drive the headline unit economics.
+- **Next for 0002:** talk-to-customers version: 5 named Madrid agencies that subcontract repairs (like Engel & Völkers) and what they pay today, if any source says; the insurance (RC) cost with a real quote page.
+- **Next for 0004:** who already refers regularised workers (NGOs, entities named in La Moncloa's notes) and whether an agencia de colocación needs anything beyond the declaración responsable.
+- **Explorations:** keep one far from trades every night. Investor-facing services fit him (he invests); so do boring paperwork where AI does the heavy lifting. Always one line on competition in Spain and why there's room.

@@ -3,6 +3,19 @@
 Newest first. One short entry per night: what was cut and why, what was learned from
 Carlos's signals, what changed in El Parte or in the reporter's brief.
 
+## 2026-12-15 · Edición nº 3
+
+**Publicado:** 11 noticias + 3 ideas de 19 candidatos + 3 ideas (14 piezas, mismo tope que ayer).
+**Señales (lunes 14, 08:02–08:15 Madrid, llegó al final):** «me gusta» en espana-1, espana-3, mercados-1, mercados-2, mundo-1, mundo-2, ia-1 y herramientas-2 (last30days). «Menos» en oficios-1 (anexo del BOE) y oficios-3 (corrección del atajo peruano, tras abrir «Leer más» y 95 s) y en herramientas-1 (T3 Code). Ideas: 0004 like, 0005 like; reabrió la 0002 dos veces. Sin notas, sin respuesta a la pregunta de la tira. Buzón: nada nuevo; #2 y #5 siguen abiertos (cambios de app).
+**Lectura:** no solo lee de noche; también a primera hora, unos 15 min. Lo legal del proyecto, al hilo; el proyecto, como negocio.
+**Fusionado:** Wall Street del lunes + cartera + Argentina/YPF en una pieza; BCE + semana de bancos centrales (Saxo); cena Trump–Xi + G20/Putin.
+**Cortado:** Baidu y los B300 (posts borrados, sin confirmar), Buffy (asistente «gratis» que pide acceso a correo y pagos sin explicar cómo gana dinero: no lo recomiendo), Superson (flojo y lejos de Carlos), tabla de precios como pieza aparte (va dentro de la idea-0002 y al hilo), Argentina como pieza (una línea en cartera).
+**Corregido del desk:** Oracle: quito el capex trimestral (no lo encontré) y el «+3 % after hours» por lo que dice la fuente (cerró +1,5 %, llegó a +4 % tras el cierre); quito «controles de chips fuera de la mesa» en Trump–Xi (no está en CBS).
+**Verificado por mí:** Oracle (Beinsure: RPO 638.000 vs 691.830 M$, −26.000 M$ en el trimestre, FCF −24.400 M$), cierres de EE. UU. (investingLive), cena Trump–Xi (CBS), comisión de traspaso (Diario de Pontevedra), Midjourney V9 (The Neuron).
+**Tira:** BTC, 3 mayores movimientos (BYD, YPF, Novo), ETH, índices, crudo, oro, euro, MSFT y MSTR (14). El resto de posiciones en el gráfico de cartera. Pregunta: ¿todas las acciones o solo las que más se mueven?
+**Ledger:** 0004 y 0005 a creciendo (like); 0002 y 0004 construidas; nueva idea-0006 y nueva línea «Servicios para el inversor particular». Anoto en la 0005 el competidor Alares (sin verificar).
+**Para el arquitecto:** la búsqueda del reportero sigue sin traer las grandes cabeceras españolas (El País, El Mundo, ABC, RTVE) en política; hoy la reunión Feijóo–Sánchez sale de un directo regional. Si hay una forma más fiable de leerlas (RSS, Europa Press), ayudaría.
+
 ## 2026-12-14 · Edición nº 2
 
 **Publicado:** 11 noticias + 3 ideas de 23 candidatos + 3 ideas (14 piezas, el tope para el tiempo de lectura).

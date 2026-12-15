@@ -14,6 +14,11 @@
    "id": "cuidados",
    "title": "Cuidados y envejecimiento",
    "status": "activa"
+  },
+  {
+   "id": "inversores",
+   "title": "Servicios para el inversor particular",
+   "status": "activa"
   }
  ],
  "ideas": [
@@ -79,7 +84,7 @@
    "status": "creciendo",
    "rating": "like",
    "first_seen": "2026-12-13",
-   "updated": "2026-12-14",
+   "updated": "2026-12-15",
    "log": [
     {
      "d": "2026-12-13",
@@ -88,6 +93,10 @@
     {
      "d": "2026-12-14",
      "t": "Carlos: Me gusta. Edición nº 2 (2026-12-14-ideas-1) la lleva un paso más: venderla a agencias y gestoras pequeñas de alquiler de Madrid (cada una aporta 50–300 pisos) en vez de a caseros uno a uno. Dato: el 61 % del alquiler está en manos de multiarrendadores y personas jurídicas (Ministerio de Consumo, abr. 2026)."
+    },
+    {
+     "d": "2026-12-15",
+     "t": "Edición nº 3 (2026-12-15-ideas-1): plan de prueba de 90 días con una agencia (30–80 pisos), catálogo de 10 trabajos a precio cerrado (precio medio 91,5 € sin IVA, margen ≈36 €), técnico propio rentable a ≈2,2 trabajos/día (≈3 agencias). Primer paso: fontanero autónomo al 60 % y contrato piloto a 5 gestoras que subcontratan (tipo Engel & Völkers). Ojo: cotizaciones ≈13 % sin verificar en fuente primaria; horas y averías por piso son hipótesis."
     }
    ],
    "sources": [
@@ -150,6 +159,26 @@
     {
      "name": "Cronoshare: tarifas de fontaneros y electricistas",
      "url": "https://www.cronoshare.com/comunidad/p/sala-prensa/nacional/cronoshare-escasez-fontaneros-electricistas-espana"
+    },
+    {
+     "name": "Trustlocal: cuánto cobra un fontanero en 2026",
+     "url": "https://trustlocal.es/coste/fontanero-coste/"
+    },
+    {
+     "name": "BOCM 31-12-2025: Convenio de la Construcción de Madrid",
+     "url": "https://bocm.es/boletin/CM_Orden_BOCM/2025/12/31/BOCM-20251231-1.PDF"
+    },
+    {
+     "name": "BOE: Orden PJC/297/2026, cotización 2026",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-7296"
+    },
+    {
+     "name": "Engel & Völkers: property management en Madrid",
+     "url": "https://www.engelvoelkers.com/es/en/resources/new-property-management-service-for-landlords-in-madrid-property-management"
+    },
+    {
+     "name": "OCU: el alquiler en Madrid (mayo 2026)",
+     "url": "https://www.ocu.org/fincas-y-casas/gestion/alquiler/analisis/2026/05/alquiler-madrid"
     }
    ]
   },
@@ -212,14 +241,22 @@
    "line": "oficios",
    "mode": "build",
    "parent": null,
-   "status": "nueva",
-   "rating": null,
+   "status": "creciendo",
+   "rating": "like",
    "first_seen": "2026-12-14",
-   "updated": "2026-12-14",
+   "updated": "2026-12-15",
    "log": [
     {
      "d": "2026-12-14",
      "t": "Propuesta en la edición nº 2 (2026-12-14-ideas-2). Recupera la academia puente que se guardó el 13 dic; cubre a la vez «traer» y «formar» gente, sin visados."
+    },
+    {
+     "d": "2026-12-14",
+     "t": "Carlos: Me gusta (sin nota)."
+    },
+    {
+     "d": "2026-12-15",
+     "t": "Edición nº 3 (2026-12-15-ideas-2): la fecha manda (permiso de un año, RD 316/2026 DA 21ª; la modificación se pide en los 2 meses previos y exige continuidad laboral, según un despacho). Nuevo ángulo: ayudantes de electricista en instaladoras habilitadas (electricidad sí está en el catálogo; la Fundación Laboral no la forma). Paga la empresa: 1.200 € por colocación (hipótesis). Riesgo: que el PP endurezca el arraigo."
     }
    ],
    "sources": [
@@ -258,6 +295,18 @@
     {
      "name": "El Español: vacantes y salarios en la construcción",
      "url": "https://www.elespanol.com/sociedad/20260817/espana-necesita-trabajadores-construccion-vacantes-salarios-anuales/1003744352826_0.html"
+    },
+    {
+     "name": "Machelín Díaz: renovar la regularización en 2027",
+     "url": "https://machelindiaz.com/renovar-regularizacion-extraordinaria-modificacion-prorroga-2027/"
+    },
+    {
+     "name": "BOE: catálogo de difícil cobertura 4T 2026",
+     "url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25347.pdf"
+    },
+    {
+     "name": "Leonar: cuánto cobran las agencias de selección",
+     "url": "https://www.leonar.app/es/blog/how-much-do-recruitment-agencies-charge/"
     }
    ]
   },
@@ -268,14 +317,22 @@
    "line": "cuidados",
    "mode": "explore",
    "parent": null,
-   "status": "nueva",
-   "rating": null,
+   "status": "creciendo",
+   "rating": "like",
    "first_seen": "2026-12-14",
-   "updated": "2026-12-14",
+   "updated": "2026-12-15",
    "log": [
     {
      "d": "2026-12-14",
      "t": "Propuesta en la edición nº 2 (2026-12-14-ideas-3). Primera exploración fuera de oficios y contabilidad."
+    },
+    {
+     "d": "2026-12-14",
+     "t": "Carlos: Me gusta (sin nota)."
+    },
+    {
+     "d": "2026-12-15",
+     "t": "No se construyó hoy: la mesa encontró un competidor B2B real, Alares (servicios de cuidado y conciliación para plantillas; dice cubrir ~7 millones de personas, cifra de la propia empresa, sin verificar). Debilita el argumento de «poca competencia»: la próxima vez, ver qué hace Alares exactamente y si deja fuera la tramitación del expediente de dependencia."
     }
    ],
    "sources": [
@@ -318,6 +375,58 @@
     {
      "name": "Tododisca: Cuideo y el asesoramiento en dependencia",
      "url": "https://www.tododisca.com/ley-dependencia-ayuda-recibir-mas-millon-personas-espana"
+    }
+   ]
+  },
+  {
+   "id": "idea-0006",
+   "title": "Recuperar lo que Suiza y Alemania retienen de más a los inversores españoles",
+   "pitch": "Suiza retiene el 35 % de los dividendos y Alemania el 26,375 %, pero en el IRPF solo se deduce hasta el 15 %; el resto hay que reclamarlo en origen, país a país. Un servicio en español que lee los extractos del bróker con IA, calcula lo recuperable, prepara las solicitudes y cobra un porcentaje solo si el dinero vuelve (Divizend cobra el 17,5 % en Alemania). En España no aparece nadie que lo haga para particulares.",
+   "line": "inversores",
+   "mode": "explore",
+   "parent": null,
+   "status": "nueva",
+   "rating": null,
+   "first_seen": "2026-12-15",
+   "updated": "2026-12-15",
+   "log": [
+    {
+     "d": "2026-12-15",
+     "t": "Propuesta en la edición nº 3 (2026-12-15-ideas-3). Exploración: abre la línea «Servicios para el inversor particular». Riesgos: poco dinero por cliente (~18 €/año) y la Directiva FASTER acelera devoluciones en la UE desde 2030 (Suiza queda fuera)."
+    }
+   ],
+   "sources": [
+    {
+     "name": "OCU: cómo declarar dividendos extranjeros (tope del 15 %)",
+     "url": "https://www.ocu.org/inversiones/fiscalidad-y-derechos/impuestos/analisis/2025/05/como-declarar-los-dividendos-de-acciones-extranjeras"
+    },
+    {
+     "name": "The Irish Times: DiviTax de Taxback",
+     "url": "https://www.irishtimes.com/business/personal-finance/new-online-service-to-help-recover-tax-paid-on-share-dividends-abroad-1.2290489"
+    },
+    {
+     "name": "Rankia: doble retención de dividendos europeos (2014)",
+     "url": "https://www.rankia.com/blog/bolsa-desde-cero/2247417-doble-retencion-dividendos-europeos"
+    },
+    {
+     "name": "Comisión Europea: Directiva FASTER",
+     "url": "https://taxation-customs.ec.europa.eu/taxation/business-taxation/faster-directive_en"
+    },
+    {
+     "name": "Observatorio fintech de la UE: Divizend",
+     "url": "https://digital-finance-platform.ec.europa.eu/observatory/eu-fintech-map/divizend-gmbh"
+    },
+    {
+     "name": "Börse Online: comisión de Divizend",
+     "url": "https://www.boerse-online.de/nachrichten/geldundvorsorge/so-gelingt-die-dividenden-erstattung-fuer-aktienanleger-20326477.html"
+    },
+    {
+     "name": "ABN AMRO: tax reclaim services",
+     "url": "https://www.abnamro.nl/en/personal/investments/tax-services.html"
+    },
+    {
+     "name": "Rothschild & Co: recuperación del impuesto",
+     "url": "https://www.rothschildandco.com/siteassets/publications/rothschildandco/wealth_management/client_corner/tax-services/informacion-al-cliente-sobre-la-recuperacion-del-impuesto-es.pdf"
     }
    ]
   }
