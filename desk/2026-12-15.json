@@ -1,0 +1,1234 @@
+{
+ "date": "2026-12-15",
+ "meta": {
+  "started_at": "2026-12-15T01:17:54Z",
+  "finished_at": "2026-12-15T01:30:45Z",
+  "subagents": 7,
+  "beats": [
+   {
+    "name": "Política",
+    "model": "sonnet",
+    "candidates": 6
+   },
+   {
+    "name": "Mercados y cartera",
+    "model": "sonnet",
+    "candidates": 6
+   },
+   {
+    "name": "IA y herramientas",
+    "model": "sonnet",
+    "candidates": 7
+   },
+   {
+    "name": "Mundo",
+    "model": "sonnet",
+    "candidates": 6
+   },
+   {
+    "name": "Negocios y España",
+    "model": "sonnet",
+    "candidates": 6
+   },
+   {
+    "name": "Hilo oficios",
+    "model": "sonnet",
+    "candidates": 3
+   },
+   {
+    "name": "Mesa de ideas",
+    "model": "opus",
+    "candidates": 3
+   }
+  ],
+  "sources": 150,
+  "notes": "Siete subagentes en paralelo (seis Sonnet y la mesa de ideas en Opus). Los beats devolvieron 37 candidatos y 3 ideas; me quedo con 19 + 3. Corté lo viejo sin novedad (afiliación y alquiler del 2-dic, autónomos del 24-nov, PSOE gestora del 5-dic, IA y empleo del Banco de España), lo flojo (Hitoku, encuesta de Anthropic, gasolina, Kazajistán, aplazamiento del presupuesto UE, indulto sin novedad) y el duplicado de Ormuz (mercados + mundo) y el de cupos PP (oficios + España). Comprobé yo el 8-K de Strategy en EDGAR (y añadí la subida del programa de recompra de 4.000 a 5.000 M$), el precio de BTC/ETH/DOT en Coinbase y Kraken (Yahoo daba cifras contradictorias) y el cambio de ticker de EchoStar (SATS → ECHO desde el 24-jun). La búsqueda sigue devolviendo poco de las últimas 24 h, sobre todo en negocios."
+ },
+ "notes_for_editor": "**Señales desde las 22:45 UTC del 13-dic (issue #1, todas de carlosmunozmagro):** abrió la nº 2 el lunes a las 07:35 y llegó al final (07:14 UTC). Le gustaron (swipe derecha) espana-1, espana-3, mercados-1, mercados-2, mundo-1, mundo-2, ia-1 y herramientas-2 (last30days). **«Menos de esto» en oficios-1 (el anexo del BOE) y oficios-3 (la corrección del atajo peruano)**, después de abrir el «Leer más» de oficios-3 y pasar 95 s en él: lo leyó, pero no quiere más minucia legal. También «menos» en herramientas-1 (T3 Code, herramienta para programadores). Ideas: **idea-0004 like** e **idea-0005 like**; volvió a abrir idea-0002 dos veces (62 s), sin nueva nota. Sin notas de texto. Buzón: nada nuevo (siguen abiertos #2 y #5).\n\n**Qué he hecho con eso:** el beat de oficios trae negocio y no BOE (cuentas de HomeServe, quejas de clientes de las plataformas, tabla de precios); lo legal va solo al hilo y en dos líneas. Herramientas: solo cosas para no programadores. La mesa de ideas construye sobre 0002 y 0004 y explora lejos (dividendos retenidos).\n\n**Comprobado por mí:** el 8-K de Strategy en EDGAR (500 BTC a 47.590 $; 853.500 BTC; 307,2 M$ a STRC; **programa de recompra subido de 4.000 a 5.000 M$**, que no traía el beat); BTC 45.623 $ (Coinbase) y 45.637 $ (Kraken) a las 01:21 UTC; ETH 1.391 $, DOT 0,536 $; el cambio de ticker de EchoStar a ECHO (IR de EchoStar).\n\n**Tira de arriba (orden permanente):** en `pulse`, BTC primero, luego los 3 mayores movimientos de su cartera (BYD +5,79 %, YPF +3,76 %, Novo −2,85 %), luego ETH, índices, crudo, oro, euro y el resto de posiciones. Por fin hay cierre de IAG, BYD, EchoStar (ECHO), OHLA y EEM. **Tubos Reunidos no cotiza** (suspendida desde el concurso). Todo sale de una sola fuente, Yahoo, salvo las criptos y los índices, contrastados con investingLive. **Ojo:** el Brent y el WTI de Yahoo del 14 (84,13 / 77,02 $) tienen muy poco volumen y la prensa los daba al alza intradía (85–86 $ el Brent); no es la liquidación final.\n\n**Dudas y lo que no pude verificar:**\n- España: no encontré crónica de El País, El Mundo, ABC, RTVE ni la nota de La Moncloa de la reunión; las fuentes son Diario de Pontevedra (directo), El Plural, Vozpópuli y agencias regionales. La comisión de traspaso (Rubio/Bolaños y Varela/Ezcurra) sale del directo regional. Un beat vio «PP 132 / Vox 49» en un recuento provisional frente a nuestros 184 (132+52): no lo usé. El indulto a García Ortiz no tiene novedad desde el 10-dic (lo corté; si hace falta, una línea en espana-1).\n- Oracle: el RPO de 638.000 M$ es de Beinsure; Saxo habla de 664.000 M$. La subida tras el cierre va de +0,6 % a +6 % según la fuente. No sé si aguantó.\n- Mundo: no hay resultado de la cena Trump–Xi (es el martes por la noche, hora de EE. UU.): para la edición, «sin anuncio» a la hora de cierre. Las cifras del canje (1.702 por 1.702) son de una sola fuente (HNGN). Tampoco hay declaración conjunta del G20.\n- IA: la noticia de Baidu es de Tom's Hardware vía The Neuron (posts borrados, sin confirmar). La EY es del 11-dic, un poco vieja, pero con datos.\n- Negocios flojo: la búsqueda apenas devuelve nada del 13–15 dic; el BCE es un avance (la reunión es el jueves 17) y Superson es la «sorpresa», algo floja. El IPC de noviembre del INE dio 404.\n- Oficios: los precios son de portales comerciales (Cronoshare, Habitissimo, Trustlocal), no oficiales, y las dos páginas de Cronoshare no cuadran entre sí. La memoria de HomeServe es de 2024 (no 2025) y la publicación no está fechada; en `published` puse hoy porque es nuevo para Carlos, no porque sea de hoy.\n- Ideas: en la 0002 las cotizaciones de desempleo, FOGASA, formación y accidentes (≈13 %) vienen de resúmenes y de memoria del agente, no de la fuente primaria (están marcadas como sin verificar en el texto). La comisión del 17,5 % de Divizend es de artículos antiguos.\n- La mesa de ideas no construyó sobre la 0005 (dependencia) porque encontró un competidor B2B real: **Alares** (servicios de cuidado y conciliación para empleados de empresas; ~7 millones de personas cubiertas, según la propia Alares). Merece una línea en el ledger: debilita el argumento de «poca competencia» de la 0005.\n\n**Fusiones sugeridas:** el BCE (espana-general-1) y la semana de bancos centrales (mercados-5) pueden ir juntos. Ormuz va en Mundo con los datos de OXY; el de mercados lo corté.\n\n**Infografías:** la memoria de HomeServe trae gráficos propios de su negocio; las notas de La Moncloa sobre afiliación suelen traer infografía oficial (la de noviembre era vieja para hoy).",
+ "pulse": [
+  {
+   "label": "Bitcoin",
+   "value": "45.623 $",
+   "change": "−3,4 % 24 h",
+   "asof": "mar 15 dic, 02:21",
+   "source": "https://api.coinbase.com/v2/prices/BTC-USD/spot"
+  },
+  {
+   "label": "BYD",
+   "value": "59,40 HKD",
+   "change": "+5,79 %",
+   "asof": "cierre 14 dic",
+   "source": "https://finance.yahoo.com/quote/1211.HK/history/"
+  },
+  {
+   "label": "YPF",
+   "value": "34,21 $",
+   "change": "+3,76 %",
+   "asof": "cierre 14 dic",
+   "source": "https://finance.yahoo.com/quote/YPF/history/"
+  },
+  {
+   "label": "Novo Nordisk",
+   "value": "39,51 $",
+   "change": "−2,85 %",
+   "asof": "cierre 14 dic",
+   "source": "https://finance.yahoo.com/quote/NVO/history/"
+  },
+  {
+   "label": "Ethereum",
+   "value": "1.391 $",
+   "change": "−4,8 % 24 h",
+   "asof": "mar 15 dic, 02:21",
+   "source": "https://api.coinbase.com/v2/prices/ETH-USD/spot"
+  },
+  {
+   "label": "IBEX 35",
+   "value": "19.018,4",
+   "change": "−0,13 %",
+   "asof": "cierre 14 dic",
+   "source": "https://finance.yahoo.com/quote/%5EIBEX/"
+  },
+  {
+   "label": "S&P 500",
+   "value": "6.984,58",
+   "change": "−1,15 %",
+   "asof": "cierre 14 dic",
+   "source": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+  },
+  {
+   "label": "Nasdaq",
+   "value": "23.308,75",
+   "change": "−1,18 %",
+   "asof": "cierre 14 dic",
+   "source": "https://finance.yahoo.com/quote/%5EIXIC/history/"
+  },
+  {
+   "label": "Brent",
+   "value": "84,13 $",
+   "change": "−0,75 %",
+   "asof": "14 dic (Yahoo, poco volumen)",
+   "source": "https://finance.yahoo.com/quote/BZ%3DF/history/"
+  },
+  {
+   "label": "WTI",
+   "value": "77,02 $",
+   "change": "−0,23 %",
+   "asof": "14 dic (Yahoo, poco volumen)",
+   "source": "https://finance.yahoo.com/quote/CL%3DF/history/"
+  },
+  {
+   "label": "Oro",
+   "value": "3.696,7 $",
+   "change": "−1,26 %",
+   "asof": "cierre 14 dic",
+   "source": "https://finance.yahoo.com/quote/GC%3DF/history/"
+  },
+  {
+   "label": "EUR/USD",
+   "value": "1,0785",
+   "change": "+0,21 %",
+   "asof": "cierre 14 dic",
+   "source": "https://finance.yahoo.com/quote/EURUSD%3DX/history/"
+  },
+  {
+   "label": "Microsoft",
+   "value": "428,19 $",
+   "change": "−2,66 %",
+   "asof": "cierre 14 dic",
+   "source": "https://finance.yahoo.com/quote/MSFT/history/"
+  },
+  {
+   "label": "Occidental",
+   "value": "49,13 $",
+   "change": "−1,96 %",
+   "asof": "cierre 14 dic",
+   "source": "https://finance.yahoo.com/quote/OXY/history/"
+  },
+  {
+   "label": "Strategy",
+   "value": "59,05 $",
+   "change": "−1,85 %",
+   "asof": "cierre 14 dic",
+   "source": "https://finance.yahoo.com/quote/MSTR/history/"
+  },
+  {
+   "label": "HHH",
+   "value": "70,52 $",
+   "change": "−1,60 %",
+   "asof": "cierre 14 dic",
+   "source": "https://finance.yahoo.com/quote/HHH/history/"
+  },
+  {
+   "label": "SpaceX",
+   "value": "146,95 $",
+   "change": "+1,51 %",
+   "asof": "cierre 14 dic",
+   "source": "https://finance.yahoo.com/quote/SPCX/history/"
+  },
+  {
+   "label": "EEM",
+   "value": "56,46 $",
+   "change": "−1,47 %",
+   "asof": "cierre 14 dic",
+   "source": "https://finance.yahoo.com/quote/EEM/history/"
+  },
+  {
+   "label": "Alphabet",
+   "value": "266,59 $",
+   "change": "−0,84 %",
+   "asof": "cierre 14 dic",
+   "source": "https://finance.yahoo.com/quote/GOOGL/history/"
+  },
+  {
+   "label": "Amazon",
+   "value": "253,28 $",
+   "change": "+0,35 %",
+   "asof": "cierre 14 dic",
+   "source": "https://finance.yahoo.com/quote/AMZN/history/"
+  },
+  {
+   "label": "Uber",
+   "value": "60,23 $",
+   "change": "−0,23 %",
+   "asof": "cierre 14 dic",
+   "source": "https://finance.yahoo.com/quote/UBER/history/"
+  },
+  {
+   "label": "Coca-Cola",
+   "value": "93,43 $",
+   "change": "−0,80 %",
+   "asof": "cierre 14 dic",
+   "source": "https://finance.yahoo.com/quote/KO/history/"
+  },
+  {
+   "label": "Domino's",
+   "value": "366,10 $",
+   "change": "−0,71 %",
+   "asof": "cierre 14 dic",
+   "source": "https://finance.yahoo.com/quote/DPZ/history/"
+  },
+  {
+   "label": "EchoStar (ECHO)",
+   "value": "93,71 $",
+   "change": "−0,46 %",
+   "asof": "cierre 14 dic",
+   "source": "https://finance.yahoo.com/quote/ECHO/history/"
+  },
+  {
+   "label": "IAG",
+   "value": "5,60 €",
+   "change": "−0,53 %",
+   "asof": "cierre 14 dic",
+   "source": "https://finance.yahoo.com/quote/IAG.MC/history/"
+  },
+  {
+   "label": "OHLA",
+   "value": "0,4142 €",
+   "change": "+0,53 %",
+   "asof": "cierre 14 dic",
+   "source": "https://finance.yahoo.com/quote/OHLA.MC/history/"
+  },
+  {
+   "label": "Kaspi.kz",
+   "value": "84,97 $",
+   "change": "−0,64 %",
+   "asof": "cierre 14 dic",
+   "source": "https://finance.yahoo.com/quote/KSPI/history/"
+  },
+  {
+   "label": "Polkadot",
+   "value": "0,536 $",
+   "change": "−3,1 % 24 h",
+   "asof": "mar 15 dic, 02:21",
+   "source": "https://api.kraken.com/0/public/Ticker?pair=DOTUSD"
+  }
+ ],
+ "candidates": [
+  {
+   "section": "espana",
+   "title": "Feijóo y Sánchez pactan una comisión de traspaso tras dos horas en Moncloa; Vox entra como observador",
+   "summary": "La reunión del lunes 14 duró algo más de dos horas y fue su primer encuentro a solas en 21 meses. Acordaron una comisión de trabajo: Diego Rubio y Félix Bolaños por el Gobierno; Marta Varela y Alma Ezcurra por el PP. Feijóo habló de «normalidad institucional y cordialidad», pidió información sobre el Consejo Europeo, Gibraltar, Marruecos y el estado de las cuentas, y dijo que «no es de recibo» que un Gobierno en funciones apruebe indultos o gastos plurianuales; Sánchez se comprometió a responder «dentro de la legalidad», y el ministro Óscar López ya avisó de que parte de lo pedido (informes del CNI) queda fuera de la ley. Feijóo anunció que Vox participará en el traspaso; Vox dice que eso no le compromete a nada.",
+   "why": "Fija hasta dónde puede llegar el Gobierno saliente (gasto, compras de la SEPI, indultos) antes de la investidura, y muestra al PP tratando a Vox como socio de hecho.",
+   "lang": "es",
+   "sources": [
+    {
+     "name": "Diario de Pontevedra (directo)",
+     "url": "https://www.diariodepontevedra.es/espana/directo-sanchez-feijoo-reunen-moncloa-traspaso-poderes-clima-desconfianza-mutua/202612141009381481330.html"
+    },
+    {
+     "name": "El Plural (izquierda)",
+     "url": "https://www.elplural.com/politica/espana/feijoo-destaca-cordialidad-carga-contra-sanchez-reunion-llevamos-toda-legislatura-sin-presupuestos_807102102"
+    },
+    {
+     "name": "Vozpópuli (centroderecha): las 93 condiciones",
+     "url": "https://www.vozpopuli.com/espana/politica/ni-indulto-al-ex-fiscal-general-ni-compras-en-la-sepi-las-93-condiciones-del-pp-para-evitar-un-traspaso-de-poderes-hipotecado.html"
+    }
+   ],
+   "published": "2026-12-14",
+   "importance": 5,
+   "tags": [
+    "política",
+    "traspaso"
+   ],
+   "kind": "news",
+   "id": "2026-12-15-espana-1"
+  },
+  {
+   "section": "espana",
+   "title": "PP y Vox quieren el acuerdo antes del 23 de diciembre; la «prioridad nacional» es el primer escollo",
+   "summary": "Feijóo fijó la constitución de las Cortes, el 23 de diciembre, como horizonte para cerrar el acuerdo con Vox; la investidura sería entre el 4 y el 11 de enero. Vox pide «prioridad nacional» (vivienda pública, ayudas y prestaciones primero para españoles), «remigración», rebajas de IRPF, IVA y Sociedades y desregulación. Dentro del PP, Ayuso defiende el criterio de arraigo (años de empadronamiento) frente al de nacionalidad, y Sémper dice no entender qué es «remigración». Feijóo dijo el lunes que la remigración no se ha abordado y que la prioridad nacional tiene precedentes autonómicos; Vox no ha decidido si entra en el Gobierno.",
+   "why": "De este pacto salen los impuestos, las prestaciones y la política migratoria de los próximos cuatro años, incluido lo que afecta a tu proyecto de oficios.",
+   "lang": "es",
+   "sources": [
+    {
+     "name": "Diari de Tarragona (agencias)",
+     "url": "https://www.diaridetarragona.com/espana/278014/prioridad-nacional-primer-escollo-negociaciones-pp-vox.html"
+    },
+    {
+     "name": "Vozpópuli (centroderecha)",
+     "url": "https://www.vozpopuli.com/espana/politica/pp-y-vox-negocian-para-acelerar-un-acuerdo-de-investidura-entre-el-4-y-el-11-de-enero.html"
+    },
+    {
+     "name": "Euro Weekly News",
+     "url": "https://euroweeklynews.com/2026/11/30/vox-demands-remigration-tax-cuts-and-deregulation-before-backing-spains-new-government"
+    },
+    {
+     "name": "El Plural (izquierda)",
+     "url": "https://www.elplural.com/politica/espana/feijoo-destaca-cordialidad-carga-contra-sanchez-reunion-llevamos-toda-legislatura-sin-presupuestos_807102102"
+    }
+   ],
+   "published": "2026-12-14",
+   "importance": 5,
+   "tags": [
+    "política",
+    "PP",
+    "Vox",
+    "impuestos",
+    "inmigración"
+   ],
+   "kind": "news",
+   "id": "2026-12-15-espana-2"
+  },
+  {
+   "section": "mercados",
+   "title": "Oracle beats on cloud (+80%) but its backlog shrinks and free cash flow hits about −$24bn; shares up ~3% after hours",
+   "summary": "Oracle reported fiscal Q2 after Monday's close: revenue $22.1bn (est. $21.32bn), adjusted EPS $2.04 (est. $1.89), cloud revenue +80% to $14.3bn, infrastructure +146%. Remaining performance obligations were $638bn vs $691.8bn expected, down $26bn on the quarter; Oracle blamed revenue recognition and contracts removed under a November US export-licensing rule. Capex was $30.8bn in the quarter, FY27 capex guidance is $90–95bn, and Q2 free cash flow about −$24.4bn. Shares rose roughly 3% after hours (reports range from +0.6% to +6%).",
+   "why": "Oracle is the test for the AI trade behind Microsoft, Amazon and Alphabet: demand is there, but the financing and backlog worry the market.",
+   "lang": "en",
+   "sources": [
+    {
+     "name": "Beinsure",
+     "url": "https://beinsure.com/news/oracle-stock-rises-after-q2-fy2027-earnings-beat/"
+    },
+    {
+     "name": "investingLive",
+     "url": "https://investinglive.com/stocks/u-s-stocks-fall-as-chip-shares-slide-nasdaq-100-leads-the-declines/"
+    }
+   ],
+   "published": "2026-12-14",
+   "importance": 5,
+   "tags": [
+    "Oracle",
+    "MSFT",
+    "AMZN",
+    "GOOGL",
+    "IA"
+   ],
+   "kind": "news",
+   "id": "2026-12-15-mercados-1"
+  },
+  {
+   "section": "mercados",
+   "title": "Wall Street drops 1.15% as chips reverse: Microsoft −2.7%, Nvidia −3.1%; the S&P 500 loses 7,000",
+   "summary": "US indices opened higher and reversed. The S&P 500 closed at 6,984.58 (−1.15%), the Nasdaq Composite at 23,308.75 (−1.18%) and the Nasdaq 100 −1.37%. Nvidia fell 3.07%, Meta 4.10% and Microsoft 2.66%; Alphabet lost 0.84% and Amazon gained 0.35%. Reports cite Nvidia export-control scrutiny and an Nscale data-centre pause over a funding gap, but no single trigger. The IBEX held up better (−0.13%).",
+   "why": "It hits Microsoft and Alphabet directly and your semiconductor theme.",
+   "lang": "en",
+   "sources": [
+    {
+     "name": "investingLive",
+     "url": "https://investinglive.com/stocks/u-s-stocks-fall-as-chip-shares-slide-nasdaq-100-leads-the-declines/"
+    },
+    {
+     "name": "Yahoo Finance (S&P 500)",
+     "url": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+    }
+   ],
+   "published": "2026-12-14",
+   "importance": 4,
+   "tags": [
+    "S&P 500",
+    "MSFT",
+    "semiconductores"
+   ],
+   "kind": "news",
+   "chart": {
+    "type": "hbar",
+    "title": "Monday 14 Dec: megacaps and chips (%)",
+    "unit": "%",
+    "data": [
+     [
+      "Tesla",
+      3.84
+     ],
+     [
+      "Amazon",
+      0.35
+     ],
+     [
+      "Alphabet",
+      -0.84
+     ],
+     [
+      "Apple",
+      -1.77
+     ],
+     [
+      "Microsoft",
+      -2.66
+     ],
+     [
+      "Nvidia",
+      -3.07
+     ],
+     [
+      "Meta",
+      -4.1
+     ]
+    ],
+    "highlight": "Microsoft",
+    "source": {
+     "name": "investingLive",
+     "url": "https://investinglive.com/stocks/u-s-stocks-fall-as-chip-shares-slide-nasdaq-100-leads-the-declines/"
+    }
+   },
+   "id": "2026-12-15-mercados-2"
+  },
+  {
+   "section": "mercados",
+   "title": "Strategy bought just 500 BTC last week, spent $307M buying back STRC, and raised its buyback ceiling to $5bn",
+   "summary": "Strategy's 8-K of 14 Dec (week of 7–13 Dec): 500 BTC for $23.8M at an average $47,590, taking holdings to 853,500 BTC at an average cost of $75,392. Of the MSTR shares it sold, $307.2M went to repurchasing STRC preferreds, $23.8M to bitcoin and $33.9M to cash. The board raised the authorisation of its 'digital credit' repurchase programme from $4bn to $5bn. Bitcoin now trades around $45,600, some 40% below Strategy's average cost; MSTR closed Monday at $59.05 (−1.85%).",
+   "why": "Second week in a row that Strategy puts ~13x more into propping up its preferreds than into bitcoin; the bigger buyback ceiling says that continues.",
+   "lang": "en",
+   "sources": [
+    {
+     "name": "SEC: Strategy 8-K, 14 Dec 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001050446/000119312526495265/mstr-20261214.htm"
+    },
+    {
+     "name": "Coinbase (BTC spot)",
+     "url": "https://api.coinbase.com/v2/prices/BTC-USD/spot"
+    }
+   ],
+   "published": "2026-12-14",
+   "importance": 4,
+   "tags": [
+    "MSTR",
+    "Bitcoin"
+   ],
+   "kind": "news",
+   "chart": {
+    "type": "bar",
+    "title": "Strategy, week of 7–13 Dec: where the MSTR money went ($M)",
+    "unit": " M$",
+    "data": [
+     [
+      "STRC buybacks",
+      307.2
+     ],
+     [
+      "Bitcoin",
+      23.8
+     ],
+     [
+      "Cash",
+      33.9
+     ]
+    ],
+    "highlight": "STRC buybacks",
+    "source": {
+     "name": "SEC 8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001050446/000119312526495265/mstr-20261214.htm"
+    }
+   },
+   "id": "2026-12-15-mercados-3"
+  },
+  {
+   "section": "mercados",
+   "title": "Your portfolio on Monday: BYD +5.8%, YPF +3.8%, SpaceX +1.5%; Novo −2.9%, Microsoft −2.7%, Occidental −2.0%",
+   "summary": "BYD rose to HK$59.40 (+5.79%) and YPF to $34.21 (+3.76%, as Argentine investors hedge the peso), SpaceX +1.51% to $146.95. Novo Nordisk fell 2.85% to $39.51, Microsoft 2.66%, Occidental 1.96%, Howard Hughes 1.60% and EEM 1.47%. IAG −0.53% to €5.60, OHLA +0.53% to €0.4142. Housekeeping: EchoStar now trades as ECHO ($93.71, −0.46%), not SATS: the SATS ticker now belongs to another company (Strive). Tubos Reunidos has no quote (trading suspended since its insolvency filing). No news found for the BYD or Novo moves.",
+   "why": "Your holdings at a glance, including the four that were missing from the strip until now.",
+   "lang": "en",
+   "sources": [
+    {
+     "name": "Yahoo Finance (1211.HK)",
+     "url": "https://finance.yahoo.com/quote/1211.HK/history/"
+    },
+    {
+     "name": "Yahoo Finance (YPF)",
+     "url": "https://finance.yahoo.com/quote/YPF/history/"
+    },
+    {
+     "name": "Yahoo Finance (NVO)",
+     "url": "https://finance.yahoo.com/quote/NVO/history/"
+    },
+    {
+     "name": "EchoStar IR: ticker change to ECHO",
+     "url": "https://ir.echostar.com/node/33601"
+    }
+   ],
+   "published": "2026-12-14",
+   "importance": 3,
+   "tags": [
+    "cartera"
+   ],
+   "kind": "news",
+   "chart": {
+    "type": "hbar",
+    "title": "Your holdings, Monday 14 Dec (%)",
+    "unit": "%",
+    "data": [
+     [
+      "BYD",
+      5.79
+     ],
+     [
+      "YPF",
+      3.76
+     ],
+     [
+      "SpaceX",
+      1.51
+     ],
+     [
+      "OHLA",
+      0.53
+     ],
+     [
+      "Amazon",
+      0.35
+     ],
+     [
+      "EchoStar",
+      -0.46
+     ],
+     [
+      "IAG",
+      -0.53
+     ],
+     [
+      "Alphabet",
+      -0.84
+     ],
+     [
+      "Strategy",
+      -1.85
+     ],
+     [
+      "Occidental",
+      -1.96
+     ],
+     [
+      "Microsoft",
+      -2.66
+     ],
+     [
+      "Novo Nordisk",
+      -2.85
+     ]
+    ],
+    "source": {
+     "name": "Yahoo Finance (quote pages, 14 Dec close)",
+     "url": "https://finance.yahoo.com/quote/1211.HK/history/"
+    }
+   },
+   "id": "2026-12-15-mercados-4"
+  },
+  {
+   "section": "mercados",
+   "title": "Week ahead: BoE, ECB and BoJ all expected to hike; Micron reports Friday",
+   "summary": "Saxo expects the Bank of England to raise 25 bp on Thursday 17 Dec (market odds down from 86% to 77%), the ECB to take its deposit rate to 2.75% the same day, and the BoJ to 1.5% from 1.25%. Today brings US PPI; Wednesday UK CPI and US retail sales. Micron's fiscal Q1 results come on Friday 18 Dec after the close.",
+   "why": "A round of hikes after the Fed's adds pressure on stocks (rate-sensitive HHH fell 1.6%); Micron is the next test for your semiconductor theme.",
+   "lang": "en",
+   "sources": [
+    {
+     "name": "Saxo",
+     "url": "https://www.home.saxo/en-gb/content/articles/equities/uk-week-ahead-14-18-dec-11122026"
+    }
+   ],
+   "published": "2026-12-11",
+   "importance": 3,
+   "tags": [
+    "bancos centrales",
+    "Micron"
+   ],
+   "kind": "analysis",
+   "id": "2026-12-15-mercados-5"
+  },
+  {
+   "section": "mundo",
+   "title": "G20 at Doral: Putin's video address draws a European rebuke, Trump stays out of it; a short Christmas truce and a 1,702-for-1,702 prisoner swap",
+   "summary": "Putin spoke to the G20 by video on 14 Dec, called Ukraine's leadership illegitimate and demanded elections and a referendum before any treaty. Burnham, Merz, Macron, Meloni, von der Leyen, Carney, Stubb and Jetten pushed back; Trump did not ('it takes two to tango'). The only concrete outcomes: a limited ceasefire over Christmas and New Year and a prisoner swap of 1,702 for 1,702 scheduled for Tuesday and Wednesday. No peace progress, no Zelensky, and no joint declaration reported.",
+   "why": "Nothing structural moved on Ukraine; the Europe–Washington split on Moscow is what matters for sanctions and defence spending.",
+   "lang": "en",
+   "sources": [
+    {
+     "name": "Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/putins-brief-g20-address-met-211851252.html"
+    },
+    {
+     "name": "RFE/RL",
+     "url": "https://www.rferl.org/a/g20-russia-putin-europe-trump-summit/33919794.html"
+    },
+    {
+     "name": "HNGN",
+     "url": "https://www.hngn.com/articles/274125/20261214/trump-opens-g20-doral-putin-joins-video.htm"
+    }
+   ],
+   "published": "2026-12-14",
+   "importance": 4,
+   "tags": [
+    "G20",
+    "Ucrania",
+    "Rusia"
+   ],
+   "kind": "news",
+   "id": "2026-12-15-mundo-1"
+  },
+  {
+   "section": "mundo",
+   "title": "Trump–Xi dinner tonight: the US wants the 10 January truce extended, but the White House expects no announcements",
+   "summary": "Trump hosts Xi for a private dinner on Tuesday to close the G20, their fourth in-person meeting this year. Officials call it 'fairly unscripted': the US wants to extend the trade truce that expires on 10 January but plays down a broader deal, and chip export controls are off the table. Xi met Costa and von der Leyen on Sunday; Brussels is pushing for market access and supply-chain guarantees.",
+   "why": "The 10 January cliff is the key risk for your US tech and BYD and for rare-earth supply; the dinner is the first chance to see it extended.",
+   "lang": "en",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/11/von-der-leyen-and-costa-to-meet-xi-in-miami-amid-trade-tensions-between-brussels-and-beiji"
+    },
+    {
+     "name": "CGTN",
+     "url": "https://news.cgtn.com/news/2026-12-14/President-Xi-meets-EU-s-Costa-and-von-der-Leyen-in-Miami-1SRe54f7KEw/p.html"
+    }
+   ],
+   "published": "2026-12-14",
+   "importance": 5,
+   "tags": [
+    "EEUU-China",
+    "aranceles",
+    "BYD"
+   ],
+   "kind": "news",
+   "id": "2026-12-15-mundo-2"
+  },
+  {
+   "section": "mundo",
+   "title": "Hormuz: Iran now claims eight tankers hit mines; CENTCOM says it's false, and oil barely moves",
+   "summary": "The IRGC claimed five tankers hit mines since Saturday night and three more on Monday. US Central Command says no ship has struck a mine in the recognised lanes. UKMTO separately reported a tanker hit by an unknown projectile about 11 nautical miles northeast of Limah, Oman. Brent traded around $85–86 intraday (aggregators had it up 0.7–1.5%), while Yahoo's thin late print shows $84.13 (−0.75%); either way it stays near four-month lows, after falling about 7.5% the week before.",
+   "why": "For OXY (−2% on Monday) and YPF the market's refusal to price the claims is the signal: without independent confirmation, the risk premium stays small.",
+   "lang": "en",
+   "sources": [
+    {
+     "name": "FinScans",
+     "url": "https://finscans.com/news/2026/12/14/oil-prices-rally-as-iran-claims-three-more-tankers-hit"
+    },
+    {
+     "name": "The Tribune (India)",
+     "url": "https://www.tribuneindia.com/news/usa-news/us-denies-iranian-claims-of-five-oil-tankers-hitting-mines-in-strait-of-hormuz"
+    },
+    {
+     "name": "Xinhua",
+     "url": "https://english.news.cn/20261214/9d86ba828f71408f8c7eee7323fc60a3/c.html"
+    },
+    {
+     "name": "Newscord (7 outlets compared)",
+     "url": "https://newscord.org/article/oil-prices-rebound-amid-tanker-fires-and-shipping-threats-in-strait-of-hormuz--Story_20261214_Oilreboundsfromfourmac25a206"
+    }
+   ],
+   "published": "2026-12-14",
+   "importance": 4,
+   "tags": [
+    "Ormuz",
+    "petróleo",
+    "OXY",
+    "YPF"
+   ],
+   "kind": "news",
+   "id": "2026-12-15-mundo-3"
+  },
+  {
+   "section": "mundo",
+   "title": "Argentina: YPF's local shares jump 4.2% as investors hedge a weakening peso; November inflation is out today",
+   "summary": "On 14 Dec the Merval closed at 87,051 (+1.77%, a fourth straight gain) and YPF's local share rose 4.2% to 6,055 pesos. The official dollar was at 1,628 pesos, near its 12-month high, about 5% up over 20 sessions; Rio Times reads the rally as equities bought as a peso hedge. October inflation was 2.2% m/m (33.1% y/y); November's print is due 15 Dec.",
+   "why": "Part of YPF's move is a peso hedge, not fundamentals; today's inflation number is the next catalyst.",
+   "lang": "en",
+   "sources": [
+    {
+     "name": "Rio Times",
+     "url": "https://www.riotimesonline.com/argentina-markets-merval-peso-monday-december-14-2026"
+    }
+   ],
+   "published": "2026-12-14",
+   "importance": 3,
+   "tags": [
+    "Argentina",
+    "YPF"
+   ],
+   "kind": "news",
+   "id": "2026-12-15-mundo-4"
+  },
+  {
+   "section": "ia",
+   "title": "EY: 99% of large firms running AI agents had an incident or near-miss this year; only 6% can monitor, catch and roll them back",
+   "summary": "EY and Oxford Economics surveyed 1,754 senior executives at organisations with at least $250M in revenue. 99% of those using agents reported at least one problem or near-miss in 12 months that needed human intervention (severity not measured), and 53% had one with potential consequences (data, privacy, IP). 41% already let agents make or approve material business decisions. Only 6% have a full 'agent control chain'; of those, 64% report time or cost savings vs 39% of the rest (EY: correlation, not causation).",
+   "why": "The gap between agent autonomy and control is the concrete risk (and the governance opportunity) behind the AI spend at MSFT, GOOGL and AMZN.",
+   "lang": "en",
+   "sources": [
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/12/11/ai-agents-ey-survey-near-misses-controls/"
+    },
+    {
+     "name": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/ey-survey-of-1754-execs-99-of-ai-agent-deployments-hit-a-near-miss-only-6-have"
+    }
+   ],
+   "published": "2026-12-11",
+   "importance": 4,
+   "tags": [
+    "agentes",
+    "empresas"
+   ],
+   "kind": "news",
+   "chart": {
+    "type": "hbar",
+    "title": "AI agents at large companies (% of organisations)",
+    "unit": "%",
+    "data": [
+     [
+      "Incident or near-miss",
+      99
+     ],
+     [
+      "Issue with potential consequences",
+      53
+     ],
+     [
+      "Agents make material decisions",
+      41
+     ],
+     [
+      "Full control chain",
+      6
+     ]
+    ],
+    "highlight": "Full control chain",
+    "source": {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/12/11/ai-agents-ey-survey-near-misses-controls/"
+    }
+   },
+   "id": "2026-12-15-ia-1"
+  },
+  {
+   "section": "ia",
+   "title": "Deleted GitHub posts suggest Baidu trained an ERNIE model on ~6,144 export-banned Nvidia B300 chips",
+   "summary": "According to Tom's Hardware, deleted bug-report posts on GitHub suggest Baidu trained a model on a cluster of about 6,144 B300-class Nvidia GPUs that fall under US export controls, roughly three times what DeepSeek used for V3. No investigation has confirmed the location or any breach. It lands as markets wobble over the pace of AI infrastructure spending and Chinese tech firms plan more than $343bn on AI infrastructure to 2030.",
+   "why": "Export-control leakage is a live issue for Nvidia, the chip trade and the 10 January US–China truce talks.",
+   "lang": "en",
+   "sources": [
+    {
+     "name": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3"
+    },
+    {
+     "name": "The Neuron",
+     "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-14-2026/"
+    }
+   ],
+   "published": "2026-12-13",
+   "importance": 3,
+   "tags": [
+    "chips",
+    "Nvidia",
+    "China"
+   ],
+   "kind": "news",
+   "id": "2026-12-15-ia-2"
+  },
+  {
+   "section": "herramientas",
+   "title": "Midjourney V9: you see the image take shape as you type the prompt",
+   "summary": "Midjourney made V9 its default model on 9 December. On its redesigned website a live preview appears in the prompt bar while you type, so you can adjust wording before generating (the preview is indicative). Rolling out gradually; editing a finished image still uses V8.2. Needs a Midjourney subscription (price not checked tonight).",
+   "why": "The easiest way this week to make images for a presentation or a post without fighting prompts.",
+   "lang": "en",
+   "sources": [
+    {
+     "name": "The Neuron",
+     "url": "https://www.theneuron.ai/news/midjourney-v9-live-image-previews/"
+    }
+   ],
+   "published": "2026-12-11",
+   "importance": 2,
+   "tags": [
+    "imagen",
+    "Midjourney"
+   ],
+   "kind": "news",
+   "id": "2026-12-15-herramientas-1"
+  },
+  {
+   "section": "herramientas",
+   "title": "Buffy: a free personal assistant that orders dinner, books trips and answers email, then texts you when it's done",
+   "summary": "Launched on Product Hunt on 8 December (~408 upvotes). Its site says it handles everyday errands (order food, book travel, reply to email) and messages you when finished; it's billed as 'free and unlimited', with web and mobile apps. It needs an account and access to your apps, and doesn't explain how it makes money or what it does with your data.",
+   "why": "A free way to try an assistant that does things for you; don't give it real email or payment access until you've read its privacy terms.",
+   "lang": "en",
+   "sources": [
+    {
+     "name": "Freebuff",
+     "url": "https://freebuff.com"
+    },
+    {
+     "name": "AIToolly (Product Hunt daily)",
+     "url": "https://aitoolly.com/producthunt-daily/2026-12-08"
+    }
+   ],
+   "published": "2026-12-08",
+   "importance": 2,
+   "tags": [
+    "asistente",
+    "gratis"
+   ],
+   "kind": "news",
+   "id": "2026-12-15-herramientas-2"
+  },
+  {
+   "section": "espana-general",
+   "title": "El BCE decide el jueves: el mercado da por hecha una subida al 2,75 % y CaixaBank ve el techo en el 3 % en primavera",
+   "summary": "CaixaBank Research da por descontada una subida de 25 pb en la reunión del BCE del 17 de diciembre, con la facilidad de depósito del 2,50 % al 2,75 %, un «endurecimiento controlado» tras el shock energético de la guerra con Irán. La inflación de la eurozona bajó en noviembre al 3,7 %; sin energía, 2,2 %, y la subyacente, 2,4 %. CaixaBank ve un pico del 3,00 % en primavera de 2027 y posibles recortes antes de que acabe ese año.",
+   "why": "Encarece las hipotecas variables y el crédito, y mueve el euro frente al dólar en el que cotiza casi toda tu cartera.",
+   "lang": "es",
+   "sources": [
+    {
+     "name": "CaixaBank Research",
+     "url": "https://www.caixabankresearch.com/es/publicaciones/notas-breves-actualidad-economica-y-financiera/observatorio-bancos-centrales/bce-86"
+    }
+   ],
+   "published": "2026-12-09",
+   "importance": 4,
+   "tags": [
+    "BCE",
+    "tipos",
+    "hipotecas"
+   ],
+   "kind": "analysis",
+   "chart": {
+    "type": "bar",
+    "title": "Inflación de la eurozona, noviembre 2026 (% interanual)",
+    "unit": "%",
+    "data": [
+     [
+      "General",
+      3.7
+     ],
+     [
+      "Sin energía",
+      2.2
+     ],
+     [
+      "Subyacente",
+      2.4
+     ]
+    ],
+    "highlight": "General",
+    "source": {
+     "name": "CaixaBank Research",
+     "url": "https://www.caixabankresearch.com/es/publicaciones/notas-breves-actualidad-economica-y-financiera/observatorio-bancos-centrales/bce-86"
+    }
+   },
+   "id": "2026-12-15-espana-general-1"
+  },
+  {
+   "section": "negocios",
+   "title": "Superson: a creative agency with no fixed staff that assembles freelance teams per project for Google, Netflix and Supercell",
+   "summary": "Tech.eu interviews Finnish founder Samppa Vilkuna. Since 2012 the company has kept no fixed team to keep busy; it assembles independent specialists per project. In 2025 it ran 35+ creative 'sprints' for clients including Google, Netflix and Supercell, with hubs in Helsinki, Amsterdam, Singapore and Toronto. The company's own account; no revenue figures.",
+   "why": "A near-zero fixed-cost model for professional services that could travel to old-fashioned Spanish trades where idle staff is the bottleneck.",
+   "lang": "en",
+   "sources": [
+    {
+     "name": "Tech.eu",
+     "url": "https://tech.eu/2026/12/11/beyond-the-traditional-agency-supersons-blueprint-for-the-future-of-work/"
+    }
+   ],
+   "published": "2026-12-11",
+   "importance": 2,
+   "tags": [
+    "modelo de negocio",
+    "sorpresa"
+   ],
+   "kind": "analysis",
+   "id": "2026-12-15-negocios-1"
+  },
+  {
+   "section": "oficios",
+   "title": "HomeServe factura 275 M€ en España y Portugal, pero su reparación de urgencia cae un 11 %: el hueco que reconoce que tiene que rehacer",
+   "summary": "La memoria 2024 de HomeServe Iberia da 275,3 M€ de facturación y 46,8 M€ de EBITDA (+2,8 %), con 1,89 millones de servicios y unos 2.900–4.000 profesionales colaboradores. Las instalaciones de energía (calderas, renovables) crecen un 27 % y compran cinco empresas; la suscripción baja un 7 % y la «Asistencia en el Hogar» cae un 11 % y está, dice la propia empresa, «en proceso de revisión y transformación tecnológica». Mientras, Webel, Cronoshare y Habitissimo se declaran meras intermediarias: las quejas de clientes en Trustpilot y OCU se repiten en puntualidad, presupuestos que no llegan y nadie que responda del trabajo.",
+   "why": "El líder retrocede justo en la reparación de toda la vida y las plataformas no garantizan el trabajo: ese es el hueco de un servicio a precio cerrado con garantía.",
+   "lang": "es",
+   "sources": [
+    {
+     "name": "HomeServe: memoria de información no financiera 2024",
+     "url": "https://www.homeserve.es/-/media/homeservespain/files/memoria-de-informacion-no-financiera-2024.pdf"
+    },
+    {
+     "name": "Trustpilot: Habitissimo (3,8/5, 4.748 reseñas)",
+     "url": "https://es.trustpilot.com/review/habitissimo.es"
+    },
+    {
+     "name": "elEconomista: ranking de Webel",
+     "url": "https://ranking-empresas.eleconomista.es/WEBELAPP-TECHNOLOGIES.html"
+    }
+   ],
+   "published": "2026-12-15",
+   "importance": 4,
+   "tags": [
+    "oficios",
+    "competencia"
+   ],
+   "kind": "analysis",
+   "chart": {
+    "type": "bar",
+    "title": "HomeServe Iberia: variación 2024 por línea de negocio",
+    "unit": " %",
+    "data": [
+     [
+      "Instalaciones de energía",
+      27
+     ],
+     [
+      "Suscripción",
+      -7
+     ],
+     [
+      "Asistencia en el hogar",
+      -11
+     ]
+    ],
+    "highlight": "Asistencia en el hogar",
+    "source": {
+     "name": "HomeServe, memoria 2024",
+     "url": "https://www.homeserve.es/-/media/homeservespain/files/memoria-de-informacion-no-financiera-2024.pdf"
+    }
+   },
+   "id": "2026-12-15-oficios-1"
+  },
+  {
+   "section": "oficios",
+   "title": "Cuánto se cobra hoy un grifo, un desatasco o un termo: la tabla de precios que tendrías que batir",
+   "summary": "Según las guías de precios 2026 de Cronoshare: desatasco básico 60–90 €, medio 90–150 € y profundo 150–300 €; cambio de grifo, 70–120 € de mano de obra; instalar un termo de 80 L, 90–120 € más el aparato; boletín eléctrico, 100–210 €; cambiar el cuadro, unos 300 € (Habitissimo). En Madrid la hora de fontanero va de 20 a 40 € y la urgencia pasa de 200 € de día. Son precios orientativos de portales con interés comercial, no oficiales.",
+   "why": "Trabajos de una hora que se cobran 70–150 €: con el convenio (oficial 1ª, 25.103 €/año) esa es la cuenta que decide si el precio cerrado sale.",
+   "lang": "es",
+   "sources": [
+    {
+     "name": "Cronoshare: desatasco",
+     "url": "https://www.cronoshare.com/cuanto-cuesta/desatasco-tuberias"
+    },
+    {
+     "name": "Cronoshare: cambiar grifo",
+     "url": "https://www.cronoshare.com/cuanto-cuesta/cambiar-grifo"
+    },
+    {
+     "name": "Cronoshare: termo eléctrico",
+     "url": "https://www.cronoshare.com/cuanto-cuesta/instalar-termo-electrico"
+    },
+    {
+     "name": "Cronoshare: boletín eléctrico",
+     "url": "https://www.cronoshare.com/cuanto-cuesta/boletin-electrico"
+    },
+    {
+     "name": "Habitissimo: electricistas en Madrid",
+     "url": "https://www.habitissimo.es/presupuestos/electricistas/madrid/mostoles"
+    }
+   ],
+   "published": "2026-12-15",
+   "importance": 3,
+   "tags": [
+    "oficios",
+    "precios"
+   ],
+   "kind": "analysis",
+   "chart": {
+    "type": "hbar",
+    "title": "Precio orientativo, punto medio del rango (€)",
+    "unit": " €",
+    "data": [
+     [
+      "Desatasco básico",
+      75
+     ],
+     [
+      "Cambio de grifo (mano de obra)",
+      95
+     ],
+     [
+      "Termo 80 L (instalación)",
+      105
+     ],
+     [
+      "Desatasco medio",
+      120
+     ],
+     [
+      "Boletín eléctrico",
+      155
+     ],
+     [
+      "Desatasco profundo",
+      225
+     ]
+    ],
+    "source": {
+     "name": "Cronoshare, guías de precios 2026 (puntos medios de sus rangos)",
+     "url": "https://www.cronoshare.com/cuanto-cuesta/desatasco-tuberias"
+    }
+   },
+   "id": "2026-12-15-oficios-2"
+  },
+  {
+   "section": "ideas",
+   "kind": "idea",
+   "idea": "idea-0002",
+   "mode": "build",
+   "line": "oficios",
+   "parent": "idea-0002",
+   "title": "Fontanero a precio cerrado: el plan de prueba con agencias de alquiler, precio a precio",
+   "summary": "El plan de 90 días para probar la idea-0002 sin contratar a nadie: una sola agencia de alquiler en Madrid, entre 30 y 80 pisos, un catálogo de 10 trabajos a precio cerrado y un fontanero autónomo que cobra por trabajo. Con el sueldo del convenio, cada trabajo deja unos 36 € de margen de media sobre un precio medio de 91,5 € sin IVA. Un técnico en plantilla empieza a salir a cuenta con unos 2,2 trabajos al día, es decir, unas tres agencias medianas.",
+   "why": "Es el paso que convierte la idea que te gustó (y que volviste a abrir dos veces anoche) en una prueba barata que puedes lanzar en enero con tu amigo, sin dejar tu trabajo.",
+   "lang": "es",
+   "sources": [
+    {
+     "name": "Trustlocal: cuánto cobra un fontanero en 2026",
+     "url": "https://trustlocal.es/coste/fontanero-coste/"
+    },
+    {
+     "name": "Cronoshare: cuánto cuesta un fontanero en Madrid",
+     "url": "https://www.cronoshare.com/blog/cuanto-cuesta-fontanero-madrid/"
+    },
+    {
+     "name": "BOCM 31-12-2025: Convenio de la Construcción de Madrid",
+     "url": "https://bocm.es/boletin/CM_Orden_BOCM/2025/12/31/BOCM-20251231-1.PDF"
+    },
+    {
+     "name": "BOE: Orden PJC/297/2026, cotización 2026",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-7296"
+    },
+    {
+     "name": "Vivara: gestión integral del alquiler en Madrid",
+     "url": "https://www.vivara.io/gestion-integral-alquiler-madrid"
+    },
+    {
+     "name": "Engel & Völkers: property management en Madrid",
+     "url": "https://www.engelvoelkers.com/es/en/resources/new-property-management-service-for-landlords-in-madrid-property-management"
+    },
+    {
+     "name": "OCU: el alquiler en Madrid (mayo 2026)",
+     "url": "https://www.ocu.org/fincas-y-casas/gestion/alquiler/analisis/2026/05/alquiler-madrid"
+    },
+    {
+     "name": "Ministerio de Consumo: el 61 % del alquiler, en manos de multiarrendadores",
+     "url": "https://www.dsca.gob.es/es/comunicacion/notas-prensa/61-mercado-alquiler-esta-manos-multiarrendadores-particulares-personas"
+    }
+   ],
+   "published": "2026-12-15",
+   "importance": 5,
+   "tags": [
+    "oficios",
+    "fontanería",
+    "alquiler"
+   ],
+   "body": "### Tres tipos de cliente en Madrid (por orden de facilidad)\n1. **Gestoras que encargan las reparaciones a proveedores externos.** Engel & Völkers ofrece en Madrid gestión integral por el 4,5 % de la renta (8 % con garantía de impago) y dice que «coordina presupuestos con proveedores de confianza»: no tiene técnicos propios, así que es el perfil ideal. Vivara (8 % + IVA en su plan Tranquilidad) tiene equipo de mantenimiento propio: competidor o, como mucho, cliente para cuando le falten manos.\n2. **Operadores de media estancia y *flex living*** (Ukio, Blueground, Limehome). Sus pisos cambian mucho de inquilino y tienen más averías. Según la OCU, en Madrid hay 1.115 anuncios de alquiler temporal frente a 2.094 de larga estancia (mayo 2026, *visto en resumen*).\n3. **Inmobiliarias de barrio y administradores de fincas.** Venden lento, pero cada uno aporta muchos clientes.\n\n### El contrato piloto (una página)\n- 90 días, sin exclusividad ni mínimo de trabajos, entre 30 y 80 pisos de la agencia.\n- Anexo con el catálogo de precios cerrados. Lo que no está en el catálogo se presupuesta por foto antes de ir.\n- Plazos: menos de 4 h si un piso se queda sin agua o sin luz, menos de 48 h para el resto.\n- Factura mensual a la agencia, que la repercute al casero. Garantía de 3 meses en la mano de obra (*hipótesis comercial*).\n- Se mide: tiempo de respuesta, % resuelto en la primera visita, valoración del inquilino. Si sale bien, contrato de 12 meses.\n\n### Diez precios y lo que deja cada trabajo\nRangos de mercado de Trustlocal (sin IVA). **Coste del técnico (hipótesis):** convenio de oficial 1ª, 25.103 €/año (BOCM), más cotizaciones de empresa (23,6 % contingencias comunes y 0,75 % MEI según la Orden PJC/297/2026; desempleo, FOGASA, formación y accidentes, ≈13 % más, *sin verificar en fuente primaria*): ≈34.500 €/año. Con ≈7.000 €/año de furgoneta, herramienta y seguro y 1.000 horas facturables (*hipótesis*): **≈41 €/hora**.\n\n| Trabajo | Mercado | Nuestro precio | Horas (*hip.*) | Margen |\n|---|---|---|---|---|\n| Cambiar grifo (mano de obra) | 70–120 € | 85 € | 1,25 | 34 € |\n| Cambiar latiguillo (con material) | 50–75 € | 60 € | 0,75 | 21 € |\n| Desatasco básico | 70–130 € | 90 € | 1 | 49 € |\n| Reparar cisterna (con pieza) | 70–100 € | 85 € | 1 | 29 € |\n| Cambiar termo eléctrico (instalación) | 120–180 € | 150 € | 2 | 68 € |\n| Cambiar llave de paso | 60–120 € | 90 € | 1 | 37 € |\n| Cambiar inodoro (mano de obra) | 90–130 € | 110 € | 2 | 28 € |\n| Conectar lavavajillas | 60–90 € | 70 € | 1 | 29 € |\n| Cambiar llave de radiador | 60–90 € | 75 € | 1 | 24 € |\n| Instalar fregadero | 80–120 € | 100 € | 1,5 | 38 € |\n\n**De media: 91,5 € de precio y ≈36 € de margen (39 %).** Un técnico en plantilla (≈41.500 €/año con todo) se paga con unos **480 trabajos al año (≈2,2 al día)**; su capacidad ronda los 4. Si cada piso da 1–1,5 averías al año (*hipótesis*), una agencia de 150 pisos genera 150–225 trabajos: hacen falta unas **3 agencias** antes de contratar a nadie.\n\n### Primer paso este mes\nCerrar un acuerdo con un fontanero autónomo (60 % del precio de catálogo por trabajo) y presentar el contrato piloto a 5 agencias del primer y segundo tipo. La IA hace el triaje por WhatsApp (fotos y vídeo → trabajo del catálogo → presupuesto). **Coste de la prueba:** ≈500–1.500 € (seguro de responsabilidad civil, WhatsApp Business, plantillas). Sin gastos fijos de personal.\n\n### Competencia y por qué hay hueco\nHomeServe/Reparalia vende suscripciones al dueño (y su asistencia en el hogar cayó un 11 % en 2024); Cronoshare y Habitissimo venden contactos a los profesionales. Nadie ofrece a las gestoras pequeñas un catálogo de precios cerrados con plazos garantizados. Hay hueco con las que subcontratan, no con las que tienen equipo propio, como Vivara.\n\n### Riesgo principal\nCada agencia ya tiene «su fontanero de siempre», y a veces gana algo con el recargo. Y el volumen por agencia es bajo: si cuesta cerrar 3 en 90 días, el técnico propio nunca sale a cuenta y el negocio se queda en intermediario con margen fino.",
+   "chart": {
+    "type": "hbar",
+    "title": "Fontanería: precio mínimo de mercado por trabajo (sin IVA)",
+    "unit": " €",
+    "data": [
+     [
+      "Cambiar termo",
+      120
+     ],
+     [
+      "Cambiar inodoro",
+      90
+     ],
+     [
+      "Instalar fregadero",
+      80
+     ],
+     [
+      "Cambiar grifo",
+      70
+     ],
+     [
+      "Desatasco básico",
+      70
+     ],
+     [
+      "Reparar cisterna",
+      70
+     ],
+     [
+      "Llave de paso",
+      60
+     ],
+     [
+      "Conectar lavavajillas",
+      60
+     ],
+     [
+      "Llave de radiador",
+      60
+     ],
+     [
+      "Latiguillo",
+      50
+     ]
+    ],
+    "source": {
+     "name": "Trustlocal: cuánto cobra un fontanero en 2026",
+     "url": "https://trustlocal.es/coste/fontanero-coste/"
+    }
+   },
+   "id": "2026-12-15-ideas-1"
+  },
+  {
+   "section": "ideas",
+   "kind": "idea",
+   "idea": "idea-0004",
+   "mode": "build",
+   "line": "oficios",
+   "parent": "idea-0004",
+   "title": "Academia puente: el calendario de 2027 decide quién necesita un contrato estable",
+   "summary": "El permiso de la regularización dura un año, y para cambiarlo por uno ordinario hay que pedirlo en los dos meses antes de que caduque; en la práctica eso exige demostrar continuidad en el empleo, así que los contratos estables tienen que llegar antes de la primavera de 2027. Nuevo ángulo: colocar ayudantes de electricista en instaladoras habilitadas, porque la electricidad está en el catálogo de difícil cobertura y el plan de la Fundación Laboral para regularizados no la cubre. Paga la empresa: 1.200 € fijos por colocación, muy por debajo de una agencia de selección.",
+   "why": "Concreta la idea que te gustó en un oficio, un cliente, un precio y una fecha; y la misma cantera podría dar técnicos al fontanero de la idea-0002.",
+   "lang": "es",
+   "sources": [
+    {
+     "name": "BOE: Real Decreto 316/2026 (DA 21ª: vigencia de un año)",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-8284"
+    },
+    {
+     "name": "Machelín Díaz: renovar la regularización en 2027",
+     "url": "https://machelindiaz.com/renovar-regularizacion-extraordinaria-modificacion-prorroga-2027/"
+    },
+    {
+     "name": "La Moncloa: balance de la regularización",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Paginas/2026/020726-balance-regularizacion-extraordinaria.aspx"
+    },
+    {
+     "name": "BOE: catálogo de difícil cobertura 4T 2026",
+     "url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25347.pdf"
+    },
+    {
+     "name": "IFEMA/Construtec: plan de la Fundación Laboral",
+     "url": "https://www.ifema.es/construtec/noticias-sector/fundacion-laboral-activa-plan-especifico-para-atraer-trabajadores-regulares"
+    },
+    {
+     "name": "Leonar: cuánto cobran las agencias de selección",
+     "url": "https://www.leonar.app/es/blog/how-much-do-recruitment-agencies-charge/"
+    },
+    {
+     "name": "BOE: Ley 3/2023 de Empleo",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-5365"
+    },
+    {
+     "name": "Comunidad de Madrid: agencias de colocación",
+     "url": "https://www.comunidad.madrid/empleo/agencias-colocacion"
+    }
+   ],
+   "published": "2026-12-15",
+   "importance": 3,
+   "tags": [
+    "oficios",
+    "regularización",
+    "electricidad"
+   ],
+   "body": "### Por qué ahora\n- **El reloj:** la autorización «tendrá una vigencia de un año» y hay que pedir la modificación en los dos meses previos a que caduque (RD 316/2026, DA 21ª). Según el despacho Machelín Díaz (fuente secundaria), la modificación exige lo mismo que una renovación del art. 80: «continuidad en la relación laboral» o 9 meses trabajados en 12. Quien no tenga empleo estable en la primavera de 2027 llega tarde. *Matiz:* aún no hay instrucción oficial de cómo se aplicará.\n- **El volumen:** 202.424 solicitudes en Madrid (La Moncloa).\n- **El hueco:** el catálogo del 4T 2026 incluye a los instaladores electricistas; el plan de la Fundación Laboral para regularizados forma en albañilería, pladur, yeso, solado, pintura y maquinaria, **no en electricidad ni fontanería**.\n\n### El producto\nUna prueba práctica de 3 horas con un electricista de confianza (*hipótesis de formato*), el curso de prevención para la tarjeta de la construcción (desde 150 €, precio de ejemplo en Valencia) y la colocación como **ayudante** en instaladoras eléctricas de Madrid (23.346,63 €/año en 2026 según el convenio).\n\n### Quién paga y cuánto\nLa empresa: al trabajador no se le puede cobrar (Ley 3/2023). Las agencias de selección cobran el 15–25 % del sueldo anual (≈3.500–5.800 € por un ayudante). Propuesta: **1.200 € fijos**, pagaderos si el trabajador sigue a los 30 días (*hipótesis*). Con 2 colocaciones al mes, ≈2.400 €/mes, con 150–300 € de coste por candidato.\n\n### Primer paso este mes\nDarse de alta como agencia de colocación (declaración responsable ante la Comunidad de Madrid) y llamar a 10 instaladoras pequeñas con una sola pregunta: «¿Pagarías 1.200 € por un ayudante probado y con la tarjeta de la construcción hecha?». Para los candidatos, hablar con 2 entidades sociales que ya derivan regularizados. **Coste de la prueba:** <500 €.\n\n### Competencia y por qué hay hueco\nLa Fundación Laboral no forma en electricidad. Las ETT cobran un recargo continuo por hora. Los reclutadores en origen (Rekluta, Grupo Clave) traen gente de fuera, no colocan a quien ya está en Madrid. Nadie vende la fecha de 2027 como argumento.\n\n### Riesgo principal\nLa política: el PP quiere endurecer el arraigo y el Supremo aún no ha dictado sentencia de fondo sobre la regularización. Si cambian las reglas, cambia el incentivo. Y las instaladoras pequeñas pueden preferir el boca a boca a pagar.",
+   "id": "2026-12-15-ideas-2"
+  },
+  {
+   "section": "ideas",
+   "kind": "idea",
+   "idea": "new",
+   "mode": "explore",
+   "line": "inversores",
+   "line_title": "Servicios para el inversor particular",
+   "parent": null,
+   "title": "Recuperar lo que Suiza y Alemania retienen de más a los inversores españoles",
+   "summary": "Suiza retiene el 35 % de los dividendos y Alemania el 26,375 %, pero un residente en España solo puede deducirse en el IRPF hasta el 15 %; el resto se pierde si no se reclama en origen, con formularios distintos para cada país. La idea: un servicio en español que lee los extractos del bróker con IA, calcula lo recuperable, rellena las solicitudes y cobra un porcentaje solo si el dinero vuelve. En Alemania, Divizend cobra el 17,5 % de lo recuperado; en España no he encontrado a nadie que lo ofrezca a particulares.",
+   "why": "Es un mundo que conoces como inversor: un trámite aburrido donde la IA hace casi todo, con poca competencia en España y montable entre dos sin oficina.",
+   "lang": "es",
+   "sources": [
+    {
+     "name": "OCU: cómo declarar dividendos extranjeros (tope del 15 %)",
+     "url": "https://www.ocu.org/inversiones/fiscalidad-y-derechos/impuestos/analisis/2025/05/como-declarar-los-dividendos-de-acciones-extranjeras"
+    },
+    {
+     "name": "The Irish Times: DiviTax de Taxback",
+     "url": "https://www.irishtimes.com/business/personal-finance/new-online-service-to-help-recover-tax-paid-on-share-dividends-abroad-1.2290489"
+    },
+    {
+     "name": "Rankia: doble retención de dividendos europeos (2014)",
+     "url": "https://www.rankia.com/blog/bolsa-desde-cero/2247417-doble-retencion-dividendos-europeos"
+    },
+    {
+     "name": "Comisión Europea: Directiva FASTER",
+     "url": "https://taxation-customs.ec.europa.eu/taxation/business-taxation/faster-directive_en"
+    },
+    {
+     "name": "Observatorio fintech de la UE: Divizend",
+     "url": "https://digital-finance-platform.ec.europa.eu/observatory/eu-fintech-map/divizend-gmbh"
+    },
+    {
+     "name": "Börse Online: comisión de Divizend",
+     "url": "https://www.boerse-online.de/nachrichten/geldundvorsorge/so-gelingt-die-dividenden-erstattung-fuer-aktienanleger-20326477.html"
+    },
+    {
+     "name": "ABN AMRO: tax reclaim services",
+     "url": "https://www.abnamro.nl/en/personal/investments/tax-services.html"
+    },
+    {
+     "name": "Rothschild & Co: recuperación del impuesto",
+     "url": "https://www.rothschildandco.com/siteassets/publications/rothschildandco/wealth_management/client_corner/tax-services/informacion-al-cliente-sobre-la-recuperacion-del-impuesto-es.pdf"
+    }
+   ],
+   "published": "2026-12-15",
+   "importance": 4,
+   "tags": [
+    "inversión",
+    "dividendos",
+    "IA",
+    "exploración"
+   ],
+   "body": "### El problema, con números\n- Suiza retiene el **35 %** y Alemania el **26,375 %**; con los convenios se puede recuperar el 20 % y el 11,375 % (Taxback/The Irish Times; Rankia, datos de 2014). Bélgica y Portugal también retienen por encima del 15 % según Rankia (*datos de 2014*).\n- En el IRPF, la deducción por doble imposición internacional tiene un **tope del 15 %** (OCU). Lo retenido por encima solo se recupera en el país de origen.\n- En la UE hay **más de 450 formularios** distintos de retenciones (Comisión Europea). Según el resumen del informe de Better Finance (*no se pudo abrir el PDF*), solo ~30 % de los inversores reclama y lo consigue el 46 %.\n- **Ejemplo (*hipótesis*):** 20.000 € en acciones suizas al 3 % dan 600 € de dividendo; Suiza retiene 210 €, de los que se recuperan 120 € al año, y hay varios años de margen para reclamar.\n\n### El producto\nEl cliente sube los PDF de su bróker (Interactive Brokers, DEGIRO, Trade Republic…). La IA extrae los dividendos por país y año, calcula lo recuperable, prepara las solicitudes (Alemania exige registrarse antes en el portal del BZSt) y pide el certificado de residencia fiscal de la AEAT. Una persona revisa y envía cada expediente. **Cobro:** 15–20 % solo si se recupera, con un mínimo por país.\n\n### Competencia y por qué hay hueco\n- **En España:** no aparece ningún servicio para particulares (ausencia de pruebas en 3 búsquedas, no prueba). Existen la banca privada (Rothschild cobra 450 CHF por formulario) y asesores caso a caso.\n- **Fuera:** Divizend (Múnich, 17,5 %), Taxback DiviTax (Irlanda), ABN AMRO (75 € por país), ZKB. Ninguno se dirige a residentes en España ni trabaja en español.\n\n### Primer paso este mes\nUna página de espera con una calculadora gratuita («sube tu extracto y te digo cuánto puedes recuperar»), anunciada en foros como Rankia, y tramitar a mano 5 expedientes reales (empezando por el tuyo, si tienes acciones suizas o alemanas). **Coste de la prueba:** ≈300–800 €. Lo que hay que medir: cuánto recupera de media cada usuario.\n\n### Riesgo principal\nPoco dinero por cliente: un 17,5 % sobre ~100 € al año son ~18 € por cliente y año. Hacen falta miles de clientes o un canal B2B (asesores independientes, brókeres en marca blanca). Y la **Directiva FASTER** obliga a la UE a tener devoluciones rápidas **desde el 1-ene-2030**, lo que encoge el negocio en la UE (Suiza queda fuera). Otro riesgo: que Divizend entre en España.",
+   "id": "2026-12-15-ideas-3"
+  }
+ ],
+ "thread_research": [
+  {
+   "thread": "oficios-madrid",
+   "findings": "## 15 dic 2026 · tercera pasada (reportero): el negocio, no el BOE\n\n**1. Competidores, con números**\n- **HomeServe Iberia (España + Portugal), 2024** ([memoria](https://www.homeserve.es/-/media/homeservespain/files/memoria-de-informacion-no-financiera-2024.pdf)): 275,3 M€ de facturación, 46,8 M€ de EBITDA (+2,8 %); 924.344 contratos, 1.890.639 servicios, 2.867 colaboradores (en otro apartado, «cerca de 4.000»), 76 oficinas. Energía/instalaciones +27 % (5 compras), suscripción −7 %, asistencia en el hogar −11 % («en revisión y transformación tecnológica»). La cifra de 2023 (293,14 M€) es de un resumen de búsqueda: sin verificar.\n- **Webel** ([elEconomista](https://ranking-empresas.eleconomista.es/WEBELAPP-TECHNOLOGIES.html)): ventas +218,9 % en 2024 y +79,4 % en 2025, resultado 2025 negativo; sin cifra absoluta gratuita. Marketplace generalista (limpieza, estética, reparaciones). Quejas de profesionales por comisión y fondos retenidos ([OCU](https://www.ocu.org/reclamar/empresas/webel/93ebf44f19255408d1)); 2,4/5 en gowork.\n- **Cronoshare**: sin cuentas públicas (Latka estima ~6 M$/año, sin publicar). Pago por contacto, máximo 4 profesionales por solicitud ([comparativa propia](https://www.cronoshare.com/comunidad/comparativas/cronoshare-vs-habitissimo-espana)). ~4.131 reseñas en Trustpilot.\n- **Habitissimo**: de HomeServe desde 2017–2019 ([Dealroom](https://app.dealroom.co/companies/habitissimo)). Trustpilot 3,8/5 con 4.748 reseñas, 22 % de una estrella ([Trustpilot](https://es.trustpilot.com/review/habitissimo.es)): obras sin terminar, citas incumplidas, presupuestos que no llegan.\n- **Lectura:** todas se declaran intermediarias; nadie responde del trabajo. Precio cerrado + cita + garantía es justo lo que excluyen.\n\n**2. Precios publicados (portales, orientativos)**\n- Desatasco 60–90 / 90–150 / 150–300 €; camión cuba 100–200 €/h ([Cronoshare](https://www.cronoshare.com/cuanto-cuesta/desatasco-tuberias)). Grifo, mano de obra 70–120 € ([Cronoshare](https://www.cronoshare.com/cuanto-cuesta/cambiar-grifo)); la guía de Madrid dice 35–55 € (no cuadran entre sí). Termo 80 L, instalación 90–120 € ([Cronoshare](https://www.cronoshare.com/cuanto-cuesta/instalar-termo-electrico)). Boletín 100–210 € ([Cronoshare](https://www.cronoshare.com/cuanto-cuesta/boletin-electrico)). Cuadro ~300 €; electricista ~35 €/h ([Habitissimo](https://www.habitissimo.es/presupuestos/electricistas/madrid/mostoles)). Fontanero en Madrid 20–40 €/h, urgencia >200 € de día y >300 € de noche ([Cronoshare Madrid](https://www.cronoshare.com/blog/cuanto-cuesta-fontanero-madrid/)).\n\n**3. Quién forma a migrantes en oficios**\n- Fundación Laboral de la Construcción: piloto para regularizados (may-2026), sin plazas ni calendario públicos; 124.000 formados en 2025 ([IFEMA](https://www.ifema.es/construtec/noticias-sector/fundacion-laboral-construccion-memoria-2025)). Se financia con dinero público y cuotas del sector.\n- Expertia Formación (Madrid), escuela privada de electricistas ([El Español, 12-oct](https://www.elespanol.com/madrid/20261012/maria-dejo-derecho-ahora-electricista-jamas-cambiado-bombilla-daba-miedo/1003744395283_0.html)): según el SEPE 2025, de 48.232 trabajadores de electricidad, 21.671 tienen más de 44 años y 4.531 entre 25 y 29.\n- No se ha encontrado en España ninguna empresa que cobre por colocar a migrantes formados en fontanería o electricidad: posible hueco (sin verificar).\n\n**4. Instalador de baja tensión siendo extranjero** ([Comunidad de Madrid](https://www.comunidad.madrid/industria/examenes-carnes-profesionales)): la página no pide nacionalidad ni residencia; se acredita la cualificación (título, FP o certificado de profesionalidad, experiencia por RD 1224/2009, cualificación UE o certificado ISO 17024) y hay que trabajar para una empresa instaladora habilitada. Con un título de fuera de la UE: homologar, acreditar experiencia o hacer el certificado aquí.\n\n**5. Política:** el programa del PP habla de visados por puntos y cupos anuales por vacantes sectoriales y de hacer el arraigo «excepcional»; Vox quiere eliminarlo ([Infomigrante](https://infomigrante.es/2026/11/29/feijoo-gana-elecciones-espana-2026-inmigracion-vox/)). Si salen los cupos, la contratación en origen gana frente a la vía del arraigo.\n\n**Pendiente:** cuentas de Habitissimo y Cronoshare (de pago), plazas del piloto de la Fundación Laboral, comisiones de Webel.\n"
+  },
+  {
+   "thread": "cartera",
+   "findings": "## 15 dic 2026 · reportero\n\n- **Cierres del lunes 14-dic (Yahoo):** BYD (1211.HK) 59,40 HKD +5,79 %; YPF 34,21 $ +3,76 %; SPCX 146,95 $ +1,51 %; OHLA 0,4142 € +0,53 %; AMZN 253,28 $ +0,35 %; UBER 60,23 −0,23 %; ECHO 93,71 −0,46 %; IAG 5,60 € −0,53 %; KSPI 84,97 −0,64 %; DPZ 366,10 −0,71 %; KO 93,43 −0,80 %; GOOGL 266,59 −0,84 %; EEM 56,46 −1,47 %; HHH 70,52 −1,60 %; MSTR 59,05 −1,85 %; OXY 49,13 −1,96 %; MSFT 428,19 −2,66 %; NVO 39,51 −2,85 % ([Yahoo Finance](https://finance.yahoo.com/quote/1211.HK/history/)).\n- **EchoStar cotiza como ECHO** desde el 24-jun-2026 ([EchoStar IR](https://ir.echostar.com/node/33601)); el ticker SATS es ahora de otra empresa (Strive). Por eso no aparecía.\n- **Tubos Reunidos:** sin cotización; la CNMV suspendió la negociación al pedir el concurso (mayo 2026, según prensa; no se ha visto que se levante).\n- **Strategy (8-K 14-dic, [SEC](https://www.sec.gov/Archives/edgar/data/0001050446/000119312526495265/mstr-20261214.htm)):** +500 BTC a 47.590 $; 853.500 BTC a 75.392 $ de media; 307,2 M$ a recomprar STRC; programa de recompra ampliado de 4.000 a 5.000 M$.\n- **Oracle:** ingresos 22.100 M$ y nube +80 %, pero cartera de pedidos (RPO) de 638.000 M$, 26.000 M$ menos que el trimestre anterior, y flujo de caja libre ≈ −24.400 M$.\n- **Esta semana:** BCE y Banco de Inglaterra el jueves 17 (se esperan subidas), BoJ, Micron el viernes 18, cumbre UE 17–18, tregua EE. UU.-China hasta el 10-ene (cena Trump–Xi el martes)."
+  }
+ ],
+ "topic_ideas": [
+  "Una línea de ideas «Servicios para el inversor particular» (hoy se estrena con la recuperación de retenciones de dividendos).",
+  "Un mini-seguimiento de la tregua comercial EE. UU.-China hasta el 10 de enero: toca a BYD, a las grandes tecnológicas y a las tierras raras.",
+  "«El pacto PP-Vox, punto por punto»: qué de cada programa entra en el acuerdo antes del 23-dic, sobre todo impuestos, prestaciones y arraigo."
+ ]
+}
