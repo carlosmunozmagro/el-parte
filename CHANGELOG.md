@@ -1,6 +1,13 @@
 # Novedades de El Parte
 
 
+
+## 15 Dec 2026 · Paused to save credits
+
+- **The nightly Reporter and Editor are paused** because El Parte was using more of Carlos's weekly credits than he wants. There are no new editions for now. The last one stays on Hoy.
+- **The Architect still runs on Friday afternoon**, with one job this week: find how to make El Parte cheaper without making it worse, and send Carlos a plan as a proposal. Carlos decides when to switch the newsroom back on.
+- Redacción shows who is paused.
+
 ## 13 Dec 2026 · Swipe = read
 
 - **Swiping marks a story as read.** Right (like) or left (less): the story folds into one line with your reaction. Tap it to open it again, tap the title to fold it back.

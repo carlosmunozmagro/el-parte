@@ -626,7 +626,7 @@ function editionHTML(ed, isLatest) {
     h += `<section class="ask" data-ask="${esc(ed.ask.id)}"><h2 class="kicker">Una pregunta del editor</h2><p>${inline(esc(ed.ask.q))}</p>
       <div class="opts">${(ed.ask.options || []).map(o => `<button data-opt="${esc(o)}" aria-pressed="${a === o}">${esc(o)}</button>`).join("")}</div></section>`;
   }
-  h += `<div class="end" id="end"><div class="ast">***</div><p>Fin de la edición</p><small>${isLatest ? "La próxima, mañana antes de las 6:00." : `<a href="#hoy">Ir a la edición de hoy</a>`} · <a href="#archivo">Archivo</a> · <a href="#redaccion">Cómo se hace</a></small></div>`;
+  h += `<div class="end" id="end"><div class="ast">***</div><p>Fin de la edición</p><small>${isLatest ? (S.team?.agents?.some(a => a.id === "reporter" && a.paused) ? "Las ediciones están en pausa por ahora." : "La próxima, mañana antes de las 6:00.") : `<a href="#hoy">Ir a la edición de hoy</a>`} · <a href="#archivo">Archivo</a> · <a href="#redaccion">Cómo se hace</a></small></div>`;
   return {html:h, count:items.length};
 }
 async function showEdition(date) {
@@ -956,7 +956,7 @@ function madrid(d = new Date()) {
 const hm = t => { const [h, m] = String(t || "0:0").split(":").map(Number); return (h || 0) * 60 + (m || 0); };
 const pad2 = n => String(n).padStart(2, "0");
 const clock = min => { min = ((Math.round(min) % 1440) + 1440) % 1440; return `${pad2(Math.floor(min / 60))}:${pad2(min % 60)}`; };
-const runsOn = (a, wd) => { const d = a.when?.days || "daily"; return d === "daily" || d.split(",").some(x => DAYS[x.trim()] === wd); };
+const runsOn = (a, wd) => { if (a.paused) return false; const d = a.when?.days || "daily"; return d === "daily" || d.split(",").some(x => DAYS[x.trim()] === wd); };
 function nextRun(a, now) {
   const t = hm(a.when?.time);
   for (let k = 0; k <= 7; k++) if (runsOn(a, (now.wd + k) % 7) && (k > 0 || t > now.min)) return k * 1440 + t - now.min;
@@ -1059,7 +1059,8 @@ function statusHTML(team, st, now, edToday) {
   const nx = team.agents.map(a => ({a, m:nextRun(a, now)})).filter(x => x.m != null).sort((x, y) => x.m - y.m)[0];
   let day = "";
   if (nx) { const k = Math.floor((now.min + nx.m) / 1440); day = k === 0 ? "" : k === 1 ? "tomorrow " : "on " + DAY_EN[(now.wd + k) % 7] + " "; }
-  return `<div class="status"><i></i><span>${edToday ? "Today's edition is ready." : "The newsroom is resting."}${nx ? ` Next shift: <b>${esc(nx.a.name)}</b>, ${day}at ${esc(nx.a.when.time)} (in ${inDur(nx.m)}).` : ""}</span></div>`;
+  const paused = team.agents.filter(a => a.paused).map(a => a.name);
+  return `<div class="status"><i></i><span>${paused.length ? `<b>${esc(paused.join(" and "))} ${paused.length > 1 ? "are" : "is"} paused</b> to save credits. ` : ""}${edToday ? "Today's edition is ready." : paused.length ? "" : "The newsroom is resting."}${nx ? ` Next shift: <b>${esc(nx.a.name)}</b>, ${day}at ${esc(nx.a.when.time)} (in ${inDur(nx.m)}).` : ""}</span></div>`;
 }
 
 function nightSVG(ctx, live) {
@@ -1125,7 +1126,7 @@ function nightSVG(ctx, live) {
     <rect class="box" x="${cx - 118}" y="${y - 25}" width="236" height="50" rx="12" fill="${NC.node}" stroke="${NC.line}"/>
     <rect x="${cx - 108}" y="${y - 13}" width="4" height="26" rx="2" fill="${modelColor(a.model)}"/>
     <text x="${cx - 94}" y="${y - 2}" class="tt" font-size="16" fill="${NC.ink}">${esc(a.name)}</text>
-    <text x="${cx - 94}" y="${y + 14}" font-size="10.5" fill="${NC.mute}">${esc(a.model)} · ${esc(a.when?.days === "daily" ? "nightly" : "Fridays")} ${esc(a.when?.time || "")}</text>
+    <text x="${cx - 94}" y="${y + 14}" font-size="10.5" fill="${NC.mute}">${esc(a.model)} · ${a.paused ? "paused" : `${esc(a.when?.days === "daily" ? "nightly" : "Fridays")} ${esc(a.when?.time || "")}`}</text>
     ${right ? `<text x="${cx + 106}" y="${y + 4}" font-size="11" fill="${NC.mute}" text-anchor="end">${esc(right)}</text>` : ""}`);
   nodes += agentNode(rep, yR, beats.length ? `${beats.length} helpers` : "");
   nodes += agentNode(edi, yE, items.length ? `picks ${items.length}` : "");
@@ -1241,8 +1242,8 @@ function dialSVG(ctx) {
     const st = hm(a.when?.time);
     if ((a.when?.days || "daily") === "daily") {
       const dur = (a.id === "reporter" ? mins(desk?.meta) : a.id === "editor" ? mins(ed?.meta) : null) || DEF[a.id] || 60;
-      s += `<path d="${arc(st, st + dur, R)}" fill="none" stroke="var(--opus)" stroke-width="14" stroke-linecap="round"/>`;
-      s += label(st + dur / 2, a.name, clock(st));
+      s += `<path d="${arc(st, st + dur, R)}" fill="none" stroke="${a.paused ? "var(--dim)" : "var(--opus)"}" stroke-width="14" stroke-linecap="round"/>`;
+      s += label(st + dur / 2, a.name, a.paused ? "paused" : clock(st));
       const [x, y] = P(st + dur / 2, R); pts.push({x, y, t:`${a.name}: ${clock(st)}–${clock(st + dur)}`, s:`${a.model} · ${inDur(dur)}`});
     } else {
       const [x, y] = P(st, R);
@@ -1612,6 +1613,7 @@ addEventListener("pagehide", onHide);
 (async function init() {
   S.loadedAt = Date.now();
   applyTheme(LS.get("theme", ""));
+  S.team = await getJSON("team.json").catch(() => null);
   await route();
   Sig.add("open", {ed:S.ed?.date || null});
   markOpen();

@@ -232,6 +232,12 @@ git pull --rebase origin main && git -c push.negotiate=true push origin HEAD:mai
 The site is GitHub Pages on `main` (`.nojekyll`, files served as-is), so a push to
 main is live about a minute later at https://carlosmunozmagro.github.io/el-parte/
 
+## Pausing
+
+An agent in `team.json` with `"paused": true` has its scheduled task switched off. The app
+shows it as paused in Redacción and stops promising a new edition. Only Carlos pauses or
+resumes agents; the change to `team.json` and to the scheduled task happen together.
+
 ## Language in the app
 
 - News items follow the language of their main source (`lang`). Nothing is translated

@@ -2,38 +2,104 @@
   "tz": "Europe/Madrid",
   "agents": [
     {
-      "id": "reporter", "name": "Reporter", "model": "Opus",
-      "when": {"days": "daily", "time": "02:17"},
+      "id": "reporter",
+      "name": "Reporter",
+      "model": "Opus",
+      "when": {
+        "days": "daily",
+        "time": "02:17"
+      },
       "role": "Plans the night, splits the reading among its helpers, checks anything doubtful and leaves the best candidates on the desk.",
       "file": "agents/reporter.md",
       "helpers": [
-        {"id": "espana", "name": "Spain", "model": "Sonnet"},
-        {"id": "mercados", "name": "Markets", "model": "Sonnet"},
-        {"id": "ia", "name": "AI", "model": "Sonnet"},
-        {"id": "negocios", "name": "Business", "model": "Sonnet"},
-        {"id": "mundo", "name": "World", "model": "Sonnet"},
-        {"id": "actualidad", "name": "Current affairs", "model": "Sonnet"},
-        {"id": "ideas", "name": "Ideas desk", "model": "Opus", "file": "agents/ideas.md",
-         "role": "Pitches business ideas: mostly builds on the ones you like and, now and then, jumps to something completely different."}
-      ]
+        {
+          "id": "espana",
+          "name": "Spain",
+          "model": "Sonnet"
+        },
+        {
+          "id": "mercados",
+          "name": "Markets",
+          "model": "Sonnet"
+        },
+        {
+          "id": "ia",
+          "name": "AI",
+          "model": "Sonnet"
+        },
+        {
+          "id": "negocios",
+          "name": "Business",
+          "model": "Sonnet"
+        },
+        {
+          "id": "mundo",
+          "name": "World",
+          "model": "Sonnet"
+        },
+        {
+          "id": "actualidad",
+          "name": "Current affairs",
+          "model": "Sonnet"
+        },
+        {
+          "id": "ideas",
+          "name": "Ideas desk",
+          "model": "Opus",
+          "file": "agents/ideas.md",
+          "role": "Pitches business ideas: mostly builds on the ones you like and, now and then, jumps to something completely different."
+        }
+      ],
+      "paused": true
     },
     {
-      "id": "editor", "name": "Editor", "model": "Opus",
-      "when": {"days": "daily", "time": "04:43"},
+      "id": "editor",
+      "name": "Editor",
+      "model": "Opus",
+      "when": {
+        "days": "daily",
+        "time": "04:43"
+      },
       "role": "Learns from how you read, decides what deserves your time, writes the edition, keeps the ideas ledger and coaches the reporter and the ideas desk.",
-      "file": "agents/editor.md"
+      "file": "agents/editor.md",
+      "paused": true
     },
     {
-      "id": "architect", "name": "Architect", "model": "Opus",
-      "when": {"days": "fri", "time": "13:41"},
+      "id": "architect",
+      "name": "Architect",
+      "model": "Opus",
+      "when": {
+        "days": "fri",
+        "time": "13:41"
+      },
       "role": "Looks at the whole week and improves the app and how the team works together. Runs on Friday just before your weekly usage resets (17:00).",
       "file": "agents/architect.md"
     }
   ],
   "coaching": [
-    {"from": "you", "to": "architect", "file": "agents/architect.md", "how": "whenever you like"},
-    {"from": "architect", "to": "editor", "file": "agents/editor.md", "how": "every Friday"},
-    {"from": "editor", "to": "reporter", "file": "agents/reporter.md", "how": "every night"},
-    {"from": "editor", "to": "ideas", "file": "agents/ideas.md", "how": "every night"}
+    {
+      "from": "you",
+      "to": "architect",
+      "file": "agents/architect.md",
+      "how": "whenever you like"
+    },
+    {
+      "from": "architect",
+      "to": "editor",
+      "file": "agents/editor.md",
+      "how": "every Friday"
+    },
+    {
+      "from": "editor",
+      "to": "reporter",
+      "file": "agents/reporter.md",
+      "how": "every night"
+    },
+    {
+      "from": "editor",
+      "to": "ideas",
+      "file": "agents/ideas.md",
+      "how": "every night"
+    }
   ]
 }

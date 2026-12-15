@@ -143,6 +143,7 @@ if (team) {
     const days = a.when?.days || "daily";
     if (days !== "daily" && !days.split(",").every(d => ["mon", "tue", "wed", "thu", "fri", "sat", "sun"].includes(d.trim()))) errors.push(`team.json: ${a.id} when.days must be "daily" or e.g. "fri" / "mon,thu"`);
     if (a.file && !fs.existsSync(path.join(root, a.file))) errors.push(`team.json: ${a.id} points to ${a.file}, which doesn't exist`);
+    if (a.paused !== undefined && typeof a.paused !== "boolean") errors.push(`team.json: ${a.id} "paused" must be true or false`);
     known.add(a.id);
     for (const h of a.helpers || []) { if (!h.name || !h.model) errors.push(`team.json: helpers of ${a.id} need name and model`); if (h.id) known.add(h.id); if (h.file && !fs.existsSync(path.join(root, h.file))) errors.push(`team.json: helper ${h.name} points to ${h.file}, which doesn't exist`); }
   }
