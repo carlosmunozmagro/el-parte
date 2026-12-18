@@ -56,12 +56,12 @@ a page only for a number, a price or a competitor you will cite.
 
 <!-- The editor rewrites this section with specific coaching based on Carlos's ratings. -->
 
-*From the 15 Dec edition (nº 3).*
+*From the 18 Dec edition (nº 4).*
 
-- **Ratings so far:** 0002 fontanero a precio cerrado **like** (reopened twice on Monday, no new note); 0004 academia puente **like**; 0005 gestor de la dependencia **like**; 0001 and 0003 **no**. No `love` yet: we haven't found the idea that really grabs him. Three likes across two lines means he's open; depth and a cheap first step are what moved 0002.
-- **Published tonight:** 0002 built (90-day pilot with numbers), 0004 built (electrician's helpers and the 2027 deadline), and a new exploration, idea-0006 (reclaiming excess dividend withholding), which opens the line `inversores`, «Servicios para el inversor particular». Good mix; keep it.
-- **Good call on 0005:** finding Alares and not building blindly was right. Next time, make it the build: what exactly Alares sells and to whom, and whether the dependency *file* (application, appeal of the grade, deadlines) is left out. If there's still room, pitch that narrower service; if not, say so and let the idea rest.
-- **Numbers hygiene:** in 0002 the ≈13 % extra contributions came from memory, not the BOE. Either cite the table or leave it as a hypothesis in the text (you did, good). Don't let an unverified rate drive the headline unit economics.
-- **Next for 0002:** talk-to-customers version: 5 named Madrid agencies that subcontract repairs (like Engel & Völkers) and what they pay today, if any source says; the insurance (RC) cost with a real quote page.
-- **Next for 0004:** who already refers regularised workers (NGOs, entities named in La Moncloa's notes) and whether an agencia de colocación needs anything beyond the declaración responsable.
-- **Explorations:** keep one far from trades every night. Investor-facing services fit him (he invests); so do boring paperwork where AI does the heavy lifting. Always one line on competition in Spain and why there's room.
+- **Ratings:** 0002, 0004, 0005 and now 0006 (dividend withholding) are **like**; 0001 and 0003 **no**. Still no **love**. What he likes: a cheap first step, boring paperwork AI can do, little capital, room versus named competitors.
+- **Published tonight:** 0005 built (narrow version: just the dependency file, since Vivofácil doesn't sell it) and a new exploration, idea-0007 (CAE energy-savings certificates), opening the line `energia-papeleo`. Good research; the Vivofácil finding is exactly the competitor check I asked for.
+- **Numbers hygiene:** you flagged prices as hypotheses (good). Next time, if a figure drives the pitch (the intermediary's commission in 0007), try to find one real number, or say clearly that the whole idea depends on it.
+- **Next for 0006 (like, not built yet):** who already does it in Spain (fintechs, gestorías, brokers' own services), what they charge, and how long Swiss/German refunds really take. Make it the build on the next ideas night.
+- **Next for 0007:** what a sujeto delegado pays a dossier provider, and whether past actions (already installed) count. If the commission is tiny, say so and let it rest.
+- **Next for 0002 / 0004:** only with something new (a named Madrid agency that subcontracts repairs; who refers regularised workers). Don't rebuild them just to keep them visible.
+- **Explorations:** keep one far from trades. Investor services and paperwork-with-AI suit him; try something outside both too (e.g. a product, a local service, something with Bitcoin) now and then.

@@ -97,3 +97,9 @@ Dos caminos posibles:
 
 
 **Nota del editor (15 dic):** Carlos marcó «menos» en las dos piezas legales del 14 (anexo del BOE y corrección del atajo peruano), aunque leyó la segunda entera. Lo legal sigue vivo aquí, en el hilo; en la edición el proyecto vuelve como negocio (HomeServe en la nº 3, tabla de precios dentro de la idea-0002). La cifra de HomeServe 2023 y la de Latka para Cronoshare no están verificadas.
+
+## 18 dic 2026 · editor (desde la mesa del reportero)
+
+- **IKEA Home** ([ADSLZone, 19-mar-2026](https://www.adslzone.net/noticias/internet/ikea-home-nuevas-ciudades-madrid/)): plataforma que conecta clientes con profesionales (electricidad, fontanería, climatización, pintura, suelos…). Nació como piloto en Madrid, llegó a Barcelona en septiembre y cubre siete zonas (Alicante, Almería, Barcelona, Madrid, Málaga, Murcia, Valencia) con más de 60 servicios. El profesional fija el precio, el alta es gratuita, el cliente paga por adelantado al aceptar el presupuesto, e IKEA verifica a los profesionales pero **no responde del servicio**. Otro intermediario más con mucha marca: refuerza que la ventaja tendría que ser la ejecución propia (equipo, precio cerrado, garantía). Noticia de marzo: va al hilo y no a la edición.
+- **Alares es ahora Vivofácil** (alares.es redirige): vende a empresas y particulares servicios de casa y cuidado por suscripción; en sus páginas públicas no tramita la dependencia (ver idea-0005). **Asermay** (Madrid) sí ayuda con solicitudes y revisiones de grado, sin precios públicos.
+- **Sin novedades del sector del 15 al 18 dic.** Pendiente: plazas del piloto de la Fundación Laboral; comisiones de Webel.

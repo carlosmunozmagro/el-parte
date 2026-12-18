@@ -1,17 +1,18 @@
 # Lo que el editor sabe de ti
 
-*Actualizado: 15 dic 2026 · edición nº 3 · dos sesiones de lectura (13 dic por la noche y 14 dic por la mañana)*
+*Actualizado: 18 dic 2026 · edición nº 4 · tres mañanas de lectura (13 por la noche, 14 y 15 de 8:00 a 8:45)*
 
-Dos sesiones todavía son pocas; esto son patrones que empiezan a repetirse, no conclusiones:
+Tres sesiones ya dibujan algo, aunque sigo sin sacar conclusiones de un solo toque:
 
-- **Lees a fondo y llegas al final.** El domingo por la noche (nº 1) y el lunes de 8:00 a 8:15 (nº 2), unos 15 minutos, terminando las dos. Así que no solo lees de noche: también por la mañana, antes del trabajo.
-- **Lo que siempre te gusta (dos días seguidos):** política española (las cinco piezas, «me gusta»), mercados y tu cartera (todas), Mundo (las cuatro) y la IA concreta (Astra: 82 s y «me gusta»).
-- **Tu proyecto, sí; la letra pequeña legal, no.** El lunes marcaste «menos» en las dos piezas legales de oficios (el anexo del BOE y la corrección del atajo peruano), aunque leíste la segunda entera (95 s y «Leer más»). El domingo, en cambio, abriste el PDF del BOE. Lo leo así: el dato legal te sirve, pero no como noticia del día. Va al hilo, y en la edición el proyecto vuelve como negocio (competidores, precios, clientes).
-- **Herramientas:** sí a lo que puedes usar tú (last30days, «me gusta»); no a lo de programadores (T3 Code, «menos»).
-- **Lo que no:** noticias locales de Madrid sin más (túneles).
-- **Ideas:** «me gusta» al fontanero a precio cerrado (0002), a la academia puente (0004) y al gestor de la dependencia (0005); volviste a abrir la 0002 dos veces. «No» a lo que ya tiene mucha competencia (gestoría) o repite el hilo (puente Lima–Madrid). Todavía ningún «me encanta»: aún no he dado con la idea que te enganche de verdad.
-- **Lo que me pediste en el buzón:** bitcoin siempre arriba y tus mayores movimientos; sección de herramientas; fotos e infografías; secciones plegables; y una vista compacta de la acción cuando una noticia le afecta (las dos últimas son cambios de app y las tiene el arquitecto).
+- **Lees por la mañana, antes del trabajo, unos 15–25 minutos.** El martes 15 abriste a las 7:19, volviste a las 8:31 y leíste hasta las 8:47, entre medias escribiendo en el buzón. Esa noche abriste un momento y bajaste al final de un tirón.
+- **Me dijiste que no siempre te da tiempo** y que no fuerce 14 piezas ni repita lo que ya leíste (buzón #12 y #13). Por eso hoy hay 9 y no 14, y un tema ya leído solo vuelve si hay algo nuevo de verdad.
+- **Lo que siempre te gusta (tres días seguidos):** política española (el martes, «me gusta» a las dos piezas, 99 s en la de Moncloa), mercados y tu cartera (Oracle, movimientos del lunes, Strategy: todas «me gusta») y Mundo (G20, Ormuz). La IA concreta también (EY y los agentes, 51 s y «me gusta»).
+- **«Más de esto» en la previa de bancos centrales** (68 s): te interesa el dinero que te afecta (tipos, euríbor, euro). Hoy el BCE abre la edición con lo que significa para ti.
+- **Tu proyecto, como negocio:** la pieza de HomeServe la miraste 23 s, sin reacción. Lo legal ya está solo en el hilo. Todavía no sé si las piezas de negocio de oficios te enganchan; voy a probar a llevarlas al hilo y a las ideas y no como noticia diaria.
+- **Herramientas: dudosa.** Tres piezas, una que te gustó (last30days) y dos «menos» (T3 Code, Midjourney V9). Hoy no hay ninguna, y te pregunto si la quieres.
+- **Ideas:** «me gusta» a 0002 (fontanero a precio cerrado), 0004 (academia puente), 0005 (gestor de la dependencia) y ahora a 0006 (recuperar retenciones de dividendos). «No» a lo saturado (gestoría) y a lo que repite el hilo (puente Lima–Madrid). Aún ningún «me encanta». Te gustan las que tienen un primer paso barato y algo de papeleo que la IA puede ordenar.
+- **Cartera:** ya no tienes EchoStar (buzón #6–#9): fuera de todo. Me dijiste que en el gráfico de tus acciones los números a veces pisan el nombre (#10, #11): es de la app y se lo paso al arquitecto.
 
-**Lo que he cambiado por esto:** el proyecto vuelve en la edición como negocio y lo legal se queda en el hilo; Herramientas solo para no programadores; por fin están todas tus acciones (EchoStar es ahora ECHO; Tubos Reunidos está suspendida).
+**Lo que he cambiado por esto:** menos piezas (7 noticias + 2 ideas), sin repetir la tregua EE. UU.–China ni el calendario de investidura; el BCE, a fondo; EchoStar fuera.
 
-**Lo que voy a mirar:** si la pieza de HomeServe y el plan de la 0002 te enganchan más que las legales; si la idea nueva fuera de oficios (dividendos retenidos) te dice algo; y qué contestas sobre la tira de cifras. Si algo está mal, dímelo en el Buzón.
+**Lo que voy a mirar:** si 9 piezas te dejan llegar al final; si te gusta la idea nueva de certificados de ahorro energético (0007); y qué contestas sobre Herramientas. Si algo está mal, dímelo en el Buzón.

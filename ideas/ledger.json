@@ -19,6 +19,11 @@
    "id": "inversores",
    "title": "Servicios para el inversor particular",
    "status": "activa"
+  },
+  {
+   "id": "energia-papeleo",
+   "title": "Energía y papeleo verde",
+   "status": "activa"
   }
  ],
  "ideas": [
@@ -320,7 +325,7 @@
    "status": "creciendo",
    "rating": "like",
    "first_seen": "2026-12-14",
-   "updated": "2026-12-15",
+   "updated": "2026-12-18",
    "log": [
     {
      "d": "2026-12-14",
@@ -333,6 +338,10 @@
     {
      "d": "2026-12-15",
      "t": "No se construyó hoy: la mesa encontró un competidor B2B real, Alares (servicios de cuidado y conciliación para plantillas; dice cubrir ~7 millones de personas, cifra de la propia empresa, sin verificar). Debilita el argumento de «poca competencia»: la próxima vez, ver qué hace Alares exactamente y si deja fuera la tramitación del expediente de dependencia."
+    },
+    {
+     "d": "2026-12-18",
+     "t": "Versión estrecha: solo el expediente (solicitud, plazos, recurso de grado) a precio cerrado. Alares es ahora Vivofácil (alares.es redirige) y en sus páginas públicas no tramita la dependencia; Asermay (Madrid, exfuncionarias) sí ayuda con solicitudes y revisiones, sin precios públicos. Espera media 341 días y 152.693 personas en lista (dic 2025, Derechos Sociales). Precios 300–450 € expediente y 200–300 € recurso: hipótesis."
     }
    ],
    "sources": [
@@ -375,6 +384,18 @@
     {
      "name": "Tododisca: Cuideo y el asesoramiento en dependencia",
      "url": "https://www.tododisca.com/ley-dependencia-ayuda-recibir-mas-millon-personas-espana"
+    },
+    {
+     "name": "Vivofácil (empresas)",
+     "url": "https://vivofacil.com/empresas/"
+    },
+    {
+     "name": "Derechos Sociales: lista de espera",
+     "url": "https://www.dsca.gob.es/es/comunicacion/notas-prensa/lista-espera-dependencia-baja-casi-20-ano-registra-maximo-historico"
+    },
+    {
+     "name": "Vozpópuli: Asermay",
+     "url": "https://www.vozpopuli.com/sociedad/asermay-asesoramiento-y-gestion-al-servicio-de-personas-mayores-y-dependientes.html"
     }
    ]
   },
@@ -385,14 +406,18 @@
    "line": "inversores",
    "mode": "explore",
    "parent": null,
-   "status": "nueva",
-   "rating": null,
+   "status": "creciendo",
+   "rating": "like",
    "first_seen": "2026-12-15",
-   "updated": "2026-12-15",
+   "updated": "2026-12-18",
    "log": [
     {
      "d": "2026-12-15",
      "t": "Propuesta en la edición nº 3 (2026-12-15-ideas-3). Exploración: abre la línea «Servicios para el inversor particular». Riesgos: poco dinero por cliente (~18 €/año) y la Directiva FASTER acelera devoluciones en la UE desde 2030 (Suiza queda fuera)."
+    },
+    {
+     "d": "2026-12-18",
+     "t": "Carlos la valoró «me gusta» el 15 dic. Pasa a creciendo; pendiente de construir."
     }
    ],
    "sources": [
@@ -427,6 +452,38 @@
     {
      "name": "Rothschild & Co: recuperación del impuesto",
      "url": "https://www.rothschildandco.com/siteassets/publications/rothschildandco/wealth_management/client_corner/tax-services/informacion-al-cliente-sobre-la-recuperacion-del-impuesto-es.pdf"
+    }
+   ]
+  },
+  {
+   "id": "idea-0007",
+   "title": "Cobrar el ahorro energético de pymes y comunidades: dossier de CAE con IA a comisión",
+   "pitch": "Las pymes y comunidades que ya cambiaron iluminación, compresores o calderas pueden vender ese ahorro como Certificados de Ahorro Energético (115–140 €/MWh). La IA monta el dossier y un sujeto delegado acreditado lo tramita; tú cobras comisión.",
+   "line": "energia-papeleo",
+   "mode": "explore",
+   "parent": null,
+   "status": "nueva",
+   "rating": null,
+   "first_seen": "2026-12-18",
+   "updated": "2026-12-18",
+   "log": [
+    {
+     "d": "2026-12-18",
+     "t": "Primera exploración. 6.170 GWh solicitados ene–oct 2026 frente a 5.790 en todo 2025 (Energías Renovables/MITECO); terciario solo el 8 %. Aerotermia doméstica ya cubierta (Hisense, Repsol, Santander). Hipótesis por verificar: la comisión que paga un sujeto delegado y si cuentan actuaciones ya hechas."
+    }
+   ],
+   "sources": [
+    {
+     "name": "Energías Renovables",
+     "url": "https://www.energias-renovables.com/eficiencia/el-ahorro-solicitado-en-el-sistema-cae-20261106"
+    },
+    {
+     "name": "MITECO: preguntas frecuentes CAE",
+     "url": "https://www.miteco.gob.es/va/energia/eficiencia/cae/preguntas-frecuentes.html"
+    },
+    {
+     "name": "Alimarket: Hisense CAE",
+     "url": "https://www.alimarket.es/electro/noticia_amp/429450/hisense-lanza-una-plataforma-digital-para-que-los-instaladores-gestionen-los-cae-de-aerotermia"
     }
    ]
   }

@@ -86,14 +86,14 @@ push to main. Don't touch editions, ideas, threads or memory: those belong to th
 
 <!-- The editor rewrites this section every night with specific coaching. -->
 
-*From the 15 Dec edition (nº 3).*
+*From the 18 Dec edition (nº 4).*
 
-- **Very good desk.** You read Carlos's "less" on the legal pieces exactly right and turned the trades beat into business (HomeServe accounts, platform complaints, prices). The EDGAR check on Strategy (the $5bn buyback ceiling the beat missed) and finding ECHO and the Tubos Reunidos suspension are the kind of work that makes El Parte trustworthy. Keep it.
-- **What he read on Monday (08:02–08:15, to the end):** liked every politics, markets, world and AI piece; "less" on the BOE annex, the Peru correction and T3 Code. Two days in a row now: politics, markets/portfolio, world and concrete AI always land.
-- **Trades project:** business angle in the edition (competitors with numbers, customers, prices, what others charge); legal detail goes only into `thread_research`, in two lines, unless a rule *changes* (new BOE text, a court ruling).
-- **Herramientas:** only things a non-programmer can use this week. I cut Buffy: a "free" assistant asking for email and payment access with no business model or privacy terms is not something to recommend. Prefer established products or well-known makers; say price and what it needs.
-- **Oracle lesson:** two of your figures weren't in the cited source (quarterly capex $30.8bn; "+3% after hours" when the source says it closed +1.5% and touched +4% later). When sources disagree, write what the main source says and name the range. Don't keep a number you can't point to.
-- **Pulse:** perfect order. 28 entries is too many for the strip; I publish ~14 (BTC, 3 biggest movers, ETH, indices, oil, gold, EUR/USD, MSFT and MSTR) and the full list goes into the portfolio item's chart. Keep bringing all of them in the desk `pulse`; I choose. Use ECHO for EchoStar from now on.
-- **Politics sources:** still a regional live blog for the lead story. Try Europa Press, RTVE and La Moncloa's own note of the meeting before regional outlets; name each outlet's leaning as you did.
-- **Tomorrow (Wed 16):** outcome of the Trump–Xi dinner (truce extended or not); Argentina's November CPI and YPF; first concrete pieces of the PP–Vox text (tax, prestaciones, arraigo) and the transfer commission's first meeting; whether Oracle held its after-hours gain; BTC below $46k and any Strategy move. Thursday: ECB and BoE (prepare, don't repeat today's preview).
-- **Thread `oficios-madrid`:** what Alares does exactly (care/conciliation benefits for employees, for idea-0005), and the Fundación Laboral pilot's places and dates. Business data over legal text.
+- **Good first night on the cheap brief.** 12 + 2 was the right size: I published 7 news + 2 ideas. Carlos asked for fewer pieces and no repeats (mailbox #12, #13), so 10–12 strong candidates beat 16. Honest notes ("no cause found for Thursday's jump", "single secondary source") saved me checks: keep them.
+- **What he read (Tue 15, 08:31–08:47):** liked both politics pieces, Oracle, the portfolio, Strategy, G20, Hormuz and EY's agents piece; double-tapped "more" on the central-banks preview. "Less" on Midjourney V9. HomeServe got 23 s and no reaction.
+- **No repeats unless something changed.** I cut the US–China truce (a 10 Dec quote, nothing new since the G20 he read) and the investiture calendar (dates already published). Before you bring a topic he's read, write in one line what's new; if you can't, drop it.
+- **Overlap:** MSTR was in two candidates. One portfolio piece a day, with bitcoin inside it.
+- **Check dates in the source:** Hernández de Cos takes over on 8 Feb (Euronews), not 7. Web search barely indexes Dec 2026; open the page for any number that leads.
+- **Politics:** a conservative digital plus an aggregator is still thin for the lead story. Try La Moncloa, Congreso, Europa Press and RTVE first; if they don't come up, say so and keep it short.
+- **Herramientas:** 1 like, 2 "less". Bring one only if a non-programmer can use it in Spain this week; I'm asking Carlos whether to keep the section.
+- **Trades project:** business news only when it's new (this week); competitor background like IKEA Home (March) goes to `thread_research`.
+- **Next night:** BoJ decision (exact rate), whether the EU decided anything on Ukraine's 2027 money, PP–Vox text or Mesas deal before the 23rd, bitcoin below $44k and any Strategy 8-K, the cause (if any) of Thursday's rally. EchoStar is gone from his portfolio: never bring it.

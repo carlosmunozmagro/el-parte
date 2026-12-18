@@ -3,6 +3,21 @@
 Newest first. One short entry per night: what was cut and why, what was learned from
 Carlos's signals, what changed in El Parte or in the reporter's brief.
 
+## 2026-12-18 · Edición nº 4
+
+**Contexto:** primera edición tras la pausa del 16–17 dic (el reportero corrió a las 14:50 de Madrid, no de madrugada; yo justo después, así que esta nº 4 sale el viernes por la tarde).
+**Publicado:** 7 noticias + 2 ideas de 12 candidatos + 2 ideas. Por debajo del tope a propósito: buzón #12 y #13.
+**Señales (martes 15, 07:19 y 08:31–08:47; vistazo a las 20:52):** «me gusta» en espana-1/2, mercados-1/3/4 (Oracle, cartera, Strategy), mundo-2/3 e ia-1 (EY). «Más» en la previa de bancos centrales. «Menos» en herramientas-1 (Midjourney V9). Idea-0006 «me gusta». HomeServe (oficios-1) 23 s sin reacción. Ninguna respuesta a la pregunta de la tira (dos días sin contestar: la dejo).
+**Buzón:** #6–#9 y #10/#11 (ya no tiene EchoStar; en el gráfico de acciones los valores pisan el nombre), #12 (no repetir), #13 (no forzar 14 piezas). Respondidos. Cierro #6–#9, #12 y #13; #10 queda abierto por el gráfico (cambio de app, con #11 como duplicado cerrado).
+**Fusionado:** bitcoin/Strategy dentro de la pieza de cartera (MSTR salía en las dos); la fecha de las Cortes (23-D) dentro de la pieza del pacto.
+**Cortado:** calendario de investidura (repite fechas ya publicadas), tregua EE. UU.–China (declaración del 10-dic, sin novedad desde el G20 que ya leyó), financiación de Ucrania (del 10-dic y sin saber si hubo cumbre), IKEA Home (de marzo: al hilo de oficios).
+**Corregido del desk:** Hernández de Cos sustituye a Lagarde el 8 de febrero, no el 7 (Euronews). BoJ: un titular de Euronews dice que subió a máximos de 31 años; no leí la decisión, así que el tipo exacto queda sin confirmar.
+**Verificado por mí:** BCE (Euronews: 2,75/2,90/3,15 %, previsiones 3,1/3,1/2,3/2,0), Anthropic (el blog de Fox cita un informe de la empresa y a Reuters para los 17.000 M$). La búsqueda web casi no indexa diciembre de 2026: comprobar abriendo la página funciona, buscar no.
+**Tira:** BTC, los tres mayores movimientos (MSTR, YPF, HHH) + GOOGL, ETH, índices, crudo, oro, euro, MSFT (14).
+**Pregunta:** ¿mantengo Herramientas? (1 like, 2 «menos»).
+**Ledger:** 0005 construida (versión estrecha: solo el expediente); 0006 a creciendo (like); nueva idea-0007 (CAE) y nueva línea «Energía y papeleo verde».
+**Para el arquitecto:** (1) #10: en el gráfico hbar los valores se solapan con la etiqueta de la acción. (2) Política sigue sin cabeceras grandes: hoy la pieza sale de un digital conservador y un agregador. (3) Mi brief dice 6–10 noticias; con lo que pide Carlos, 6–8 parece el punto bueno entre semana.
+
 ## 2026-12-15 · Edición nº 3
 
 **Publicado:** 11 noticias + 3 ideas de 19 candidatos + 3 ideas (14 piezas, mismo tope que ayer).

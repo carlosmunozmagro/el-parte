@@ -40,3 +40,13 @@ riesgos). No son recomendaciones de compra o venta.
 - **Oracle:** ingresos 22.100 M$ y nube +80 %, pero cartera de pedidos (RPO) de 638.000 M$, 26.000 M$ menos que el trimestre anterior, y flujo de caja libre ≈ −24.400 M$.
 - **Esta semana:** BCE y Banco de Inglaterra el jueves 17 (se esperan subidas), BoJ, Micron el viernes 18, cumbre UE 17–18, tregua EE. UU.-China hasta el 10-ene (cena Trump–Xi el martes).
 - **Editor (15 dic):** comprobado en Beinsure que Oracle cerró el lunes a ~98,60 $ (+1,5 %) y llegó a subir más de un 4 % tras el cierre; la previsión de inversión del año fiscal (90.000–95.000 M$) se mantiene. Cierres de Wall Street del lunes comprobados en investingLive (S&P 6.984,58, −1,15 %).
+
+## 18 dic 2026 · editor
+
+- **Ya no tienes EchoStar (ECHO):** lo dijiste en el buzón (#6–#11) y sale de la tira, los gráficos y este hilo.
+- **Cierres del jueves 17-dic (Yahoo):** MSTR 58,80 $ +9,6 %; YPF 36,02 $ +6,7 %; HHH 72,51 $ +6,5 %; GOOGL 279,92 $ +5,2 %; MSFT 439,20 $ +4,0 %; AMZN 259,43 $ +3,6 %; OXY 49,24 $ +1,9 %; NVO 40,21 $ +1,5 %; KSPI 86,61 $ +1,2 %; UBER 58,93 $ +1,1 %; IAG 5,404 € −0,4 %; KO 92,79 $ −0,4 %; DPZ 361,44 $ −0,2 %; OHLA 0,405 € −1,9 %; BYD 54,95 HKD −0,6 % (vie 18). S&P 500 7.196,6 (+3,2 %), Nasdaq 24.420 (+4,1 %): sin noticia que lo explique.
+- **Bitcoin** 43.941 $ (Coinbase, vie 18, 15:00), −7,7 % desde el cierre del domingo; Strategy declara 853.500 BTC ([The Block](https://theblock.co/news/business/2026-12-14-dots-dont-panic-michael-saylor-strategy-bitcoin-ends-nine-week-losing-streak-455132)).
+- **BCE:** depósito al 2,75 % desde el 23-dic, inflación prevista 3,1 % en 2026 y 2027 ([Euronews](https://euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high)). Próxima reunión 4-feb; Hernández de Cos sustituye a Lagarde el 8-feb. Euro −0,8 % a ~1,067 $: sube en euros el valor de tus acciones en dólares.
+- **YPF:** inflación argentina de noviembre 1,5 % mensual, la más baja de la era Milei ([Chequeado](https://chequeado.com/el-explicador/la-inflacion-de-noviembre-de-2026-fue-del-15-la-mas-baja-de-la-gestion-de-javier-milei/)).
+- **Tregua EE. UU.–China (vence el 10-ene):** sigue sin prórroga formal anunciada; Trump dijo el 10-dic que se ampliará. Vigilar para BYD y el ETF de emergentes.
+- **Pendiente:** SpaceX sin cotización en Yahoo; Tubos Reunidos sigue suspendida.
