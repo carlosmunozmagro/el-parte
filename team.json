@@ -9,7 +9,7 @@
         "days": "daily",
         "time": "02:17"
       },
-      "role": "Plans the night, splits the reading among its helpers, checks anything doubtful and leaves the best candidates on the desk.",
+      "role": "Plans the night, splits the reading among four helpers on a tight page budget, checks anything doubtful and leaves about 15 candidates on the desk.",
       "file": "agents/reporter.md",
       "helpers": [
         {
@@ -23,23 +23,13 @@
           "model": "Sonnet"
         },
         {
-          "id": "ia",
-          "name": "AI",
-          "model": "Sonnet"
-        },
-        {
-          "id": "negocios",
-          "name": "Business",
-          "model": "Sonnet"
-        },
-        {
           "id": "mundo",
           "name": "World",
           "model": "Sonnet"
         },
         {
-          "id": "actualidad",
-          "name": "Current affairs",
+          "id": "ia-negocios",
+          "name": "AI & business",
           "model": "Sonnet"
         },
         {
@@ -47,7 +37,7 @@
           "name": "Ideas desk",
           "model": "Opus",
           "file": "agents/ideas.md",
-          "role": "Pitches business ideas: mostly builds on the ones you like and, now and then, jumps to something completely different."
+          "role": "Pitches business ideas on Mon, Wed, Fri and Sun: one that builds on what you like and one completely different."
         }
       ],
       "paused": true

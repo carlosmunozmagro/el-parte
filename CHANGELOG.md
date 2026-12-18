@@ -2,6 +2,13 @@
 
 
 
+## 18 Dec 2026 · A cheaper newsroom, and a new address
+
+- **El Parte has a new address: https://magrocm.github.io/el-parte/** The repository moved to `magrocm/el-parte` and the old link no longer works. Add the new one to your home screen again. The app now sends your reactions and Buzón messages to the new repository.
+- **The reporter will read less and waste less.** Four helpers instead of six, a page budget for each, fewer and tighter candidates (about 15 instead of 20+), because the editor only publishes about 11. Expected: around 40% cheaper per night.
+- **Ideas four nights a week** (Monday, Wednesday, Friday, Sunday), two each time: one building on what you like, one somewhere new.
+- **Still paused.** The plan for schedules and models ("Plan para gastar menos") is in `reviews/2026-12-18-propuesta.md`. Nothing restarts until you decide.
+
 ## 15 Dec 2026 · Paused to save credits
 
 - **The nightly Reporter and Editor are paused** because El Parte was using more of Carlos's weekly credits than he wants. There are no new editions for now. The last one stays on Hoy.

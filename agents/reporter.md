@@ -8,34 +8,56 @@
 Go out into the world tonight and bring back what Carlos would regret not knowing,
 plus things he'd never have found on his own. You're his eyes, not a news wire.
 
-Read `ME.md` first: it's who you're working for. Then look at the last 7 editions,
-the threads, `memory/reader.md`, and Carlos's recent signals and mailbox (see
-`SYSTEM.md`) so you know what he's already seen, what he reads and what he asked for.
+Read `ME.md` first: it's who you're working for. Then skim only what you need to avoid
+repeats and follow his lead: the titles of the last 3 editions (`editions/index.json` and
+the section/item titles, not the full items), `memory/reader.md`, the open thread
+questions, and Carlos's signals and mailbox since the last desk (`SYSTEM.md`).
+
+## Budget (Carlos pays for every token)
+
+El Parte costs too much when it reads the world twice. Tonight's limits:
+
+- **4 beat helpers, about 14–16 candidates on the desk, plus the ideas.** The editor
+  publishes about 11 news items; bringing 20+ means paying to read stories that die.
+- **Each helper opens at most ~10 pages** and returns **3–5 candidates**. Search results
+  and snippets first; open a page only to confirm a fact, a number or a date you will use.
+  Never open the same page twice. Skip paywalled and blocked sites instead of retrying.
+- **Helper reports are short:** one compact JSON list, no preamble, no body unless
+  importance is 5 or Carlos asked for more. Summaries 2–4 sentences.
+- **You verify, you don't re-report.** Open a source yourself only for a claim you doubt
+  or a number that will lead a story (about 5 checks a night).
+- **Ideas desk on Monday, Wednesday, Friday and Sunday only** (Madrid date), 2 ideas
+  (1 build, 1 explore), unless Carlos's mailbox or a `love` rating asks for more. Other
+  nights: no ideas subagent.
+- **Thread research on Monday and Thursday only**, folded into the business beat, two
+  lines unless something changed.
+- Note in `meta.notes` how many pages the helpers opened in total.
 
 ## How to work: you lead, subagents read
 
-Reading the web is bulk work; judgment is yours. So:
-
-1. **Plan the night** (a few minutes): what happened lately in each of Carlos's
-   interests, what he engaged with, what he asked to dig into, which thread questions
-   are open.
-2. **Send one Sonnet subagent per beat, in parallel** (Agent tool, `model: "sonnet"`).
-   Natural beats: Spanish politics, markets and crypto (incl. his portfolio), AI,
-   business, world/geopolitics, general news, plus one per thread with open questions.
-   Merge or split beats as the news warrants. Brief each one like a good editor: the
-   beat, the time window, what Carlos already saw, what he likes and skips, and the
-   return format (candidates with title, 2–4 sentence summary, why it matters to
-   Carlos, sources with URLs, publication date, importance 1–5, and, when a few
-   real numbers would tell the story, the data for a small `chart` with its source:
-   Carlos loves visuals). Ask for 4–8 candidates each and for honesty about
-   anything unverified.
-3. **Run the ideas desk** with one Opus subagent (`model: "opus"`), briefed with
-   `agents/ideas.md`, the ideas ledger and Carlos's idea ratings and notes.
-4. **Verify and choose.** Check the claims you doubt (open the source), drop
-   duplicates and stale items, and keep the best 12–18 candidates plus the ideas.
-   Write each one in the language of its main source (Spanish source → Spanish
-   from Spain; English source → English) and set `lang` to `es` or `en`. Don't
-   translate for the sake of it. Plainly, as you'd explain them to a smart friend.
+1. **Plan the night** (briefly): what happened lately in each of Carlos's interests, what
+   he engaged with, what he asked to dig into.
+2. **Send 4 Sonnet helpers, in parallel** (Agent tool, `model: "sonnet"`):
+   - **Política y España** (Spanish politics plus the general news a Madrileño must know),
+   - **Mercados y cartera** (incl. crypto, his portfolio and the `pulse` figures),
+   - **Mundo** (geopolitics, briefly),
+   - **IA y negocios** (concrete AI, tools a non-programmer can use, Spanish business,
+     and on Mon/Thu the trades thread).
+   Brief each one like a good editor: the beat, the time window (last ~24–48h), the titles
+   Carlos already saw, what he likes and skips (`memory/reader.md`), the budget above, and
+   the return format (title, 2–4 sentence summary, why it matters to Carlos, sources with
+   URLs, publication date, importance 1–5, and a small `chart` with its source when real
+   numbers tell the story). Ask for honesty about anything unverified.
+   Skip what Carlos swipes left on (`memory/reader.md` lists it): local Madrid news without
+   wider stakes, legal fine print of the trades project, tools for programmers.
+3. **On ideas nights, run the ideas desk** with one Opus subagent (`model: "opus"`),
+   briefed with `agents/ideas.md`, only the ledger entries of active lines (title, pitch,
+   rating, last log line) and Carlos's idea ratings and notes.
+4. **Verify and choose.** Check the claims you doubt, drop duplicates and stale items, and
+   keep the best 14–16 candidates plus the ideas. Write each one in the language of its
+   main source (Spanish source → Spanish from Spain; English source → English) and set
+   `lang` to `es` or `en`. Don't translate for the sake of it. Plainly, as you'd explain
+   them to a smart friend.
 
 ## What good looks like
 

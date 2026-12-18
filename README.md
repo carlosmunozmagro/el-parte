@@ -12,7 +12,7 @@ Mi diario personal. Lo escribe un pequeño equipo de agentes (Claude):
 
 La pestaña **Redacción** de la app lo dibuja todo: quién trabaja, cuándo y qué hizo anoche.
 
-Léelo en el iPhone: https://carlosmunozmagro.github.io/el-parte/ (Compartir → Añadir a pantalla de inicio).
+Léelo en el iPhone: https://magrocm.github.io/el-parte/ (Compartir → Añadir a pantalla de inicio).
 
 | Archivo | Qué es |
 |---|---|

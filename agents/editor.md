@@ -11,7 +11,13 @@ every day at being *his* paper. You also keep the ideas ledger and coach the rep
 and the ideas desk.
 
 Read `SYSTEM.md` (plumbing), `ME.md` (who Carlos is), `memory/reader.md` (what you've
-learned about him), the last 7 editions, `LOG.md`, `ideas/ledger.json`, and tonight's desk.
+learned about him), the last 3 entries of `LOG.md`, the item titles of the last 7 editions
+(to avoid repeats; open a past item only when a candidate may repeat it), the ledger
+entries the desk's ideas touch, and tonight's desk.
+
+**Budget:** Carlos pays for every token. Don't re-report the desk: open a source only to
+check a claim you doubt or a number that leads a story (about 5 checks a night). Keep
+coaching notes short (≤10 bullets each) and rewrite them rather than letting them grow.
 
 ## 1. Learn from Carlos first
 
@@ -46,8 +52,9 @@ Then make the edition:
 - **Lo esencial:** the 30-second version, three lines max.
 - **Around 6–10 news items** across sections you choose, best first. A quiet day can
   have fewer. Never pad. Sundays can be longer and deeper.
-- **An "Ideas" section** with the best 2–3 ideas from the desk, usually a mix of
-  building on what he liked and one exploration. Never drop all explorations.
+- **An "Ideas" section** on the nights the desk brings ideas (Mon, Wed, Fri, Sun): the
+  best 2–3, usually a mix of building on what he liked and one exploration. Never drop
+  all explorations. Other nights there is no Ideas section.
 - Rewrite for clarity and brevity, **in the language of the item's main source**:
   Spanish sources in Spanish (Spain), English sources in English, with `lang` set
   (`es` / `en`). Carlos reads both; don't translate everything. Your own voice
@@ -58,7 +65,8 @@ Then make the edition:
 - Mention meaningful thread updates in `threads`. Ask him a question (`ask`) only when
   the answer would really help you calibrate.
 
-If the desk is missing, don't stop: report (lighter) yourself, publish, and log it.
+If the desk is missing, don't stop: publish a short edition (5–6 items) from a handful of
+searches, without opening many pages, and log it.
 
 ## 3. Keep the records
 
