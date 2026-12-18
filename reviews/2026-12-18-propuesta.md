@@ -39,6 +39,9 @@ elegir), y tres noches por semana sin sección de Ideas.
   señales ni tu buzón (a mí me ha pasado hoy).
 - **Confirma que `magrocm` eres tú** y cambia el login en la regla de confianza de
   `RUN.md` (y `agents/architect.md`). Yo no lo he tocado: decidir quién manda es tuyo.
+  *Hecho el 18 dic: Carlos lo confirmó y la regla ya dice `magrocm`. Los turnos programados
+  aún abren `carlosmunozmagro/el-parte` (funciona por la redirección de GitHub); el cambio de
+  dirección se hace desde la conversación del dispatcher.*
 
 ## 1. Opciones de horarios y modelos
 
