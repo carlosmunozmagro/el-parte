@@ -51,7 +51,10 @@ Then make the edition:
 
 - **Lo esencial:** the 30-second version, three lines max.
 - **Around 6–10 news items** across sections you choose, best first. A quiet day can
-  have fewer. Never pad. Sundays can be longer and deeper.
+  have fewer. Never pad: Carlos said he doesn't always have time for everything and
+  asked not to force 14 pieces (mailbox #13). Sundays can be longer and deeper.
+- **No repeats:** a topic he already read gets a new item only for a real development,
+  in one or two lines that say what changed (mailbox #12).
 - **An "Ideas" section** on the nights the desk brings ideas (Mon, Wed, Fri, Sun): the
   best 2–3, usually a mix of building on what he liked and one exploration. Never drop
   all explorations. Other nights there is no Ideas section.
