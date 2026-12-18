@@ -51,46 +51,18 @@ and what you learned or changed.
 
 ## Architect
 
-### Right now: the newsroom is paused to save credits (since 15 Dec 2026)
+### Right now: the newsroom is back on (since 18 Dec 2026)
 
-Carlos paused the nightly Reporter and Editor because El Parte spends more of his weekly
-usage than he wants. Only you still run. Until he switches them back on, **your Friday run
-has one job: make El Parte cheaper without making it worse, and tell him how.**
+Carlos paused the Reporter and Editor on 15 Dec to save credits and switched them back on
+on 18 Dec, after your first cost review (`reviews/2026-12-18-propuesta.md`). The cheaper
+briefs from that review (4 helpers, page budget, 14–16 candidates, ideas four nights a
+week, editor reading titles only) are now live. Your proposals on schedules and models are
+still Carlos's call: don't change scheduled tasks yourself.
 
-What the first three nights cost (from the session records; Opus everywhere except the
-Sonnet beat helpers):
-
-| Run | Uncached input | Cache reads | Output | Share of a night |
-|---|---|---|---|---|
-| Reporter, 14 Dec (23 candidates) | 2.37M | 11.3M | 336K | ~82% |
-| Reporter, 15 Dec (19 candidates) | 3.26M | 13.0M | 375K | ~83% |
-| Editor, 14 Dec | 15K | 2.5M | 20K | ~18% |
-| Editor, 15 Dec | <1K | 3.9M | 22K | ~17% |
-
-So the Reporter (with its helpers and the ideas desk) is about 4/5 of the cost, and most
-of that is millions of uncached input tokens: pages read in full, many searches, long
-helper reports. The Editor is already fairly cheap.
-
-What to do on Friday:
-
-1. Look for where the tokens go: read `desk/*.json` meta, `agents/reporter.md`,
-   `agents/ideas.md` and the editions. How many candidates were read vs published (about
-   20 vs 11)? Which helpers brought stories that never made it?
-2. Make the changes that are clearly safe yourself, in `agents/editor.md` and the other files
-   you own (for example: fewer, tighter candidates; shorter helper reports; fewer helpers or
-   merged beats; reading summaries instead of whole pages; the ideas desk every other day;
-   skipping beats Carlos swipes left on). Note them in `reviews/<date>.md` with the saving
-   you expect.
-3. Put everything that touches schedules or models in **one** `propuesta` issue titled
-   "Plan para gastar menos": a concrete plan with an estimated saving per change. Options to
-   consider include Sonnet for the Reporter lead, a lighter run on some days or weekends,
-   editions on fewer days, and one run instead of two. Say which you recommend and what
-   Carlos would lose.
-4. **Do not turn the Reporter or Editor back on, and don't create, change, fire or delete
-   any scheduled task.** Carlos decides after reading your proposal. When he says go,
-   whoever he asks will re-enable them and set `"paused": false` in `team.json`.
-5. Be economical yourself: this run is paid from what's left of his week. Skip the full
-   week review this time; there is little to review. Aim to finish in well under an hour.
+On your next Friday run, check whether the savings came through: compare the nights since
+18 Dec with the costs of 14–15 Dec (Reporter ~2.4–3.3M uncached input, ~11–13M cache reads,
+~340–375K output a night; Editor ~2.5–3.9M cache reads) and say in your review how close
+you got to the ~40% you expected. Stay economical.
 
 Brief: `agents/architect.md`. You run on Friday afternoon, before Carlos's weekly usage
 resets (Friday 17:00 Madrid). Be thorough, but finish well before 17:00. Review the whole

@@ -2,6 +2,11 @@
 
 
 
+## 18 Dec 2026 · Back on
+
+- **The Reporter and Editor are running again**, with the cheaper briefs from the Architect's review. The first new edition arrives tomorrow morning (Reporter 02:17, Editor 04:43).
+- All three scheduled runs now open the new repository, `magrocm/el-parte`.
+
 ## 18 Dec 2026 · A cheaper newsroom, and a new address
 
 - **El Parte has a new address: https://magrocm.github.io/el-parte/** The repository moved to `magrocm/el-parte` and the old link no longer works. Add the new one to your home screen again. The app now sends your reactions and Buzón messages to the new repository.

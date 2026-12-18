@@ -40,7 +40,7 @@
           "role": "Pitches business ideas on Mon, Wed, Fri and Sun: one that builds on what you like and one completely different."
         }
       ],
-      "paused": true
+      "paused": false
     },
     {
       "id": "editor",
@@ -52,7 +52,7 @@
       },
       "role": "Learns from how you read, decides what deserves your time, writes the edition, keeps the ideas ledger and coaches the reporter and the ideas desk.",
       "file": "agents/editor.md",
-      "paused": true
+      "paused": false
     },
     {
       "id": "architect",
