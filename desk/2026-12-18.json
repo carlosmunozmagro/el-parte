@@ -1,0 +1,818 @@
+{
+ "date": "2026-12-18",
+ "meta": {
+  "started_at": "2026-12-18T13:50:54Z",
+  "finished_at": "2026-12-18T13:56:37Z",
+  "subagents": 5,
+  "beats": [
+   {
+    "name": "Política y España",
+    "model": "sonnet",
+    "candidates": 3
+   },
+   {
+    "name": "Mercados y cartera",
+    "model": "sonnet",
+    "candidates": 4
+   },
+   {
+    "name": "Mundo",
+    "model": "sonnet",
+    "candidates": 4
+   },
+   {
+    "name": "IA y negocios",
+    "model": "sonnet",
+    "candidates": 3
+   },
+   {
+    "name": "Mesa de ideas",
+    "model": "opus",
+    "candidates": 2
+   }
+  ],
+  "sources": 31,
+  "notes": "Primera noche con el brief barato y tras la pausa del 16–17 dic (la ventana cubre del 15 al 18). Cuatro helpers Sonnet en paralelo más la mesa de ideas en Opus (viernes). Devolvieron 14 noticias y 2 ideas; dejo 12 + 2: junté «Vox no decide si entra en el Gobierno» con la pieza del pacto y metí el BoE dentro de la pieza larga del BCE. Páginas abiertas por los helpers: unas 21 (España 3, Mercados 3 + APIs de Yahoo/Coinbase, Mundo 3, IA 5, ideas 10 contando una redirección), dentro del presupuesto. Comprobé yo: cierres del S&P 500 y MSTR del 11 al 17 dic (API de Yahoo), BTC en Coinbase a las 15:00, y busqué la causa del +3,2 % del jueves (no la encontré; el miércoles fue un rebote de chips). La búsqueda devuelve poco de política española de esta semana: Europa Press y RTVE no salieron. La corrida arrancó a las 14:50 de Madrid, no de madrugada."
+ },
+ "notes_for_editor": "- **Lo que pidió Carlos:** «more» (doble toque) en la previa de bancos centrales → la pieza larga del BCE (mercados-1) con body, gráfico y «qué significa para ti». Ya no tiene EchoStar (buzón #6–#11): la he quitado de la tira y de todo. Pidió menos piezas y no repetir temas: por eso traigo 12 noticias y no 16.\n- **Política, floja:** solo encontré digitales de derecha (Moncloa.com), un agregador (Nuevaradio) y Ara (9 dic). El «95 % de coincidencia» es una afirmación del PP. No hay texto del pacto, ni fecha de la primera reunión de la comisión de traspaso. espana-2 (calendario) es de antes y en parte repite las fechas de investidura ya publicadas: importancia 2, úsala solo si quieres la agenda.\n- **Consejo Europeo:** Eurointegration (10 dic) dice que la decisión de los 45.000 M€ para Ucrania pasa a enero, pero Ara y Avvenire hablaban de cumbre el 17–18 dic. No he podido confirmar si hubo cumbre ni conclusiones: mundo-4 lo dice así.\n- **Jueves en bolsa:** S&P +3,2 % y Nasdaq +4,1 % el 17 dic (comprobado en Yahoo), pero no hay noticia que lo explique; el miércoles fue un rebote de chips (Micron, Anthropic buscando 17.000 M$ para chips de Nvidia). No inventes causa. El BoJ decide hoy: no estaba el resultado.\n- **Anthropic (ia-2):** una sola fuente secundaria (blog en directo de Fox News). Si la publicas, dilo.\n- **Herramientas:** nada esta vez. Lo único nuevo (agente de Gemini) no está en España; no he querido rellenar con algo que no puede usar.\n- **Negocios (IKEA Home):** es de marzo de 2026; la traigo solo como competidor para el proyecto de oficios (importancia 2). No hubo noticias del sector del 15 al 18 dic.\n- **China:** la inversión en activos fijos (−8,9 %) e inmobiliaria (−22 %) vienen de un agregador, no de la NBS.\n- **Euríbor ~3,30 %:** de un resumen de búsqueda (Rankia, 14 dic), no de página abierta.\n- **Ideas:** build de la 0005 (como pediste: Alares es ahora Vivofácil y no tramita el expediente en sus páginas públicas; los precios son hipótesis). Exploración nueva: CAE (certificados de ahorro energético), línea nueva «Energía y papeleo verde»; el hueco en pymes y la comisión del intermediario son hipótesis.\n- **Pulse:** BTC primero, luego los mayores movimientos de su cartera; SpaceX sin cotización en Yahoo; Tubos Reunidos sigue suspendida.",
+ "pulse": [
+  {
+   "label": "Bitcoin",
+   "value": "43.941 $",
+   "change": "−1,9 % vs cierre 17 dic",
+   "asof": "vie 18 dic, 15:00",
+   "source": "https://api.coinbase.com/v2/prices/BTC-USD/spot"
+  },
+  {
+   "label": "Strategy",
+   "value": "58,80 $",
+   "change": "+9,6 %",
+   "asof": "cierre 17 dic",
+   "source": "https://finance.yahoo.com/quote/MSTR/"
+  },
+  {
+   "label": "YPF",
+   "value": "36,02 $",
+   "change": "+6,7 %",
+   "asof": "cierre 17 dic",
+   "source": "https://finance.yahoo.com/quote/YPF/"
+  },
+  {
+   "label": "Howard Hughes",
+   "value": "72,51 $",
+   "change": "+6,5 %",
+   "asof": "cierre 17 dic",
+   "source": "https://finance.yahoo.com/quote/HHH/"
+  },
+  {
+   "label": "Alphabet",
+   "value": "279,92 $",
+   "change": "+5,2 %",
+   "asof": "cierre 17 dic",
+   "source": "https://finance.yahoo.com/quote/GOOGL/"
+  },
+  {
+   "label": "Ethereum",
+   "value": "1.435 $",
+   "change": "+5,6 %",
+   "asof": "cierre 17 dic",
+   "source": "https://finance.yahoo.com/quote/ETH-USD/"
+  },
+  {
+   "label": "Polkadot",
+   "value": "0,570 $",
+   "change": "+6,8 %",
+   "asof": "cierre 17 dic",
+   "source": "https://finance.yahoo.com/quote/DOT-USD/"
+  },
+  {
+   "label": "IBEX 35",
+   "value": "18.838",
+   "change": "+1,0 %",
+   "asof": "cierre 17 dic",
+   "source": "https://finance.yahoo.com/quote/%5EIBEX/"
+  },
+  {
+   "label": "S&P 500",
+   "value": "7.196,6",
+   "change": "+3,2 %",
+   "asof": "cierre 17 dic",
+   "source": "https://finance.yahoo.com/quote/%5EGSPC/"
+  },
+  {
+   "label": "Nasdaq",
+   "value": "24.420",
+   "change": "+4,1 %",
+   "asof": "cierre 17 dic",
+   "source": "https://finance.yahoo.com/quote/%5EIXIC/"
+  },
+  {
+   "label": "Brent",
+   "value": "89,66 $",
+   "change": "+4,0 %",
+   "asof": "17 dic",
+   "source": "https://finance.yahoo.com/quote/BZ=F/"
+  },
+  {
+   "label": "WTI",
+   "value": "81,51 $",
+   "change": "+4,1 %",
+   "asof": "17 dic",
+   "source": "https://finance.yahoo.com/quote/CL=F/"
+  },
+  {
+   "label": "Oro",
+   "value": "3.734,6 $",
+   "change": "+2,6 %",
+   "asof": "17 dic",
+   "source": "https://finance.yahoo.com/quote/GC=F/"
+  },
+  {
+   "label": "EUR/USD",
+   "value": "1,0672",
+   "change": "−0,8 %",
+   "asof": "17 dic",
+   "source": "https://finance.yahoo.com/quote/EURUSD=X/"
+  },
+  {
+   "label": "Microsoft",
+   "value": "439,20 $",
+   "change": "+4,0 %",
+   "asof": "cierre 17 dic",
+   "source": "https://finance.yahoo.com/quote/MSFT/"
+  },
+  {
+   "label": "Amazon",
+   "value": "259,43 $",
+   "change": "+3,6 %",
+   "asof": "cierre 17 dic",
+   "source": "https://finance.yahoo.com/quote/AMZN/"
+  },
+  {
+   "label": "Uber",
+   "value": "58,93 $",
+   "change": "+1,1 %",
+   "asof": "cierre 17 dic",
+   "source": "https://finance.yahoo.com/quote/UBER/"
+  },
+  {
+   "label": "Occidental",
+   "value": "49,24 $",
+   "change": "+1,9 %",
+   "asof": "cierre 17 dic",
+   "source": "https://finance.yahoo.com/quote/OXY/"
+  },
+  {
+   "label": "BYD",
+   "value": "54,95 HKD",
+   "change": "−0,6 %",
+   "asof": "cierre 18 dic",
+   "source": "https://finance.yahoo.com/quote/1211.HK/"
+  },
+  {
+   "label": "Novo Nordisk",
+   "value": "40,21 $",
+   "change": "+1,5 %",
+   "asof": "cierre 17 dic",
+   "source": "https://finance.yahoo.com/quote/NVO/"
+  },
+  {
+   "label": "Coca-Cola",
+   "value": "92,79 $",
+   "change": "−0,4 %",
+   "asof": "cierre 17 dic",
+   "source": "https://finance.yahoo.com/quote/KO/"
+  },
+  {
+   "label": "Domino's",
+   "value": "361,44 $",
+   "change": "−0,2 %",
+   "asof": "cierre 17 dic",
+   "source": "https://finance.yahoo.com/quote/DPZ/"
+  },
+  {
+   "label": "IAG",
+   "value": "5,404 €",
+   "change": "−0,4 %",
+   "asof": "cierre 17 dic",
+   "source": "https://finance.yahoo.com/quote/IAG.MC/"
+  },
+  {
+   "label": "OHLA",
+   "value": "0,405 €",
+   "change": "−1,9 %",
+   "asof": "cierre 17 dic",
+   "source": "https://finance.yahoo.com/quote/OHLA.MC/"
+  },
+  {
+   "label": "Kaspi.kz",
+   "value": "86,61 $",
+   "change": "+1,2 %",
+   "asof": "cierre 17 dic",
+   "source": "https://finance.yahoo.com/quote/KSPI/"
+  }
+ ],
+ "candidates": [
+  {
+   "title": "PP y Vox: el pacto programático se desliza a fin de mes y el 23 solo se firmaría el acuerdo de las Mesas",
+   "summary": "Según Moncloa.com y Nuevaradio (16-17 dic), el PP asegura un 95% de coincidencia en las medidas negociadas y más de la mitad del acuerdo de legislatura cerrado, y confía en firmarlo antes de que acabe diciembre (antes se hablaba de antes del 23). Vox no ve necesaria una 'fumata blanca' antes de la ronda del Rey; el 23 de dic bastaría con un acuerdo para las Mesas del Congreso y el Senado. Siguen sin firmarse ni el texto ni la fecha. Vox mantiene como mínimos su tríptico: 'remigración', desregulación y prioridad nacional; el PP hace suyo el término pero rechaza deportar a extranjeros sin empleo. Vox tampoco ha decidido si entrará en el Gobierno: dice que no será «comparsa» y que lo decidirá cuando vea recogidos sus mínimos; el reparto de ministerios irá después del programa.",
+   "why": "Es la señal más clara de que el calendario del pacto se relaja y de que el escollo real sigue siendo inmigración, lo que condiciona leyes y ayudas que te afectan.",
+   "sources": [
+    {
+     "name": "Moncloa.com (digital de derechas/afín al PP)",
+     "url": "https://moncloa.com/2026/12/16/vox-pacto-programatico-pp-gobierno-3488069"
+    },
+    {
+     "name": "Nuevaradio (agregador de agencias, centrista)",
+     "url": "https://www.nuevaradio.org/2026/12/17/vox-esperara-a-concretar-el-acuerdo-programatico-con-feijoo-antes-de-decidir-su-participacion-en-el-gobierno/"
+    }
+   ],
+   "published": "2026-12-17",
+   "importance": 4,
+   "tags": [
+    "PP",
+    "Vox",
+    "pacto",
+    "inmigración"
+   ],
+   "lang": "es",
+   "section": "espana",
+   "kind": "news",
+   "id": "2026-12-18-espana-1"
+  },
+  {
+   "title": "Calendario hasta la investidura: Cortes el 23-D, ronda del Rey posible el 28-29, debate tras Reyes",
+   "summary": "El 23 de diciembre se constituyen las Cortes. Según Ara (catalán, centroizquierda, 9 dic), la ronda de consultas de Felipe VI podría ser el 28-29 de dic y el primer debate de investidura vendría después de Reyes, en línea con las fechas 4-11 enero ya publicadas. Mientras, el Gobierno en funciones sigue con Consejos de Ministros, y el PP le pide no adquirir nuevos gastos ni nombramientos ni indultos.",
+   "why": "Te da las fechas clave de las próximas dos semanas; las del Rey y la investidura son tentativas.",
+   "sources": [
+    {
+     "name": "Ara (catalán, centroizquierda)",
+     "url": "https://es.ara.cat/politica/consejo-ministros-despues-choque-pp-traspaso_1_5937389.html"
+    },
+    {
+     "name": "La Moncloa (oficial) – transcripción rueda de prensa 9 dic",
+     "url": "https://www.lamoncloa.gob.es/consejodeministros/ruedas/Documents/2026/20261209-transcripcion-rdp-consejo-ministros.pdf"
+    }
+   ],
+   "published": "2026-12-09",
+   "importance": 2,
+   "tags": [
+    "calendario",
+    "investidura",
+    "Cortes",
+    "Gobierno en funciones"
+   ],
+   "lang": "es",
+   "section": "espana",
+   "kind": "news",
+   "id": "2026-12-18-espana-2"
+  },
+  {
+   "title": "ECB hikes to 2.75% and raises its inflation forecasts; the Bank of England holds at 4% on a 5–4 vote",
+   "summary": "The ECB raised its three key rates by 25bp on Thursday 17 Dec, its third hike of 2026: deposit rate 2.75% from 23 Dec, main refinancing 2.90%, marginal lending 3.15%. New staff projections see inflation at 3.1% in 2026 and 2027, 2.3% in 2028 and 2.0% in 2029; it is 'not pre-committing to a particular rate path'. The Bank of England held at 4% by 5–4 (four wanted a hike); the Fed hiked on 9 Dec. Next ECB meeting: 4 Feb 2027, the last before Pablo Hernández de Cos takes over from Lagarde on 7 Feb.",
+   "why": "Your variable costs and savings move with this: Euríbor stays above 3%, deposits pay a bit more, and a weaker euro lifts your dollar stocks in euros.",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+    },
+    {
+     "name": "StockAnalysis",
+     "url": "https://stockanalysis.com/news/ecb-raises-rates-december-2026"
+    }
+   ],
+   "published": "2026-12-17",
+   "importance": 5,
+   "tags": [
+    "BCE",
+    "tipos",
+    "Euríbor",
+    "BoE",
+    "Fed"
+   ],
+   "lang": "en",
+   "kind": "deep",
+   "body": "## What the ECB decided\n\nThe Governing Council raised the deposit facility rate by 25 basis points to **2.75%**, effective 23 December; main refinancing 2.90%, marginal lending 3.15%. Third hike of 2026, after 11 June (to 2.25%) and 10 September (to 2.50%), following a long stay at 2.00% from July 2025 to April 2026. The statement says the energy shock that began in March \"has proved more persistent\", that upside risks to inflation \"have become more balanced\", and that the ECB is \"not pre-committing to a particular rate path\". Vote split and Lagarde's press-conference quotes: not found, so not reported.\n\n## New staff projections\n\nHeadline inflation 3.1% (2026), 3.1% (2027), 2.3% (2028), 2.0% (2029), revised up on energy. Core 2.4%, 2.8%, 2.4%, 2.3%. Growth 1.1% in 2026, then 1.4% a year. Euro-area inflation was 3.7% in November (4.0% in October). Deutsche Bank's Mark Wall (via CNBC) thinks this is likely the last hike of the cycle.\n\n## The others\n\n- **Bank of England:** held at 4% by 5–4; four members (including Catherine Mann) wanted a hike, Bailey voted to hold. It now sees UK inflation peaking near 4% in mid-2027.\n- **Fed:** hiked 25bp on 9 December.\n- **Bank of Japan:** decides today (18 Dec); markets expected 1.5% from 1.25%. Result not yet confirmed when this was written.\n\n## Market reaction\n\nEUR/USD fell 0.8% to about 1.067 on the 17th; the IBEX 35 rose 1.0% to 18,838 (Yahoo Finance). Bond yields: not verified.\n\n## What it means for you\n\n- **Mortgages:** 12-month Euríbor was about 3.30% in mid-December (search snippet, Rankia), above the new deposit rate, so variable payments won't fall soon.\n- **Savings:** deposits and Letras should pay a little more; with inflation near 3.7%, real returns stay thin.\n- **Your stocks:** higher-for-longer is a headwind for long-duration growth (MSFT, GOOGL), but a weaker euro raises the euro value of your dollar holdings.",
+   "chart": {
+    "type": "bar",
+    "title": "ECB deposit rate after each decision",
+    "unit": "%",
+    "data": [
+     [
+      "Jul 2025–Apr 2026",
+      2.0
+     ],
+     [
+      "Jun 2026",
+      2.25
+     ],
+     [
+      "Sep 2026",
+      2.5
+     ],
+     [
+      "Dec 2026",
+      2.75
+     ]
+    ],
+    "highlight": "Dec 2026",
+    "source": {
+     "name": "StockAnalysis (ECB decision report)",
+     "url": "https://stockanalysis.com/news/ecb-raises-rates-december-2026"
+    }
+   },
+   "section": "mercados",
+   "id": "2026-12-18-mercados-1"
+  },
+  {
+   "title": "Bitcoin slips back to ~$43.9k after its first up week in ten; Strategy rebounds 9.6%",
+   "summary": "Bitcoin was at $43,941 on Coinbase on Friday 18 Dec (15:00 Madrid), about 7.7% below the $47,586 close of Sunday 14 Dec, the week that ended a nine-week losing streak. It closed the 17th at $44,773 (+1.8%). Ether is around $1,420 and Polkadot $0.56. Strategy (MSTR) rebounded 9.6% to $58.80 on the 17th after falling to $53.63 on the 16th; The Block puts its holdings at 853,500 BTC.",
+   "why": "Bitcoin and MSTR are your most volatile positions: the relief rally faded within days, so the bottom isn't confirmed yet.",
+   "sources": [
+    {
+     "name": "Coinbase (BTC spot)",
+     "url": "https://api.coinbase.com/v2/prices/BTC-USD/spot"
+    },
+    {
+     "name": "The Block",
+     "url": "https://theblock.co/news/business/2026-12-14-dots-dont-panic-michael-saylor-strategy-bitcoin-ends-nine-week-losing-streak-455132"
+    },
+    {
+     "name": "Yahoo Finance (BTC-USD)",
+     "url": "https://finance.yahoo.com/quote/BTC-USD/"
+    }
+   ],
+   "published": "2026-12-18",
+   "importance": 4,
+   "tags": [
+    "Bitcoin",
+    "Ethereum",
+    "Polkadot",
+    "MSTR"
+   ],
+   "lang": "en",
+   "section": "mercados",
+   "kind": "news",
+   "id": "2026-12-18-mercados-2"
+  },
+  {
+   "title": "Your stocks on Thursday: Wall Street's best day in months lifts MSTR +9.6%, YPF +6.7%, HHH +6.5%, Alphabet +5.2%",
+   "summary": "The S&P 500 closed Thursday 17 Dec at 7,196.6 (+3.2%) and the Nasdaq at 24,420 (+4.1%), after a chip-led rebound on Wednesday (+1.2%) that followed two losing sessions; before the bounce the S&P was still about 11% below its 6 October record. Among your holdings: MSTR +9.6%, YPF +6.7%, HHH +6.5%, GOOGL +5.2%, MSFT +4.0%, AMZN +3.6%, OXY +1.9%; BYD fell 0.6% in Hong Kong today. Brent rose 4.0% to $89.66 and gold 2.6% to $3,735. We couldn't find a report explaining Thursday's jump, so its trigger is unconfirmed.",
+   "why": "A big one-day move across your tech, energy and crypto names; without a known trigger, read it as a rebound, not a trend.",
+   "sources": [
+    {
+     "name": "Yahoo Finance (^GSPC)",
+     "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+    },
+    {
+     "name": "Coeur d'Alene Press / AP: Wednesday's chip-led rally",
+     "url": "https://cdapress.com/news/2026/dec/16/wall-street-rallies-to-its-best-day-in-weeks-as-ai-chip-stocks-lead-the-way/"
+    },
+    {
+     "name": "Yahoo Finance (MSTR)",
+     "url": "https://finance.yahoo.com/quote/MSTR/"
+    }
+   ],
+   "published": "2026-12-17",
+   "importance": 4,
+   "tags": [
+    "cartera",
+    "S&P 500",
+    "Nasdaq"
+   ],
+   "lang": "en",
+   "chart": {
+    "type": "hbar",
+    "title": "Your stocks, 17 Dec close (daily change)",
+    "unit": "%",
+    "data": [
+     [
+      "MSTR",
+      9.6
+     ],
+     [
+      "YPF",
+      6.7
+     ],
+     [
+      "HHH",
+      6.5
+     ],
+     [
+      "GOOGL",
+      5.2
+     ],
+     [
+      "MSFT",
+      4.0
+     ],
+     [
+      "AMZN",
+      3.6
+     ],
+     [
+      "OXY",
+      1.9
+     ],
+     [
+      "NVO",
+      1.5
+     ],
+     [
+      "KSPI",
+      1.2
+     ],
+     [
+      "UBER",
+      1.1
+     ],
+     [
+      "IAG",
+      -0.4
+     ],
+     [
+      "OHLA",
+      -1.9
+     ]
+    ],
+    "highlight": "MSTR",
+    "source": {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/quote/MSTR/"
+    }
+   },
+   "section": "mercados",
+   "kind": "news",
+   "id": "2026-12-18-mercados-3"
+  },
+  {
+   "title": "US–China truce: Trump says it will be extended, but there is still no formal deal before 10 January",
+   "summary": "On 10 Dec Trump said 'we'll extend it, yeah, we'll do better' about the trade truce that expires 10 January, with no timeframe, and said China would buy 'a lot more soybeans'. The extension would keep in place the understanding on tariffs, critical minerals and AI-chip trade (the Busan deal: US tariff cuts for eased Chinese rare-earth export curbs). After the Doral dinner with Xi (about 2.5 hours), neither government announced a formal extension that I could find. Analysts at SCMP call the truce fragile.",
+   "why": "A formal extension keeps rare earths and tariffs stable for BYD, the EM ETF and global risk appetite; no announcement by 10 January would revive tariff risk.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china"
+    },
+    {
+     "name": "SCMP",
+     "url": "https://scmp.com/news/china/diplomacy/article/3369263/us-china-trade-truce-remains-fragile-after-xi-trump-summit-analysts-say"
+    }
+   ],
+   "published": "2026-12-16",
+   "importance": 4,
+   "tags": [
+    "EEUU",
+    "China",
+    "aranceles",
+    "tregua"
+   ],
+   "lang": "en",
+   "section": "mundo",
+   "kind": "news",
+   "id": "2026-12-18-mundo-1"
+  },
+  {
+   "title": "Argentina: la inflación de noviembre baja al 1,5%, la más baja de la era Milei",
+   "summary": "El INDEC informó que el IPC de noviembre fue 1,5% mensual (2,2% en octubre), el mínimo de la gestión de Milei y el más bajo desde noviembre de 2017 si se descuenta el 1,5% de mayo de 2025, que lo iguala. La inflación núcleo fue 1,4%. El acumulado enero-noviembre es 28,3% y la interanual 31,9%. Los regulados subieron 2,6% (gas, tras retirar el subsidio Zona Fría) y los estacionales cayeron 0,4%. Caputo celebró el dato en X.",
+   "why": "Una desinflación sostenida refuerza el programa de Milei y el sentimiento hacia activos argentinos como YPF, aunque el dato sigue por encima del 30% interanual y los regulados presionan.",
+   "sources": [
+    {
+     "name": "Chequeado",
+     "url": "https://chequeado.com/el-explicador/la-inflacion-de-noviembre-de-2026-fue-del-15-la-mas-baja-de-la-gestion-de-javier-milei/"
+    },
+    {
+     "name": "Bloomberg Línea",
+     "url": "https://bloomberglinea.com/latinoamerica/argentina/inflacion-en-argentina-cede-en-noviembre-y-marca-la-suba-mensual-mas-baja-del-2026"
+    }
+   ],
+   "published": "2026-12-16",
+   "importance": 4,
+   "tags": [
+    "Argentina",
+    "Milei",
+    "inflación",
+    "YPF"
+   ],
+   "lang": "es",
+   "chart": {
+    "type": "bar",
+    "title": "Inflación mensual Argentina (IPC)",
+    "unit": "%",
+    "data": [
+     [
+      "Oct 2026",
+      2.2
+     ],
+     [
+      "Nov 2026",
+      1.5
+     ]
+    ],
+    "highlight": "Nov 2026",
+    "source": {
+     "name": "Chequeado",
+     "url": "https://chequeado.com/el-explicador/la-inflacion-de-noviembre-de-2026-fue-del-15-la-mas-baja-de-la-gestion-de-javier-milei/"
+    }
+   },
+   "section": "mundo",
+   "kind": "news",
+   "id": "2026-12-18-mundo-2"
+  },
+  {
+   "title": "China's November data miss across the board; property investment slump deepens",
+   "summary": "China's statistics bureau reported on 15 Dec that retail sales rose just 0.5% y/y in November (0.4% in October; consensus 0.7%) and industrial output 4.6% (4.8% in October; consensus 5.0%). Services retail grew 4.9% in Jan-Nov versus 0.8% for goods. Investinglive puts Jan-Nov fixed-asset investment at -8.9% (expected -8.3%) with property investment down 22%; I did not confirm those two figures against the NBS release.",
+   "why": "Weak domestic demand and a property slump point to more stimulus talk and soft Chinese demand for commodities, which matters for BYD, the EM ETF and oil (OXY).",
+   "sources": [
+    {
+     "name": "StockAnalysis (retail sales)",
+     "url": "https://stockanalysis.com/news/china-retail-sales-november-2026/"
+    },
+    {
+     "name": "Investinglive",
+     "url": "https://investinglive.com/news/china-s-november-data-misses-across-the-board-as-property-investment-slumps-22/"
+    },
+    {
+     "name": "China NBS",
+     "url": "https://www.stats.gov.cn/english/PressRelease/202612/t20261215_1966085.html"
+    }
+   ],
+   "published": "2026-12-15",
+   "importance": 3,
+   "tags": [
+    "China",
+    "economía",
+    "inmobiliario",
+    "BYD"
+   ],
+   "lang": "en",
+   "chart": {
+    "type": "bar",
+    "title": "China, November 2026: actual vs consensus (y/y)",
+    "unit": "%",
+    "data": [
+     [
+      "Retail sales",
+      0.5
+     ],
+     [
+      "Retail consensus",
+      0.7
+     ],
+     [
+      "Industrial output",
+      4.6
+     ],
+     [
+      "Industrial consensus",
+      5.0
+     ]
+    ],
+    "highlight": "Retail sales",
+    "source": {
+     "name": "StockAnalysis / Investinglive",
+     "url": "https://stockanalysis.com/news/china-retail-sales-november-2026/"
+    }
+   },
+   "section": "mundo",
+   "kind": "news",
+   "id": "2026-12-18-mundo-3"
+  },
+  {
+   "title": "EU leaders' decision on Ukraine's €45bn for 2027 pushed to a late-January summit, per Eurointegration",
+   "summary": "According to Eurointegration (10 Dec), the decision on financing Ukraine in 2027 (an extra €45bn loan on top of the €90bn agreed for 2026–27) will slip to a European Council in the second half of January, tied to talks on the 2028–34 EU budget; the extraordinary summit of 26–27 November ended without agreement. The Commission also proposes a €100bn Ukraine reserve in the next seven-year budget. Other reports still pointed to leaders meeting in Brussels on 17–18 Dec, so whether anything was decided this week is unconfirmed.",
+   "why": "Ukraine funding, defence spending and joint EU debt all hang on this, and with them Europe's fiscal outlook and defence stocks.",
+   "sources": [
+    {
+     "name": "Eurointegration",
+     "url": "https://www.eurointegration.com.ua/eng/news/2026/12/10/7251848/index.amp"
+    },
+    {
+     "name": "Avvenire (16 Dec preview)",
+     "url": "https://www.avvenire.it/ucraina-leuropa-si-ricompatta-al-fianco-di-kiev-per-tutto-il-tempo-necessario_117306"
+    }
+   ],
+   "published": "2026-12-10",
+   "importance": 3,
+   "tags": [
+    "UE",
+    "Ucrania",
+    "presupuesto"
+   ],
+   "lang": "en",
+   "section": "mundo",
+   "kind": "news",
+   "id": "2026-12-18-mundo-4"
+  },
+  {
+   "title": "Google launches a free personal agent in Gemini, not yet in Spain",
+   "summary": "On 14 Dec Google unveiled the 'Gemini agent': an Agent tab in the app where one thread handles questions, plans and errands in the background. It sends a morning summary (unpaid bills, clashing appointments), drafts Gmail replies, compares prices and watches for deals, asking for confirmation before sending messages or paying. It's free and rolling out in the US, Canada, Australia and South Korea, with more countries 'early next year'; the Gemini 4 Live upgrade excludes the EEA and UK for now.",
+   "why": "It's Alphabet (which you own) using Gmail, Calendar and Android as a distribution moat against OpenAI, and a tool you could use yourself once it reaches Spain.",
+   "sources": [
+    {
+     "name": "TestingCatalog",
+     "url": "https://www.testingcatalog.com/google-launches-proactive-gemini-agent-in-the-gemini-app/"
+    },
+    {
+     "name": "9to5Google",
+     "url": "https://9to5google.com/2026/12/15/googles-gemini-agent-will-win-because-its-already-everywhere/"
+    }
+   ],
+   "published": "2026-12-14",
+   "importance": 4,
+   "tags": [
+    "Google",
+    "GOOGL",
+    "agentes",
+    "Gemini"
+   ],
+   "lang": "en",
+   "section": "ia",
+   "kind": "news",
+   "id": "2026-12-18-ia-1"
+  },
+  {
+   "section": "ia",
+   "title": "Anthropic: 99.3% of its internal messages now involve an AI agent",
+   "summary": "A Fox News live blog (Dec. 16, 2026) reports Anthropic data saying 99.3% of public internal messages in October involved an AI agent, 88% of them bot-to-bot. Around 43,000 agents ran at any one time versus roughly 5,300 employees, and agents wrote over 90% of merged code changes. Same blog: Anthropic is in talks to borrow about $17B from Blackstone, Apollo and Goldman Sachs to buy Nvidia chips. This is secondhand reporting, not the primary Anthropic source.",
+   "why": "A concrete picture of how a frontier AI company already runs on agents (and how much compute financing it needs); Google and Amazon are Anthropic investors, relevant to your holdings.",
+   "sources": [
+    {
+     "name": "Fox News live blog, 16 Dec 2026",
+     "url": "https://www.foxnews.com/live-news/ai-news-cyberattacks-anthropic-openai-meta-12-16-26.amp"
+    }
+   ],
+   "published": "2026-12-16",
+   "importance": 3,
+   "tags": [
+    "Anthropic",
+    "agentes",
+    "empleo",
+    "chips",
+    "AMZN",
+    "GOOGL"
+   ],
+   "lang": "en",
+   "chart": {
+    "type": "bar",
+    "title": "Anthropic, October: agents vs employees running at once",
+    "unit": "",
+    "data": [
+     [
+      "Agents (concurrent)",
+      43000
+     ],
+     [
+      "Employees (approx.)",
+      5300
+     ]
+    ],
+    "highlight": "Agents (concurrent)",
+    "source": {
+     "name": "Fox News live blog, 16 Dec 2026",
+     "url": "https://www.foxnews.com/live-news/ai-news-cyberattacks-anthropic-openai-meta-12-16-26.amp"
+    }
+   },
+   "kind": "news",
+   "id": "2026-12-18-ia-2"
+  },
+  {
+   "section": "negocios",
+   "title": "IKEA Home: el gigante sueco ya compite con Habitissimo y Cronoshare en servicios del hogar",
+   "summary": "IKEA Home, plataforma que conecta clientes con profesionales (electricidad, fontanería, climatización, pintura, suelos…), nació como piloto en Madrid, llegó a Barcelona en septiembre y, según ADSLZone (19 mar. 2026), cubre siete áreas (Alicante, Almería, Barcelona, Madrid, Málaga, Murcia, Valencia) con más de 60 tipos de servicio. El profesional fija sus precios y el alta es gratuita según esa fuente; el cliente paga por adelantado en la plataforma al aceptar el presupuesto, y IKEA verifica a los profesionales pero no responde del servicio.",
+   "why": "Un competidor con marca y tráfico enorme ya está en Madrid con el modelo de plataforma; la ventaja de tu proyecto tendría que ser la ejecución propia (equipo, calidad, rapidez), no solo ser un intermediario.",
+   "sources": [
+    {
+     "name": "ADSLZone",
+     "url": "https://www.adslzone.net/noticias/internet/ikea-home-nuevas-ciudades-madrid/"
+    }
+   ],
+   "published": "2026-03-19",
+   "importance": 2,
+   "tags": [
+    "oficios",
+    "Madrid",
+    "plataformas",
+    "IKEA",
+    "competencia"
+   ],
+   "lang": "es",
+   "kind": "news",
+   "id": "2026-12-18-negocios-1"
+  },
+  {
+   "section": "ideas",
+   "kind": "idea",
+   "idea": "idea-0005",
+   "mode": "build",
+   "line": "cuidados",
+   "parent": "idea-0005",
+   "title": "Gestor de la dependencia, versión estrecha: solo el expediente (solicitud, plazos y recurso del grado), que Vivofácil no vende",
+   "summary": "Alares ya no se llama así: alares.es redirige a Vivofácil, que vende a empresas un paquete de «conciliación» con limpieza, cuidado por horas y médico a domicilio. En sus páginas públicas no aparece ni una vez la Ley de Dependencia, la valoración ni el recurso de grado. El hueco es un servicio de precio cerrado que lleve el expediente de principio a fin, pagado por la empresa como beneficio o por la familia. Motivo: el plazo medio sigue en 341 días desde la solicitud hasta la resolución.",
+   "why": "Es papeleo antiguo y lento que la IA puede ordenar (documentos, plazos, borradores de recurso), y se puede probar con una página web y cinco llamadas sin dejar tu trabajo.",
+   "sources": [
+    {
+     "name": "Vivofácil (antes Alares): empresas",
+     "url": "https://vivofacil.com/empresas/"
+    },
+    {
+     "name": "Vivofácil: conciliación",
+     "url": "https://vivofacil.com/pages/conciliacion"
+    },
+    {
+     "name": "Ministerio de Derechos Sociales: Panel SAAD dic-2025",
+     "url": "https://www.dsca.gob.es/es/comunicacion/notas-prensa/lista-espera-dependencia-baja-casi-20-ano-registra-maximo-historico"
+    },
+    {
+     "name": "Vozpópuli: Asermay",
+     "url": "https://www.vozpopuli.com/sociedad/asermay-asesoramiento-y-gestion-al-servicio-de-personas-mayores-y-dependientes.html"
+    },
+    {
+     "name": "Comunidad de Madrid: reconocimiento de la dependencia",
+     "url": "https://sede.comunidad.madrid/prestacion-social/reconocimiento-dependencia"
+    }
+   ],
+   "tags": [
+    "dependencia",
+    "B2B",
+    "papeleo",
+    "IA"
+   ],
+   "lang": "es",
+   "importance": 4,
+   "body": "**Qué vende de verdad el competidor.** alares.es redirige ahora a **Vivofácil**. A particulares les vende suscripciones (Plus a 19,99 €/mes el primer año y 29,99 € después; Vida a 39,90 €/mes) para servicios a domicilio y un «asistente de gestiones» genérico. A empresas, «Vivofacil 360» (más de 30 servicios online y 28 horas de ayuda en casa), sin precio público. **Ni la ley, ni la valoración, ni el grado, ni el PIA, ni los recursos aparecen en esas páginas.** Puede que lo hagan bajo pedido: hay que preguntarlo.\n\n**El dolor, con cifras oficiales (diciembre de 2025):** 152.693 personas en lista de espera, 341 días de media hasta la resolución y 2,33 millones de solicitudes acumuladas.\n\n**Competencia en Madrid:** Asermay, fundada por dos exfuncionarias de dependencia de la Comunidad de Madrid, ayuda con solicitudes y revisiones de grado. No publica precios. Competidor a vigilar o socio posible.\n\n**Oferta (precios hipotéticos):** expediente completo por 300–450 € y recurso de grado por 200–300 € (un abogado cobra 150–400 € por un recurso de alzada, según un directorio de precios). Si lo paga la empresa: unos 2–3 €/empleado/mes.\n\n**Primer paso este mes:** una página con el precio cerrado; enseñársela a 5 responsables de RR. HH. de empresas medianas de Madrid y a 10 familias de tu entorno. Y llamar a Vivofácil como empresa para preguntar si tramitan la dependencia.\n\n**Riesgo principal:** que la Administración acorte los plazos (ya bajan) y que la familia no quiera pagar por algo que es gratis.",
+   "id": "2026-12-18-ideas-1"
+  },
+  {
+   "section": "ideas",
+   "kind": "idea",
+   "idea": "new",
+   "mode": "explore",
+   "line": "energia-papeleo",
+   "line_title": "Energía y papeleo verde",
+   "parent": null,
+   "title": "Cobrar el ahorro energético de pymes y comunidades: montar el dossier de CAE con IA y llevarse una comisión",
+   "summary": "Desde 2023 España tiene un mercado de Certificados de Ahorro Energético (CAE): las eléctricas y petroleras con obligaciones de ahorro compran los MWh que ahorran otros, a unos 115–140 €/MWh. La aerotermia doméstica ya la cubren Hisense, Repsol o Santander; menos cubierto parece el taller, el restaurante, la nave o la comunidad de vecinos que cambió la iluminación, los compresores o la caldera y no sabe que puede cobrarlo. El negocio: la IA lee facturas y fichas técnicas, comprueba si encajan, prepara el dossier y se lo pasa a un sujeto delegado acreditado; tú cobras una comisión del cheque.",
+   "why": "Es un mercado regulado nuevo y lleno de papeleo, perfecto para usar la IA como palanca, y se puede empezar sin capital aliado con un sujeto delegado.",
+   "sources": [
+    {
+     "name": "Energías Renovables (6-nov-2026): CAE 2026",
+     "url": "https://www.energias-renovables.com/eficiencia/el-ahorro-solicitado-en-el-sistema-cae-20261106"
+    },
+    {
+     "name": "MITECO: preguntas frecuentes CAE",
+     "url": "https://www.miteco.gob.es/va/energia/eficiencia/cae/preguntas-frecuentes.html"
+    },
+    {
+     "name": "Alimarket: plataforma CAE de Hisense",
+     "url": "https://www.alimarket.es/electro/noticia_amp/429450/hisense-lanza-una-plataforma-digital-para-que-los-instaladores-gestionen-los-cae-de-aerotermia"
+    },
+    {
+     "name": "Xataka: caldera comunitaria a aerotermia",
+     "url": "https://xataka.com/energia/cambiar-caldera-comunitaria-aerotermia-puede-salir-barato-nuevos-incentivos-sus-condiciones"
+    }
+   ],
+   "tags": [
+    "energía",
+    "CAE",
+    "pymes",
+    "comunidades de vecinos",
+    "papeleo",
+    "IA"
+   ],
+   "lang": "es",
+   "importance": 4,
+   "body": "**Cifras (Ministerio, a 3 de noviembre de 2026):** 13.876 GWh acumulados; unos 6.170 GWh solicitados entre enero y octubre de 2026, frente a 5.790 GWh en todo 2025. Industria 53 %, transporte 27 %, residencial 11 % y terciario (comercios, oficinas) 8 %. A 115–140 €/MWh, 1.000 MWh valen 115.000–140.000 €.\n\n**Normas clave (FAQ del MITECO):** solo una persona jurídica acreditada puede ser *sujeto delegado* (técnicos en plantilla y un seguro o garantía que limita cuánto ahorro puede comprometer); por eso conviene empezar como intermediario aliado con uno. Un verificador acreditado por ENAC revisa cada actuación: sin informe favorable no hay CAE. Una comunidad de vecinos puede vender su ahorro (firma el presidente con firma electrónica cualificada o el administrador con mandato de la junta): los administradores de fincas son el canal.\n\n**Competencia:** fuerte en aerotermia doméstica (Hisense regala su plataforma a instaladores; Repsol y Santander tienen oferta propia). Hipótesis de hueco: actuaciones pequeñas y dispersas de pymes y comunidades que a un sujeto delegado grande no le compensa buscar.\n\n**Primer paso este mes:** llamar a 3 sujetos delegados y preguntar qué comisión pagan a quien les trae dossieres; probar con 5 pymes conocidas si tienen alguna actuación certificable.\n\n**Riesgo principal:** la comisión del intermediario puede ser pequeña, las reglas cambian cada año y no está claro si cuentan actuaciones ya hechas.",
+   "chart": {
+    "type": "bar",
+    "title": "Ahorro solicitado en el sistema CAE (GWh)",
+    "unit": " GWh",
+    "data": [
+     [
+      "2025 (año)",
+      5790
+     ],
+     [
+      "2026 (ene–oct)",
+      6170
+     ]
+    ],
+    "highlight": "2026 (ene–oct)",
+    "source": {
+     "name": "Energías Renovables / MITECO",
+     "url": "https://www.energias-renovables.com/eficiencia/el-ahorro-solicitado-en-el-sistema-cae-20261106"
+    }
+   },
+   "id": "2026-12-18-ideas-2"
+  }
+ ],
+ "thread_research": [],
+ "topic_ideas": [
+  "Un seguimiento corto del Euríbor y las hipotecas variables mientras el BCE sube (lo que paga de más una hipoteca media de Madrid).",
+  "Certificados de ahorro energético (CAE) como tema: quién compra, a qué precio, y si las comunidades de vecinos de Madrid los están cobrando."
+ ]
+}
