@@ -1,0 +1,429 @@
+{
+ "date": "2026-12-19",
+ "meta": {
+  "started_at": "2026-12-19T09:06:30Z",
+  "finished_at": "2026-12-19T09:11:04Z",
+  "subagents": 4,
+  "beats": [
+   {
+    "name": "Política y España",
+    "model": "sonnet",
+    "candidates": 2
+   },
+   {
+    "name": "Mercados y cartera",
+    "model": "sonnet",
+    "candidates": 4
+   },
+   {
+    "name": "Mundo",
+    "model": "sonnet",
+    "candidates": 2
+   },
+   {
+    "name": "IA y negocios",
+    "model": "sonnet",
+    "candidates": 2
+   }
+  ],
+  "sources": 20,
+  "notes": "Sábado: cuatro helpers Sonnet en paralelo, sin mesa de ideas ni investigación de hilos. Devolvieron 13 candidatas; dejo 10 (fuera la tregua EE. UU.–China, sin nada nuevo; Gemini Helium, un solo agregador; y el «no hubo medidas» del Consejo, metido en la pieza de pensiones). Páginas abiertas por los helpers: unas 13 (España 4, una con 403; Mercados 2 más 26 llamadas a las APIs de Yahoo y Coinbase; Mundo 3; IA 4, dos con 403). Comprobé yo: S&P, IBEX y NVO en Yahoo, BTC en Coinbase, The Objective (Mesas) e IBTimes (Novo). La búsqueda sigue sin devolver El País, Europa Press ni RTVE. La corrida arrancó a las 10:06 de Madrid, no de madrugada."
+ },
+ "notes_for_editor": "- **Sábado, sin mesa de ideas ni hilos** (según el brief: ideas lun/mié/vie/dom, hilos lun/jue). No hay señales ni buzón nuevos desde el 15 dic a las 19:52 (no hay lectura registrada de la edición del 18), así que nada de «más de esto» que seguir.\n- **Diez candidatas, no 16:** pediste 10–12 fuertes. La décima (ia-2, Astra for Law) es floja: cifras solo de snippet, benchmark propio de OpenAI y fechas contradictorias en sus páginas (BenchLeader da el 16 dic). Úsala solo si te falta IA.\n- **Lo que he tirado por repetido:** tregua EE. UU.–China (ningún paso formal nuevo desde el 23 sep; la fecha sigue siendo el 10 de enero), y una pieza de «el Consejo del 15 no tocó impuestos ni vivienda», que he metido como frase en espana-2. Gemini Helium: solo un agregador, fuera.\n- **Mesas (espana-1):** abrí The Objective yo mismo: «muy cerquita», presidencias no se ceden, contenido «el lunes como muy tarde», Gamarra candidata (también para Interior). La oferta concreta a Vox (vicepresidencia + secretaría en el Congreso, un puesto en el Senado) sale solo del snippet de Artículo 14. Todo son fuentes del PP, sin texto firmado. Siguen sin salir El País, elDiario.es, Europa Press o RTVE en la búsqueda: lo digo para que no parezca que solo leemos a un lado.\n- **Pensiones (espana-2):** cifras confirmadas en la referencia de La Moncloa; el BOE no se abrió. Es del 15 dic, pero Carlos no lo ha leído. Una fuente (Democrata, 403) dice que el último Consejo de Sánchez sería el lunes 21: sin confirmar.\n- **Cartera (mercados-1):** cambios semanales contra el cierre del 11 dic (Yahoo). Comprobé yo S&P, IBEX y NVO en Yahoo y BTC en Coinbase (46.968 $ a las 09:10 UTC). Corrige la nota de anoche: bitcoin no perdió los 44k en cierre diario. Los flujos de ETF (+12,6 M$ el viernes, ~−0,9 bn en la semana) son de snippet y no los he puesto en el resumen. Sin cotización de SpaceX ni Tubos Reunidos.\n- **BoJ (mercados-2):** 1,5 % y 7–2 de una página secundaria abierta; varias más coinciden; no es la nota oficial del BoJ.\n- **Novo (mercados-3):** abrí IBTimes: FDA el jueves 17, 22,7 % de pérdida de peso a 68 semanas. Lo de «se esperaba un 25 %» es solo snippet y no lo he puesto.\n- **Jueves (mercados-4):** atribución de prensa (vista del Lutnick como «telón de fondo»), no un detonante confirmado; las cifras de SOX y Nvidia de una sola página. Importancia 2: úsala si quieres cerrar la pregunta de ayer.\n- **Ormuz (mundo-1):** Journal Arta es poco conocido; Trading Economics da ~90 $ el 18. El cierre exacto del Brent no está confirmado.\n- **UE (mundo-2):** conclusiones oficiales leídas en el PDF (sección de Ucrania). Corrige lo de anoche: la cumbre fue el 16, no el 17–18. No vimos mención a los activos rusos congelados en esa sección.\n- **Sin negocios españoles:** no salió nada fechado el 18–19 dic que se pudiera confirmar. Mejor vacío que relleno.",
+ "pulse": [
+  {
+   "label": "Bitcoin",
+   "value": "46.968 $",
+   "change": "+2,8 % vs cierre vie",
+   "asof": "sáb 19 dic, 10:10",
+   "source": "https://api.coinbase.com/v2/prices/BTC-USD/spot"
+  },
+  {
+   "label": "IBEX 35",
+   "value": "19.003,5",
+   "change": "+0,9 %",
+   "asof": "cierre 18 dic",
+   "source": "https://finance.yahoo.com/quote/%5EIBEX/"
+  },
+  {
+   "label": "S&P 500",
+   "value": "7.301",
+   "change": "+1,5 %",
+   "asof": "cierre 18 dic",
+   "source": "https://finance.yahoo.com/quote/%5EGSPC/"
+  },
+  {
+   "label": "Novo Nordisk",
+   "value": "38,49 $",
+   "change": "−4,3 %",
+   "asof": "cierre 18 dic",
+   "source": "https://finance.yahoo.com/quote/NVO/"
+  },
+  {
+   "label": "Kaspi.kz",
+   "value": "89,21 $",
+   "change": "+3,0 %",
+   "asof": "cierre 18 dic",
+   "source": "https://finance.yahoo.com/quote/KSPI/"
+  },
+  {
+   "label": "Microsoft",
+   "value": "452,15 $",
+   "change": "+3,0 %",
+   "asof": "cierre 18 dic",
+   "source": "https://finance.yahoo.com/quote/MSFT/"
+  }
+ ],
+ "candidates": [
+  {
+   "title": "PP y Vox, a punto de cerrar el pacto de las Mesas: el PP se queda las dos presidencias y Vox entraría con vicepresidencia y secretaría",
+   "summary": "Fuentes del PP dicen a The Objective (19 dic) que el acuerdo para las Mesas del Congreso y del Senado está «muy cerquita» y que su contenido se conocerá «el lunes como muy tarde»: las presidencias de ambas cámaras no se ceden. Según Artículo 14, la oferta a Vox es una vicepresidencia y una secretaría en el Congreso y un puesto en la Mesa del Senado. Para presidir el Congreso suena Cuca Gamarra (también citada para Interior); Pedro Rollán quiere repetir en el Senado (El Debate). Las Cortes se constituyen el miércoles 23 a las 10:00.",
+   "why": "Es el primer reparto de poder real entre PP y Vox: quien preside el Congreso controla el calendario de la investidura y de las leyes de la legislatura.",
+   "sources": [
+    {
+     "name": "The Objective (centro-derecha)",
+     "url": "https://theobjective.com/espana/politica/2026-12-19/vox-pp-congreso-senado/"
+    },
+    {
+     "name": "El Debate (derecha)",
+     "url": "https://www.eldebate.com/espana/20261219/pp-vox-apuran-ultimos-dias-pactar-primeros-nombres-quienes-presidiran-congreso-senado_493241.html"
+    },
+    {
+     "name": "Artículo 14",
+     "url": "https://www.articulo14.es/politica/feijoo-y-abascal-blindan-la-negociacion-final-roma-no-quiere-filtraciones-20261219.html"
+    }
+   ],
+   "published": "2026-12-19",
+   "importance": 4,
+   "tags": [
+    "PP",
+    "Vox",
+    "Cortes",
+    "Mesas"
+   ],
+   "lang": "es",
+   "kind": "news",
+   "section": "espana",
+   "id": "2026-12-19-espana-1"
+  },
+  {
+   "title": "Lo último del Gobierno saliente: las pensiones suben un 3,5 % en 2027 y las mínimas cerca de un 8,8 %",
+   "summary": "El Consejo de Ministros en funciones del 15 de diciembre aprobó un real decreto-ley que sube un 3,5 % las pensiones contributivas desde el 1 de enero (IPC medio de dic. 2025 a nov. 2026), unos 12,8 millones de pensiones; la media de jubilación gana unos 774,5 € al año. Las mínimas suben en torno al 8,8 % y las no contributivas y el IMV un 14,1 %; la base mínima de cotización se iguala al SMI. Se publicó en el BOE del 16 de diciembre y tendrá que convalidarlo el nuevo Congreso. Ese mismo Consejo no aprobó nada de impuestos ni de vivienda.",
+   "why": "Deja a Feijóo un gasto de 2027 ya comprometido antes de llegar, y la convalidación será una de las primeras votaciones de la mayoría PP-Vox.",
+   "sources": [
+    {
+     "name": "La Moncloa, referencia del Consejo de Ministros (15 dic)",
+     "url": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2026/20261215-referencia-rueda-de-prensa-ministros.aspx?qfr=16"
+    },
+    {
+     "name": "BOE núm. 311 (16 dic)",
+     "url": "https://www.boe.es/boe/dias/2026/12/16/pdfs/BOE-A-2026-26373.pdf"
+    }
+   ],
+   "published": "2026-12-15",
+   "importance": 3,
+   "tags": [
+    "pensiones",
+    "Gobierno en funciones",
+    "gasto público"
+   ],
+   "lang": "es",
+   "chart": {
+    "type": "bar",
+    "title": "Pensión mínima de jubilación, hogar unipersonal (≥65 años)",
+    "unit": " €/año",
+    "data": [
+     [
+      "2026",
+      13106.8
+     ],
+     [
+      "2027",
+      14266
+     ]
+    ],
+    "highlight": "2027",
+    "source": {
+     "name": "La Moncloa",
+     "url": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2026/20261215-referencia-rueda-de-prensa-ministros.aspx?qfr=16"
+    }
+   },
+   "kind": "news",
+   "section": "espana",
+   "id": "2026-12-19-espana-2"
+  },
+  {
+   "title": "Your stocks this week: tech carries Wall Street to +3.3%, YPF +9.6%, Novo the laggard; bitcoin back near $47k",
+   "summary": "The S&P 500 closed Friday 18 Dec at 7,301 (+1.5% on the day, +3.3% on the week) and the Nasdaq +5.5% on the week; the IBEX 35 ended at 19,003.5 (+0.9% Friday, −0.2% on the week). In your portfolio the week's winners were YPF (+9.6%), GOOGL (+5.1%), AMZN (+4.8%) and KSPI (+4.3%); the losers NVO (−5.4%), OHLA (−4.3%) and IAG (−3.0%). Bitcoin did not break $44k on a daily close (low $43,989 on Wed 16) and was at ~$47,000 on Saturday morning; ETH ~$1,565, DOT ~$0.60. Strategy (MSTR $59.15, −1.7% on the week) has announced no new purchase since its 14 Dec 8-K; the next one would come Monday 21.",
+   "why": "It's the whole of his portfolio in one look, with bitcoin and Strategy inside, after a week of rate hikes in Europe and Japan.",
+   "sources": [
+    {
+     "name": "Yahoo Finance (chart API)",
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=10d&interval=1d"
+    },
+    {
+     "name": "Coinbase spot price",
+     "url": "https://api.coinbase.com/v2/prices/BTC-USD/spot"
+    },
+    {
+     "name": "Strategy 8-K, 14 Dec (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001050446/000119312526495265/mstr-20261214.htm"
+    }
+   ],
+   "published": "2026-12-19",
+   "importance": 4,
+   "tags": [
+    "cartera",
+    "bitcoin",
+    "MSTR",
+    "IBEX"
+   ],
+   "lang": "en",
+   "chart": {
+    "type": "hbar",
+    "title": "Your holdings, week to Fri 18 Dec (% vs 11 Dec close)",
+    "unit": "%",
+    "data": [
+     [
+      "YPF",
+      9.55
+     ],
+     [
+      "GOOGL",
+      5.07
+     ],
+     [
+      "AMZN",
+      4.75
+     ],
+     [
+      "KSPI",
+      4.31
+     ],
+     [
+      "MSFT",
+      2.78
+     ],
+     [
+      "HHH",
+      0.59
+     ],
+     [
+      "OXY",
+      0.06
+     ],
+     [
+      "KO",
+      -0.85
+     ],
+     [
+      "UBER",
+      -0.89
+     ],
+     [
+      "MSTR",
+      -1.68
+     ],
+     [
+      "IAG",
+      -3.02
+     ],
+     [
+      "NVO",
+      -5.36
+     ]
+    ],
+    "highlight": "YPF",
+    "source": {
+     "name": "Yahoo Finance",
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/YPF?range=10d&interval=1d"
+    }
+   },
+   "kind": "news",
+   "section": "mercados",
+   "id": "2026-12-19-mercados-1"
+  },
+  {
+   "title": "Bank of Japan hikes to 1.5%, the highest since 1995, on a 7–2 vote; the yen gives the gain back",
+   "summary": "The BoJ raised its policy rate 25bp to 1.5% on Friday 18 Dec (effective 21 Dec), its third hike of 2026, with two board members voting to hold. The yen jumped and then faded after Governor Ueda gave no timetable: USD/JPY was back around 161.5 by Friday's close. Markets price the next hike around March.",
+   "why": "After the ECB's hike to 2.75% it's another sign the cheap-money era is ending; a weak yen means the market sees no sudden carry-trade unwind that could hit stocks and crypto.",
+   "sources": [
+    {
+     "name": "Le Private Banker",
+     "url": "https://leprivatebanker.com/2026/12/18/bank-of-japan-raises-rate-to-1-5-highest-since-1995-in-a-7-2-vote-as-the-yen-gives-back-early-gains/"
+    },
+    {
+     "name": "Yahoo Finance USD/JPY",
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/JPY=X?range=10d&interval=1d"
+    }
+   ],
+   "published": "2026-12-18",
+   "importance": 3,
+   "tags": [
+    "BoJ",
+    "tipos",
+    "yen"
+   ],
+   "lang": "en",
+   "kind": "news",
+   "section": "mercados",
+   "id": "2026-12-19-mercados-2"
+  },
+  {
+   "title": "Novo Nordisk falls 4.3% the day after FDA approval of its new obesity shot Glemway",
+   "summary": "The FDA approved Glemway (formerly CagriSema: semaglutide plus cagrilintide) on Thursday 17 Dec. In the late-stage trial it produced 22.7% average weight loss over 68 weeks, a figure investors had hoped would be higher given competition from Eli Lilly's Zepbound. NVO closed Friday at $38.49 (−4.3%, −5.4% on the week), his worst holding.",
+   "why": "NVO is in his portfolio and approval didn't help: the market is pricing the fight with Lilly, not the new drug.",
+   "sources": [
+    {
+     "name": "IBTimes",
+     "url": "https://www.ibtimes.com/fda-approves-novo-nordisk-glemway-3811061"
+    },
+    {
+     "name": "Yahoo Finance NVO",
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/NVO?range=10d&interval=1d"
+    }
+   ],
+   "published": "2026-12-18",
+   "importance": 3,
+   "tags": [
+    "NVO",
+    "FDA",
+    "obesidad"
+   ],
+   "lang": "en",
+   "kind": "news",
+   "section": "mercados",
+   "id": "2026-12-19-mercados-3"
+  },
+  {
+   "title": "Thursday's +3.2% explained, in part: chips soared 8.7% (Nvidia +12%) during the Lutnick export-control hearing",
+   "summary": "On 17 Dec the S&P 500 rose 3.19% and the Nasdaq 4.14%, led by the Philadelphia semiconductor index (+8.65%), Nvidia (~+11.8%) and AMD (~+11.6%). Coverage ties it to Commerce Secretary Lutnick's Senate testimony on China chip export controls, without naming a single trigger. Breadth was narrow: the equal-weight S&P rose 1.7%. Friday added another +1.9% on the Nasdaq.",
+   "why": "It answers why his big tech holdings (MSFT +4%, GOOGL +5.2% that day) jumped, and it's the semis/AI theme he follows.",
+   "sources": [
+    {
+     "name": "The Company Chronicle",
+     "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026"
+    },
+    {
+     "name": "Motley Fool",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/"
+    }
+   ],
+   "published": "2026-12-17",
+   "importance": 2,
+   "tags": [
+    "semis",
+    "IA",
+    "Nasdaq"
+   ],
+   "lang": "en",
+   "kind": "news",
+   "section": "mercados",
+   "id": "2026-12-19-mercados-4"
+  },
+  {
+   "title": "Iran hits eight tankers in a day, the most since the war began; Brent rebounds to about $89–90",
+   "summary": "On 17 Dec Iran reportedly struck at least eight tankers within 24 hours, six of them carrying crude, increasingly on the Omani side of Hormuz, while the US enforces an oil blockade on Iran. Brent rose 2.9% to $88.69 that day and was around $90 on 18 Dec, recovering from a four-month low near $83 on 15 Dec. Flows through the region are still close to pre-war levels (~23m b/d) and the IEA still projects a 2027 surplus.",
+   "why": "Brent near $90 helps OXY and YPF and hurts IAG's fuel bill: three of his holdings move on this.",
+   "sources": [
+    {
+     "name": "Journal Arta",
+     "url": "https://journalarta.com/en/2026/12/18/iran-hits-eight-oil-tankers-brent/"
+    },
+    {
+     "name": "Trading Economics, Brent",
+     "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+    }
+   ],
+   "published": "2026-12-18",
+   "importance": 4,
+   "tags": [
+    "petróleo",
+    "Irán",
+    "Ormuz"
+   ],
+   "lang": "en",
+   "kind": "news",
+   "section": "mundo",
+   "id": "2026-12-19-mundo-1"
+  },
+  {
+   "title": "EU summit (16 Dec) confirms it: no new money for Ukraine in 2027 yet; 22nd sanctions package agreed",
+   "summary": "The European Council met on 16 December, not 17–18. Its conclusions welcome payouts from the €90bn Ukraine Support Loan but on the 2027 gap only recall October's commitment and say leaders 'will revert to the issue at its next meeting'. They welcome the 22nd sanctions package, call for more pressure on Russian energy revenue and the shadow fleet, and urge Russia to accept an energy ceasefire and safe passage in the Black Sea.",
+   "why": "The bill for Ukraine is still open, which keeps pressure on European budgets and defence spending, a theme he watches.",
+   "sources": [
+    {
+     "name": "European Council conclusions, 16 Dec 2026 (EUCO 20/26)",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-20-2026-INIT/en/pdf"
+    }
+   ],
+   "published": "2026-12-16",
+   "importance": 3,
+   "tags": [
+    "UE",
+    "Ucrania",
+    "sanciones"
+   ],
+   "lang": "en",
+   "kind": "news",
+   "section": "mundo",
+   "id": "2026-12-19-mundo-2"
+  },
+  {
+   "title": "Mistral releases Mistral 5 Nano and Flash: open European models that run on your own servers",
+   "summary": "On 17 Dec France's Mistral released two open-weight models with a 1M-token context window. Flash (422B parameters) needs 8 H100s or 2 B200s; Nano fits on a single H100 and, per TechCrunch, matches Claude Haiku 5.5. Mistral pitches them to European companies that want to run AI in-house without depending on Chinese open models, and says it trained them on its own infrastructure in Europe.",
+   "why": "It's Europe's bet on cheap AI a company can keep on its own servers, which matters for Spanish firms with sensitive data and for the price of AI overall.",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+    },
+    {
+     "name": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/17/mistral-announces-nano-and-flash-the-first-two-mistral-5-ai-family-models/"
+    }
+   ],
+   "published": "2026-12-17",
+   "importance": 3,
+   "tags": [
+    "Mistral",
+    "Europa",
+    "modelos abiertos"
+   ],
+   "lang": "en",
+   "kind": "news",
+   "section": "ia",
+   "id": "2026-12-19-ia-1"
+  },
+  {
+   "title": "OpenAI's 'Astra for Law': right on 54% of legal questions vs 38.7% for the plain model, in its own test",
+   "summary": "OpenAI launched a law-firm version of GPT-6 Astra paired with a legal search index. On its own 200-question US-law benchmark it passed the accuracy check 54.0% of the time versus 38.7% for GPT-6 Astra with web search. Access is limited to selected firms; an API is promised.",
+   "why": "A concrete look at AI moving into a professional service, and at how far it still is from reliable.",
+   "sources": [
+    {
+     "name": "OpenAI",
+     "url": "https://openai.com/es-ES/index/astra-for-law/"
+    },
+    {
+     "name": "BenchLeader releases",
+     "url": "https://www.benchleader.com/releases"
+    }
+   ],
+   "published": "2026-12-16",
+   "importance": 1,
+   "tags": [
+    "OpenAI",
+    "abogados",
+    "profesiones"
+   ],
+   "lang": "en",
+   "kind": "news",
+   "section": "ia",
+   "id": "2026-12-19-ia-2"
+  }
+ ],
+ "thread_research": [],
+ "topic_ideas": [
+  "Las primeras votaciones de la mayoría PP-Vox: qué decretos del Gobierno saliente tendrá que convalidar (pensiones, SMI) y cuáles caducan el 31 de diciembre (escudo social, desahucios)."
+ ]
+}
